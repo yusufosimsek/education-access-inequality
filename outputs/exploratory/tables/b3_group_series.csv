@@ -1,0 +1,1198 @@
+variable,income_group,x,period,source,value,n_countries,shown
+rofst_1,High income,2000.0,2000,ours,4.916836596818434,18.0,False
+rofst_1,High income,2001.0,2001,ours,2.5031623800480087,43.0,True
+rofst_1,High income,2002.0,2002,ours,2.5517197610826643,43.0,True
+rofst_1,High income,2003.0,2003,ours,3.228177612203927,42.0,True
+rofst_1,High income,2004.0,2004,ours,2.769566493931898,43.0,True
+rofst_1,High income,2005.0,2005,ours,2.8043330465645893,46.0,True
+rofst_1,High income,2006.0,2006,ours,2.5715895179295685,41.0,True
+rofst_1,High income,2007.0,2007,ours,2.061404133660962,46.0,True
+rofst_1,High income,2008.0,2008,ours,1.9153286502800053,45.0,True
+rofst_1,High income,2009.0,2009,ours,2.261645793956187,45.0,True
+rofst_1,High income,2010.0,2010,ours,2.0886952956916955,45.0,True
+rofst_1,High income,2011.0,2011,ours,2.2241777983625823,51.0,True
+rofst_1,High income,2012.0,2012,ours,2.472509670289591,54.0,True
+rofst_1,High income,2013.0,2013,ours,2.2108312311838847,52.0,True
+rofst_1,High income,2014.0,2014,ours,2.842834753387847,56.0,True
+rofst_1,High income,2015.0,2015,ours,2.5680499177513525,56.0,True
+rofst_1,High income,2016.0,2016,ours,2.550457141509134,55.0,True
+rofst_1,High income,2017.0,2017,ours,2.3662317718417984,54.0,True
+rofst_1,High income,2018.0,2018,ours,2.4622132785545547,57.0,True
+rofst_1,High income,2019.0,2019,ours,2.4207828370542197,59.0,True
+rofst_1,High income,2020.0,2020,ours,2.697767714575727,61.0,True
+rofst_1,High income,2021.0,2021,ours,3.0396765241079233,61.0,True
+rofst_1,High income,2022.0,2022,ours,3.352883700446052,59.0,True
+rofst_1,High income,2023.0,2023,ours,3.7107905297866144,63.0,True
+rofst_1,High income,2024.0,2024,ours,4.582954189398106,46.0,True
+rofst_1,High income,2025.0,2025,ours,6.596451822042799,1.0,False
+rofst_1,Low income,2000.0,2000,ours,47.862684119831435,11.0,True
+rofst_1,Low income,2001.0,2001,ours,44.69714476845481,11.0,True
+rofst_1,Low income,2002.0,2002,ours,41.86246124903361,12.0,True
+rofst_1,Low income,2003.0,2003,ours,38.519872069358826,12.0,True
+rofst_1,Low income,2004.0,2004,ours,35.98917113650929,11.0,True
+rofst_1,Low income,2005.0,2005,ours,35.31283062199751,12.0,True
+rofst_1,Low income,2006.0,2006,ours,32.590596231547266,11.0,True
+rofst_1,Low income,2007.0,2007,ours,30.099131735888395,11.0,True
+rofst_1,Low income,2008.0,2008,ours,29.291978398958843,12.0,True
+rofst_1,Low income,2009.0,2009,ours,21.539256249864895,12.0,True
+rofst_1,Low income,2010.0,2010,ours,25.220252278473385,14.0,True
+rofst_1,Low income,2011.0,2011,ours,24.926999734655407,17.0,True
+rofst_1,Low income,2012.0,2012,ours,25.948305445931553,13.0,True
+rofst_1,Low income,2013.0,2013,ours,26.334092866190215,13.0,True
+rofst_1,Low income,2014.0,2014,ours,24.83777184410425,11.0,True
+rofst_1,Low income,2015.0,2015,ours,25.95182931374116,14.0,True
+rofst_1,Low income,2016.0,2016,ours,23.46611574842124,12.0,True
+rofst_1,Low income,2017.0,2017,ours,24.539604627555395,12.0,True
+rofst_1,Low income,2018.0,2018,ours,22.83166446439688,10.0,True
+rofst_1,Low income,2019.0,2019,ours,23.202522397979152,8.0,True
+rofst_1,Low income,2020.0,2020,ours,22.204025098299805,6.0,True
+rofst_1,Low income,2021.0,2021,ours,21.85827663839761,10.0,True
+rofst_1,Low income,2022.0,2022,ours,23.73011625506953,11.0,True
+rofst_1,Low income,2023.0,2023,ours,23.868311984127004,9.0,True
+rofst_1,Low income,2024.0,2024,ours,25.746553441229175,9.0,True
+rofst_1,Low income,2025.0,2025,ours,21.687904164720443,2.0,False
+rofst_1,Lower middle income,2000.0,2000,ours,22.121981391175225,33.0,True
+rofst_1,Lower middle income,2001.0,2001,ours,19.72774292757878,26.0,True
+rofst_1,Lower middle income,2002.0,2002,ours,16.459907695651054,26.0,True
+rofst_1,Lower middle income,2003.0,2003,ours,15.623113157420322,29.0,True
+rofst_1,Lower middle income,2004.0,2004,ours,14.153133820604396,27.0,True
+rofst_1,Lower middle income,2005.0,2005,ours,15.876913685952463,31.0,True
+rofst_1,Lower middle income,2006.0,2006,ours,15.397670910755794,30.0,True
+rofst_1,Lower middle income,2007.0,2007,ours,13.132731841555957,29.0,True
+rofst_1,Lower middle income,2008.0,2008,ours,12.050822049379349,33.0,True
+rofst_1,Lower middle income,2009.0,2009,ours,13.535533960908651,32.0,True
+rofst_1,Lower middle income,2010.0,2010,ours,11.174814818545315,32.0,True
+rofst_1,Lower middle income,2011.0,2011,ours,9.899446761684132,29.0,True
+rofst_1,Lower middle income,2012.0,2012,ours,10.77342890505192,32.0,True
+rofst_1,Lower middle income,2013.0,2013,ours,10.956944044173373,28.0,True
+rofst_1,Lower middle income,2014.0,2014,ours,11.110424485352066,33.0,True
+rofst_1,Lower middle income,2015.0,2015,ours,10.463906308691445,29.0,True
+rofst_1,Lower middle income,2016.0,2016,ours,9.935982882809164,31.0,True
+rofst_1,Lower middle income,2017.0,2017,ours,9.408360600655893,33.0,True
+rofst_1,Lower middle income,2018.0,2018,ours,9.995854959825023,28.0,True
+rofst_1,Lower middle income,2019.0,2019,ours,10.57375573691268,27.0,True
+rofst_1,Lower middle income,2020.0,2020,ours,9.792394727346574,28.0,True
+rofst_1,Lower middle income,2021.0,2021,ours,11.236370425989454,30.0,True
+rofst_1,Lower middle income,2022.0,2022,ours,10.892383661099796,29.0,True
+rofst_1,Lower middle income,2023.0,2023,ours,12.03577162444171,31.0,True
+rofst_1,Lower middle income,2024.0,2024,ours,10.675970072203508,28.0,True
+rofst_1,Lower middle income,2025.0,2025,ours,2.971606132375003,5.0,False
+rofst_1,Upper middle income,2000.0,2000,ours,7.440668205018429,34.0,True
+rofst_1,Upper middle income,2001.0,2001,ours,5.931171191235383,33.0,True
+rofst_1,Upper middle income,2002.0,2002,ours,5.873452242463827,36.0,True
+rofst_1,Upper middle income,2003.0,2003,ours,6.55349536878722,35.0,True
+rofst_1,Upper middle income,2004.0,2004,ours,5.04412748105824,36.0,True
+rofst_1,Upper middle income,2005.0,2005,ours,5.0237513415907555,38.0,True
+rofst_1,Upper middle income,2006.0,2006,ours,4.564868120124212,37.0,True
+rofst_1,Upper middle income,2007.0,2007,ours,5.199783450678775,38.0,True
+rofst_1,Upper middle income,2008.0,2008,ours,6.711678200940552,38.0,True
+rofst_1,Upper middle income,2009.0,2009,ours,6.264136636923802,38.0,True
+rofst_1,Upper middle income,2010.0,2010,ours,6.125220197186956,34.0,True
+rofst_1,Upper middle income,2011.0,2011,ours,5.6936006069730904,40.0,True
+rofst_1,Upper middle income,2012.0,2012,ours,6.029066260127809,42.0,True
+rofst_1,Upper middle income,2013.0,2013,ours,4.815697595187515,39.0,True
+rofst_1,Upper middle income,2014.0,2014,ours,5.040124602767353,42.0,True
+rofst_1,Upper middle income,2015.0,2015,ours,5.954398502347643,46.0,True
+rofst_1,Upper middle income,2016.0,2016,ours,4.6184653700233556,46.0,True
+rofst_1,Upper middle income,2017.0,2017,ours,4.576528253961657,45.0,True
+rofst_1,Upper middle income,2018.0,2018,ours,4.361899769910817,45.0,True
+rofst_1,Upper middle income,2019.0,2019,ours,5.229872474448379,47.0,True
+rofst_1,Upper middle income,2020.0,2020,ours,5.225170491410457,48.0,True
+rofst_1,Upper middle income,2021.0,2021,ours,5.813173107213407,45.0,True
+rofst_1,Upper middle income,2022.0,2022,ours,6.1100920852236635,46.0,True
+rofst_1,Upper middle income,2023.0,2023,ours,6.048720819065387,43.0,True
+rofst_1,Upper middle income,2024.0,2024,ours,5.461476204150553,37.0,True
+rofst_1,Upper middle income,2025.0,2025,ours,2.7931817059147837,4.0,False
+rofst_2,High income,2000.0,2000,ours,6.851131884256999,15.0,False
+rofst_2,High income,2001.0,2001,ours,4.704543942378627,36.0,True
+rofst_2,High income,2002.0,2002,ours,3.725765485409647,40.0,True
+rofst_2,High income,2003.0,2003,ours,3.7841483547377424,37.0,True
+rofst_2,High income,2004.0,2004,ours,4.453237778740004,40.0,True
+rofst_2,High income,2005.0,2005,ours,3.525287251919508,40.0,True
+rofst_2,High income,2006.0,2006,ours,3.284090553306871,36.0,True
+rofst_2,High income,2007.0,2007,ours,2.783247792816444,37.0,True
+rofst_2,High income,2008.0,2008,ours,3.0929512921353117,38.0,True
+rofst_2,High income,2009.0,2009,ours,3.1667802269129375,38.0,True
+rofst_2,High income,2010.0,2010,ours,2.7954095506093437,39.0,True
+rofst_2,High income,2011.0,2011,ours,3.944420225934651,46.0,True
+rofst_2,High income,2012.0,2012,ours,3.4104064221952037,48.0,True
+rofst_2,High income,2013.0,2013,ours,2.4995910481859944,49.0,True
+rofst_2,High income,2014.0,2014,ours,3.540937728054114,56.0,True
+rofst_2,High income,2015.0,2015,ours,3.1574580822389504,56.0,True
+rofst_2,High income,2016.0,2016,ours,3.2696444953712063,54.0,True
+rofst_2,High income,2017.0,2017,ours,3.3123117991607494,53.0,True
+rofst_2,High income,2018.0,2018,ours,2.8671026397404478,54.0,True
+rofst_2,High income,2019.0,2019,ours,3.260450912079752,60.0,True
+rofst_2,High income,2020.0,2020,ours,3.5716351967821636,61.0,True
+rofst_2,High income,2021.0,2021,ours,4.288320138927696,61.0,True
+rofst_2,High income,2022.0,2022,ours,3.2280363596610964,59.0,True
+rofst_2,High income,2023.0,2023,ours,3.6749271842374913,61.0,True
+rofst_2,High income,2024.0,2024,ours,4.227143994886602,43.0,True
+rofst_2,High income,2025.0,2025,ours,2.780048263679644,1.0,False
+rofst_2,Low income,2000.0,2000,ours,52.393628438313804,6.0,True
+rofst_2,Low income,2001.0,2001,ours,59.34772539138794,8.0,True
+rofst_2,Low income,2002.0,2002,ours,47.53218378339495,7.0,True
+rofst_2,Low income,2003.0,2003,ours,54.85430744716099,7.0,True
+rofst_2,Low income,2004.0,2004,ours,48.676142828805105,7.0,True
+rofst_2,Low income,2005.0,2005,ours,47.93752479553223,7.0,True
+rofst_2,Low income,2006.0,2006,ours,41.885102953229634,7.0,True
+rofst_2,Low income,2007.0,2007,ours,44.309831380844116,8.0,True
+rofst_2,Low income,2008.0,2008,ours,42.42311489582062,8.0,True
+rofst_2,Low income,2009.0,2009,ours,45.042631244659425,10.0,True
+rofst_2,Low income,2010.0,2010,ours,40.21055055809361,12.0,True
+rofst_2,Low income,2011.0,2011,ours,42.27643122972228,14.0,True
+rofst_2,Low income,2012.0,2012,ours,41.28614492458349,13.0,True
+rofst_2,Low income,2013.0,2013,ours,36.47895402299875,11.0,True
+rofst_2,Low income,2014.0,2014,ours,39.48491949001722,11.0,True
+rofst_2,Low income,2015.0,2015,ours,43.59045014965092,13.0,True
+rofst_2,Low income,2016.0,2016,ours,38.67962932966244,13.0,True
+rofst_2,Low income,2017.0,2017,ours,40.2821379586212,13.0,True
+rofst_2,Low income,2018.0,2018,ours,37.262496123369424,12.0,True
+rofst_2,Low income,2019.0,2019,ours,36.537817838647236,11.0,True
+rofst_2,Low income,2020.0,2020,ours,34.039739814292325,9.0,True
+rofst_2,Low income,2021.0,2021,ours,38.02776789737861,10.0,True
+rofst_2,Low income,2022.0,2022,ours,36.485241834292744,12.0,True
+rofst_2,Low income,2023.0,2023,ours,38.76229179492456,10.0,True
+rofst_2,Low income,2024.0,2024,ours,39.140972862871486,10.0,True
+rofst_2,Low income,2025.0,2025,ours,25.672679867894956,2.0,False
+rofst_2,Lower middle income,2000.0,2000,ours,30.88416936818291,17.0,True
+rofst_2,Lower middle income,2001.0,2001,ours,33.884523700265326,17.0,True
+rofst_2,Lower middle income,2002.0,2002,ours,29.03527458757162,16.0,True
+rofst_2,Lower middle income,2003.0,2003,ours,26.38800896704197,16.0,True
+rofst_2,Lower middle income,2004.0,2004,ours,27.92587597746598,19.0,True
+rofst_2,Lower middle income,2005.0,2005,ours,27.472198281969344,21.0,True
+rofst_2,Lower middle income,2006.0,2006,ours,24.114103567032586,21.0,True
+rofst_2,Lower middle income,2007.0,2007,ours,18.222076510681827,17.0,True
+rofst_2,Lower middle income,2008.0,2008,ours,17.145431158297203,17.0,True
+rofst_2,Lower middle income,2009.0,2009,ours,16.890503108501434,16.0,True
+rofst_2,Lower middle income,2010.0,2010,ours,17.670873731045145,21.0,True
+rofst_2,Lower middle income,2011.0,2011,ours,19.047953205595935,19.0,True
+rofst_2,Lower middle income,2012.0,2012,ours,19.26159286229525,19.0,True
+rofst_2,Lower middle income,2013.0,2013,ours,20.968954277596087,25.0,True
+rofst_2,Lower middle income,2014.0,2014,ours,21.21907678893173,26.0,True
+rofst_2,Lower middle income,2015.0,2015,ours,19.996044808402882,25.0,True
+rofst_2,Lower middle income,2016.0,2016,ours,21.823752586635777,23.0,True
+rofst_2,Lower middle income,2017.0,2017,ours,19.463430179146087,28.0,True
+rofst_2,Lower middle income,2018.0,2018,ours,19.289721171072063,23.0,True
+rofst_2,Lower middle income,2019.0,2019,ours,19.49516810417787,21.0,True
+rofst_2,Lower middle income,2020.0,2020,ours,21.331757825084388,24.0,True
+rofst_2,Lower middle income,2021.0,2021,ours,22.293036740207103,28.0,True
+rofst_2,Lower middle income,2022.0,2022,ours,21.83976034156013,26.0,True
+rofst_2,Lower middle income,2023.0,2023,ours,21.563102176544795,29.0,True
+rofst_2,Lower middle income,2024.0,2024,ours,20.430938659957242,27.0,True
+rofst_2,Lower middle income,2025.0,2025,ours,11.254614102922757,5.0,False
+rofst_2,Upper middle income,2000.0,2000,ours,14.082025174741391,27.0,True
+rofst_2,Upper middle income,2001.0,2001,ours,16.066156854996315,26.0,True
+rofst_2,Upper middle income,2002.0,2002,ours,11.651091007249695,28.0,True
+rofst_2,Upper middle income,2003.0,2003,ours,11.943253948636677,23.0,True
+rofst_2,Upper middle income,2004.0,2004,ours,9.661542934676012,24.0,True
+rofst_2,Upper middle income,2005.0,2005,ours,7.972292386568511,26.0,True
+rofst_2,Upper middle income,2006.0,2006,ours,6.847283720970154,24.0,True
+rofst_2,Upper middle income,2007.0,2007,ours,7.864335961341858,25.0,True
+rofst_2,Upper middle income,2008.0,2008,ours,7.690256155055502,23.0,True
+rofst_2,Upper middle income,2009.0,2009,ours,8.434053803312368,29.0,True
+rofst_2,Upper middle income,2010.0,2010,ours,7.718359549553024,31.0,True
+rofst_2,Upper middle income,2011.0,2011,ours,7.739387499234379,31.0,True
+rofst_2,Upper middle income,2012.0,2012,ours,7.50286498505543,32.0,True
+rofst_2,Upper middle income,2013.0,2013,ours,7.302928035503077,35.0,True
+rofst_2,Upper middle income,2014.0,2014,ours,7.18143434467854,38.0,True
+rofst_2,Upper middle income,2015.0,2015,ours,7.09927015848269,41.0,True
+rofst_2,Upper middle income,2016.0,2016,ours,7.936214468960245,42.0,True
+rofst_2,Upper middle income,2017.0,2017,ours,8.0964473533699,38.0,True
+rofst_2,Upper middle income,2018.0,2018,ours,8.328732332357605,43.0,True
+rofst_2,Upper middle income,2019.0,2019,ours,9.436739186665402,45.0,True
+rofst_2,Upper middle income,2020.0,2020,ours,8.24766274794078,47.0,True
+rofst_2,Upper middle income,2021.0,2021,ours,7.963251601407241,47.0,True
+rofst_2,Upper middle income,2022.0,2022,ours,8.372847477190737,48.0,True
+rofst_2,Upper middle income,2023.0,2023,ours,8.47895083953889,43.0,True
+rofst_2,Upper middle income,2024.0,2024,ours,9.649272600345308,34.0,True
+rofst_2,Upper middle income,2025.0,2025,ours,21.03772780858696,4.0,False
+rofst_3,High income,2000.0,2000,ours,25.456882378634283,17.0,False
+rofst_3,High income,2001.0,2001,ours,17.618533943828783,38.0,True
+rofst_3,High income,2002.0,2002,ours,16.12567062930363,41.0,True
+rofst_3,High income,2003.0,2003,ours,14.463900197711256,36.0,True
+rofst_3,High income,2004.0,2004,ours,15.051443021921884,42.0,True
+rofst_3,High income,2005.0,2005,ours,13.755182382606325,42.0,True
+rofst_3,High income,2006.0,2006,ours,12.615551872178912,37.0,True
+rofst_3,High income,2007.0,2007,ours,12.492610271924582,39.0,True
+rofst_3,High income,2008.0,2008,ours,14.162709238273758,42.0,True
+rofst_3,High income,2009.0,2009,ours,14.166793005621951,46.0,True
+rofst_3,High income,2010.0,2010,ours,12.048828154737764,43.0,True
+rofst_3,High income,2011.0,2011,ours,12.445305781196286,49.0,True
+rofst_3,High income,2012.0,2012,ours,12.475667563306837,50.0,True
+rofst_3,High income,2013.0,2013,ours,10.380433801749165,53.0,True
+rofst_3,High income,2014.0,2014,ours,10.482445091782575,60.0,True
+rofst_3,High income,2015.0,2015,ours,9.683761091085996,59.0,True
+rofst_3,High income,2016.0,2016,ours,9.676359373360741,56.0,True
+rofst_3,High income,2017.0,2017,ours,8.938563456303797,57.0,True
+rofst_3,High income,2018.0,2018,ours,9.581600139177244,57.0,True
+rofst_3,High income,2019.0,2019,ours,9.703309481838867,66.0,True
+rofst_3,High income,2020.0,2020,ours,11.116431642785951,64.0,True
+rofst_3,High income,2021.0,2021,ours,10.873625512664834,63.0,True
+rofst_3,High income,2022.0,2022,ours,11.439428715354028,64.0,True
+rofst_3,High income,2023.0,2023,ours,11.447958561692657,63.0,True
+rofst_3,High income,2024.0,2024,ours,11.159821033391836,46.0,True
+rofst_3,High income,2025.0,2025,ours,11.842106132343147,1.0,False
+rofst_3,Low income,2000.0,2000,ours,72.6647555033366,6.0,True
+rofst_3,Low income,2001.0,2001,ours,78.91476345062256,8.0,True
+rofst_3,Low income,2002.0,2002,ours,77.09860181808472,8.0,True
+rofst_3,Low income,2003.0,2003,ours,76.94112650553386,6.0,True
+rofst_3,Low income,2004.0,2004,ours,77.69588906424386,7.0,True
+rofst_3,Low income,2005.0,2005,ours,73.54005304972331,6.0,True
+rofst_3,Low income,2006.0,2006,ours,69.48628845214844,5.0,True
+rofst_3,Low income,2007.0,2007,ours,74.92770862579346,8.0,True
+rofst_3,Low income,2008.0,2008,ours,73.50111770629883,8.0,True
+rofst_3,Low income,2009.0,2009,ours,74.70094129774306,9.0,True
+rofst_3,Low income,2010.0,2010,ours,70.46506038093631,11.0,True
+rofst_3,Low income,2011.0,2011,ours,68.78416216350868,13.0,True
+rofst_3,Low income,2012.0,2012,ours,70.54241413914686,12.0,True
+rofst_3,Low income,2013.0,2013,ours,64.01735251520024,12.0,True
+rofst_3,Low income,2014.0,2014,ours,62.800826445998915,12.0,True
+rofst_3,Low income,2015.0,2015,ours,66.60134945156129,14.0,True
+rofst_3,Low income,2016.0,2016,ours,66.22869990477442,13.0,True
+rofst_3,Low income,2017.0,2017,ours,60.598417199602075,14.0,True
+rofst_3,Low income,2018.0,2018,ours,61.83542098619481,13.0,True
+rofst_3,Low income,2019.0,2019,ours,65.28895439688662,11.0,True
+rofst_3,Low income,2020.0,2020,ours,59.31220633094948,9.0,True
+rofst_3,Low income,2021.0,2021,ours,61.9321356796958,10.0,True
+rofst_3,Low income,2022.0,2022,ours,59.25428946452092,12.0,True
+rofst_3,Low income,2023.0,2023,ours,62.809905220407416,10.0,True
+rofst_3,Low income,2024.0,2024,ours,62.755511803720466,10.0,True
+rofst_3,Low income,2025.0,2025,ours,56.6709548218891,2.0,False
+rofst_3,Lower middle income,2000.0,2000,ours,58.02932167053223,16.0,True
+rofst_3,Lower middle income,2001.0,2001,ours,59.68707454204559,16.0,True
+rofst_3,Lower middle income,2002.0,2002,ours,57.45887017250061,16.0,True
+rofst_3,Lower middle income,2003.0,2003,ours,53.465156827654155,14.0,True
+rofst_3,Lower middle income,2004.0,2004,ours,53.81982960420496,17.0,True
+rofst_3,Lower middle income,2005.0,2005,ours,52.061304594341074,19.0,True
+rofst_3,Lower middle income,2006.0,2006,ours,50.303625833420526,21.0,True
+rofst_3,Lower middle income,2007.0,2007,ours,43.71769416332245,16.0,True
+rofst_3,Lower middle income,2008.0,2008,ours,45.37254636427935,17.0,True
+rofst_3,Lower middle income,2009.0,2009,ours,43.109552159028894,17.0,True
+rofst_3,Lower middle income,2010.0,2010,ours,42.278377879585555,22.0,True
+rofst_3,Lower middle income,2011.0,2011,ours,41.065116123125115,19.0,True
+rofst_3,Lower middle income,2012.0,2012,ours,39.67128667315043,18.0,True
+rofst_3,Lower middle income,2013.0,2013,ours,45.744676494978926,26.0,True
+rofst_3,Lower middle income,2014.0,2014,ours,43.30909907132421,27.0,True
+rofst_3,Lower middle income,2015.0,2015,ours,42.3257251862966,26.0,True
+rofst_3,Lower middle income,2016.0,2016,ours,39.612194792100034,25.0,True
+rofst_3,Lower middle income,2017.0,2017,ours,40.25731922808013,28.0,True
+rofst_3,Lower middle income,2018.0,2018,ours,42.185981539118295,23.0,True
+rofst_3,Lower middle income,2019.0,2019,ours,39.93314658816274,22.0,True
+rofst_3,Lower middle income,2020.0,2020,ours,43.62620137250025,25.0,True
+rofst_3,Lower middle income,2021.0,2021,ours,41.65279434199918,29.0,True
+rofst_3,Lower middle income,2022.0,2022,ours,40.22416339136414,29.0,True
+rofst_3,Lower middle income,2023.0,2023,ours,40.02761982425494,31.0,True
+rofst_3,Lower middle income,2024.0,2024,ours,43.15863672389407,28.0,True
+rofst_3,Lower middle income,2025.0,2025,ours,31.120300756587266,5.0,False
+rofst_3,Upper middle income,2000.0,2000,ours,41.63728019169399,28.0,True
+rofst_3,Upper middle income,2001.0,2001,ours,37.444060184337474,27.0,True
+rofst_3,Upper middle income,2002.0,2002,ours,34.08350139004843,28.0,True
+rofst_3,Upper middle income,2003.0,2003,ours,30.921694413475368,23.0,True
+rofst_3,Upper middle income,2004.0,2004,ours,30.619060417016346,24.0,True
+rofst_3,Upper middle income,2005.0,2005,ours,29.00750040124964,27.0,True
+rofst_3,Upper middle income,2006.0,2006,ours,29.266441210456517,23.0,True
+rofst_3,Upper middle income,2007.0,2007,ours,28.449770616448443,23.0,True
+rofst_3,Upper middle income,2008.0,2008,ours,28.83165833083066,22.0,True
+rofst_3,Upper middle income,2009.0,2009,ours,28.305620210511343,28.0,True
+rofst_3,Upper middle income,2010.0,2010,ours,26.635143276596267,33.0,True
+rofst_3,Upper middle income,2011.0,2011,ours,24.46303775201859,34.0,True
+rofst_3,Upper middle income,2012.0,2012,ours,25.132632639405344,33.0,True
+rofst_3,Upper middle income,2013.0,2013,ours,23.939955858700007,36.0,True
+rofst_3,Upper middle income,2014.0,2014,ours,24.822477114978987,38.0,True
+rofst_3,Upper middle income,2015.0,2015,ours,23.682895232416897,41.0,True
+rofst_3,Upper middle income,2016.0,2016,ours,23.175131647473567,42.0,True
+rofst_3,Upper middle income,2017.0,2017,ours,21.63022774892441,39.0,True
+rofst_3,Upper middle income,2018.0,2018,ours,22.294496847140667,43.0,True
+rofst_3,Upper middle income,2019.0,2019,ours,23.114255669069184,44.0,True
+rofst_3,Upper middle income,2020.0,2020,ours,21.118112421809055,47.0,True
+rofst_3,Upper middle income,2021.0,2021,ours,19.329843287618687,47.0,True
+rofst_3,Upper middle income,2022.0,2022,ours,20.2151755871984,49.0,True
+rofst_3,Upper middle income,2023.0,2023,ours,21.006038637922543,44.0,True
+rofst_3,Upper middle income,2024.0,2024,ours,23.019870291925372,36.0,True
+rofst_3,Upper middle income,2025.0,2025,ours,22.380943402944663,3.0,False
+ger_tertiary,High income,2000.0,2000,ours,41.48552563315943,19.0,False
+ger_tertiary,High income,2001.0,2001,ours,44.454305453733966,44.0,True
+ger_tertiary,High income,2002.0,2002,ours,46.440034182175346,46.0,True
+ger_tertiary,High income,2003.0,2003,ours,46.342591305573784,48.0,True
+ger_tertiary,High income,2004.0,2004,ours,49.83952288931989,47.0,True
+ger_tertiary,High income,2005.0,2005,ours,53.229346084594724,45.0,True
+ger_tertiary,High income,2006.0,2006,ours,51.34388040989003,47.0,True
+ger_tertiary,High income,2007.0,2007,ours,56.07861785093943,48.0,True
+ger_tertiary,High income,2008.0,2008,ours,53.12444818034476,51.0,True
+ger_tertiary,High income,2009.0,2009,ours,57.9981784025828,48.0,True
+ger_tertiary,High income,2010.0,2010,ours,58.56928856850789,51.0,True
+ger_tertiary,High income,2011.0,2011,ours,60.24752646369598,53.0,True
+ger_tertiary,High income,2012.0,2012,ours,58.683796351585286,55.0,True
+ger_tertiary,High income,2013.0,2013,ours,62.126833730327135,53.0,True
+ger_tertiary,High income,2014.0,2014,ours,61.78951867455471,57.0,True
+ger_tertiary,High income,2015.0,2015,ours,61.6580154255899,61.0,True
+ger_tertiary,High income,2016.0,2016,ours,64.72902084752623,61.0,True
+ger_tertiary,High income,2017.0,2017,ours,65.95895264118255,59.0,True
+ger_tertiary,High income,2018.0,2018,ours,66.07545313683583,61.0,True
+ger_tertiary,High income,2019.0,2019,ours,67.71184749020809,59.0,True
+ger_tertiary,High income,2020.0,2020,ours,69.40951371888576,59.0,True
+ger_tertiary,High income,2021.0,2021,ours,72.46123379327506,59.0,True
+ger_tertiary,High income,2022.0,2022,ours,72.32920622022131,58.0,True
+ger_tertiary,High income,2023.0,2023,ours,71.6190164091571,58.0,True
+ger_tertiary,High income,2024.0,2024,ours,71.31647023039292,41.0,True
+ger_tertiary,High income,2025.0,2025,ours,50.801079116885965,1.0,False
+ger_tertiary,Low income,2000.0,2000,ours,3.0253420770168304,14.0,True
+ger_tertiary,Low income,2001.0,2001,ours,2.0497653576043935,13.0,True
+ger_tertiary,Low income,2002.0,2002,ours,3.614293526325907,14.0,True
+ger_tertiary,Low income,2003.0,2003,ours,3.635545407350247,13.0,True
+ger_tertiary,Low income,2004.0,2004,ours,3.596238726750016,16.0,True
+ger_tertiary,Low income,2005.0,2005,ours,4.430193098691794,13.0,True
+ger_tertiary,Low income,2006.0,2006,ours,4.8608157975333075,14.0,True
+ger_tertiary,Low income,2007.0,2007,ours,5.792498125271364,11.0,True
+ger_tertiary,Low income,2008.0,2008,ours,5.621997380256653,15.0,True
+ger_tertiary,Low income,2009.0,2009,ours,7.203429990344578,18.0,True
+ger_tertiary,Low income,2010.0,2010,ours,5.9965246783604,18.0,True
+ger_tertiary,Low income,2011.0,2011,ours,7.558310559386367,18.0,True
+ger_tertiary,Low income,2012.0,2012,ours,6.84250209052131,16.0,True
+ger_tertiary,Low income,2013.0,2013,ours,9.409204721015234,9.0,True
+ger_tertiary,Low income,2014.0,2014,ours,8.635283786814037,14.0,True
+ger_tertiary,Low income,2015.0,2015,ours,10.511323907459923,13.0,True
+ger_tertiary,Low income,2016.0,2016,ours,9.475224456935207,9.0,True
+ger_tertiary,Low income,2017.0,2017,ours,5.578792075183351,6.0,False
+ger_tertiary,Low income,2018.0,2018,ours,8.106961738085035,9.0,True
+ger_tertiary,Low income,2019.0,2019,ours,5.6642956451009905,4.0,False
+ger_tertiary,Low income,2020.0,2020,ours,6.345185816696607,7.0,True
+ger_tertiary,Low income,2021.0,2021,ours,5.672226423828942,3.0,False
+ger_tertiary,Low income,2022.0,2022,ours,6.416929320338449,4.0,False
+ger_tertiary,Low income,2023.0,2023,ours,7.79156056502849,4.0,False
+ger_tertiary,Low income,2024.0,2024,ours,10.976765751894911,3.0,False
+ger_tertiary,Low income,2025.0,2025,ours,6.38454008102417,1.0,False
+ger_tertiary,Lower middle income,2000.0,2000,ours,9.924095495293537,24.0,True
+ger_tertiary,Lower middle income,2001.0,2001,ours,10.75691988070806,24.0,True
+ger_tertiary,Lower middle income,2002.0,2002,ours,11.690517172217369,28.0,True
+ger_tertiary,Lower middle income,2003.0,2003,ours,11.981857174209186,28.0,True
+ger_tertiary,Lower middle income,2004.0,2004,ours,12.479723977191108,28.0,True
+ger_tertiary,Lower middle income,2005.0,2005,ours,11.183864893584415,29.0,True
+ger_tertiary,Lower middle income,2006.0,2006,ours,12.28894195733247,27.0,True
+ger_tertiary,Lower middle income,2007.0,2007,ours,13.436304136558816,27.0,True
+ger_tertiary,Lower middle income,2008.0,2008,ours,18.000963476987984,26.0,True
+ger_tertiary,Lower middle income,2009.0,2009,ours,16.883985124785326,29.0,True
+ger_tertiary,Lower middle income,2010.0,2010,ours,15.491945902598639,29.0,True
+ger_tertiary,Lower middle income,2011.0,2011,ours,15.106130738569185,32.0,True
+ger_tertiary,Lower middle income,2012.0,2012,ours,16.6017398054694,30.0,True
+ger_tertiary,Lower middle income,2013.0,2013,ours,17.087561546577618,31.0,True
+ger_tertiary,Lower middle income,2014.0,2014,ours,19.541500384592258,25.0,True
+ger_tertiary,Lower middle income,2015.0,2015,ours,18.384205491304588,29.0,True
+ger_tertiary,Lower middle income,2016.0,2016,ours,19.64071867608387,25.0,True
+ger_tertiary,Lower middle income,2017.0,2017,ours,19.33357594849088,29.0,True
+ger_tertiary,Lower middle income,2018.0,2018,ours,20.57650846216477,25.0,True
+ger_tertiary,Lower middle income,2019.0,2019,ours,20.841837045639576,25.0,True
+ger_tertiary,Lower middle income,2020.0,2020,ours,22.825791951414356,24.0,True
+ger_tertiary,Lower middle income,2021.0,2021,ours,24.943399596924156,22.0,True
+ger_tertiary,Lower middle income,2022.0,2022,ours,26.20005069734408,22.0,True
+ger_tertiary,Lower middle income,2023.0,2023,ours,26.134435960365234,25.0,True
+ger_tertiary,Lower middle income,2024.0,2024,ours,22.90218434272395,21.0,True
+ger_tertiary,Lower middle income,2025.0,2025,ours,46.54280291728737,4.0,False
+ger_tertiary,Upper middle income,2000.0,2000,ours,22.496697124312906,34.0,True
+ger_tertiary,Upper middle income,2001.0,2001,ours,24.60863026450662,34.0,True
+ger_tertiary,Upper middle income,2002.0,2002,ours,25.20256683700963,38.0,True
+ger_tertiary,Upper middle income,2003.0,2003,ours,26.682359460237866,37.0,True
+ger_tertiary,Upper middle income,2004.0,2004,ours,28.910125914741965,34.0,True
+ger_tertiary,Upper middle income,2005.0,2005,ours,30.004661437443325,35.0,True
+ger_tertiary,Upper middle income,2006.0,2006,ours,33.27698368184707,34.0,True
+ger_tertiary,Upper middle income,2007.0,2007,ours,34.33340445431796,33.0,True
+ger_tertiary,Upper middle income,2008.0,2008,ours,37.08364371692433,34.0,True
+ger_tertiary,Upper middle income,2009.0,2009,ours,39.08701060158866,35.0,True
+ger_tertiary,Upper middle income,2010.0,2010,ours,38.3018596486342,38.0,True
+ger_tertiary,Upper middle income,2011.0,2011,ours,40.11191941057615,36.0,True
+ger_tertiary,Upper middle income,2012.0,2012,ours,40.688292502616704,42.0,True
+ger_tertiary,Upper middle income,2013.0,2013,ours,41.955548150971424,39.0,True
+ger_tertiary,Upper middle income,2014.0,2014,ours,43.637341770931116,41.0,True
+ger_tertiary,Upper middle income,2015.0,2015,ours,46.40638993623695,44.0,True
+ger_tertiary,Upper middle income,2016.0,2016,ours,49.42099120671962,41.0,True
+ger_tertiary,Upper middle income,2017.0,2017,ours,49.29334214871453,43.0,True
+ger_tertiary,Upper middle income,2018.0,2018,ours,50.14761719846678,39.0,True
+ger_tertiary,Upper middle income,2019.0,2019,ours,45.78485420179098,44.0,True
+ger_tertiary,Upper middle income,2020.0,2020,ours,47.79467621053313,43.0,True
+ger_tertiary,Upper middle income,2021.0,2021,ours,49.735762785404305,41.0,True
+ger_tertiary,Upper middle income,2022.0,2022,ours,49.94393919617329,42.0,True
+ger_tertiary,Upper middle income,2023.0,2023,ours,48.54541068207951,41.0,True
+ger_tertiary,Upper middle income,2024.0,2024,ours,49.45895951515037,29.0,True
+ger_tertiary,Upper middle income,2025.0,2025,ours,63.808350793139304,3.0,False
+cr_1,High income,2002.0,2000–04,ours,93.53296295844184,6.0,False
+cr_1,High income,2007.0,2005–09,ours,98.02937323978968,28.0,True
+cr_1,High income,2012.0,2010–14,ours,98.59237244853267,36.0,True
+cr_1,High income,2017.0,2015–19,ours,98.85618138313293,32.0,True
+cr_1,High income,2022.5,2020–25,ours,98.6935747188992,33.0,True
+cr_1,Low income,2002.0,2000–04,ours,28.29244549645318,18.0,True
+cr_1,Low income,2007.0,2005–09,ours,37.62988901350233,18.0,True
+cr_1,Low income,2012.0,2010–14,ours,42.791364052182146,21.0,True
+cr_1,Low income,2017.0,2015–19,ours,46.84278809309006,16.0,True
+cr_1,Low income,2022.5,2020–25,ours,52.40958522542318,15.0,True
+cr_1,Lower middle income,2002.0,2000–04,ours,58.34573548776131,27.0,True
+cr_1,Lower middle income,2007.0,2005–09,ours,66.8658921668643,35.0,True
+cr_1,Lower middle income,2012.0,2010–14,ours,73.29548870258503,37.0,True
+cr_1,Lower middle income,2017.0,2015–19,ours,78.21429392162122,38.0,True
+cr_1,Lower middle income,2022.5,2020–25,ours,80.4089160910107,28.0,True
+cr_1,Upper middle income,2002.0,2000–04,ours,82.5176358403915,26.0,True
+cr_1,Upper middle income,2007.0,2005–09,ours,92.50194745311029,36.0,True
+cr_1,Upper middle income,2012.0,2010–14,ours,93.17604950085021,38.0,True
+cr_1,Upper middle income,2017.0,2015–19,ours,94.94788028613941,37.0,True
+cr_1,Upper middle income,2022.5,2020–25,ours,96.79028397780198,26.0,True
+cr_2,High income,2002.0,2000–04,ours,73.25790272691513,6.0,False
+cr_2,High income,2007.0,2005–09,ours,92.33436851583501,31.0,True
+cr_2,High income,2012.0,2010–14,ours,94.41717213325501,40.0,True
+cr_2,High income,2017.0,2015–19,ours,95.3111229756673,36.0,True
+cr_2,High income,2022.5,2020–25,ours,95.92455597925668,33.0,True
+cr_2,Low income,2002.0,2000–04,ours,14.593631375630695,18.0,True
+cr_2,Low income,2007.0,2005–09,ours,19.269665150112573,18.0,True
+cr_2,Low income,2012.0,2010–14,ours,23.061320583706806,21.0,True
+cr_2,Low income,2017.0,2015–19,ours,27.196767923831942,16.0,True
+cr_2,Low income,2022.5,2020–25,ours,33.08515923817952,15.0,True
+cr_2,Lower middle income,2002.0,2000–04,ours,35.556437080171364,27.0,True
+cr_2,Lower middle income,2007.0,2005–09,ours,44.938212195623485,35.0,True
+cr_2,Lower middle income,2012.0,2010–14,ours,50.26925630036774,37.0,True
+cr_2,Lower middle income,2017.0,2015–19,ours,57.19049210419526,37.0,True
+cr_2,Lower middle income,2022.5,2020–25,ours,62.34530060586475,28.0,True
+cr_2,Upper middle income,2002.0,2000–04,ours,63.625058219127176,26.0,True
+cr_2,Upper middle income,2007.0,2005–09,ours,79.16815118719029,36.0,True
+cr_2,Upper middle income,2012.0,2010–14,ours,81.0474019435414,38.0,True
+cr_2,Upper middle income,2017.0,2015–19,ours,84.78038006698877,38.0,True
+cr_2,Upper middle income,2022.5,2020–25,ours,89.34466965993246,28.0,True
+cr_3,High income,2002.0,2000–04,ours,51.38728062269422,6.0,False
+cr_3,High income,2007.0,2005–09,ours,76.83372127294541,32.0,True
+cr_3,High income,2012.0,2010–14,ours,80.8808757334,39.0,True
+cr_3,High income,2017.0,2015–19,ours,83.9395234004616,39.0,True
+cr_3,High income,2022.5,2020–25,ours,84.100668758574,35.0,True
+cr_3,Low income,2002.0,2000–04,ours,6.762577789492077,18.0,True
+cr_3,Low income,2007.0,2005–09,ours,10.456895734998916,18.0,True
+cr_3,Low income,2012.0,2010–14,ours,12.505248574075246,21.0,True
+cr_3,Low income,2017.0,2015–19,ours,14.756509746663712,17.0,True
+cr_3,Low income,2022.5,2020–25,ours,19.194663303239004,14.0,True
+cr_3,Lower middle income,2002.0,2000–04,ours,19.954844623318426,27.0,True
+cr_3,Lower middle income,2007.0,2005–09,ours,24.331650929824978,34.0,True
+cr_3,Lower middle income,2012.0,2010–14,ours,28.738176012039187,36.0,True
+cr_3,Lower middle income,2017.0,2015–19,ours,33.308085510103325,38.0,True
+cr_3,Lower middle income,2022.5,2020–25,ours,41.5306776039941,28.0,True
+cr_3,Upper middle income,2002.0,2000–04,ours,42.66331628359281,26.0,True
+cr_3,Upper middle income,2007.0,2005–09,ours,53.27974469193959,35.0,True
+cr_3,Upper middle income,2012.0,2010–14,ours,61.53736559750741,38.0,True
+cr_3,Upper middle income,2017.0,2015–19,ours,62.86072995829785,39.0,True
+cr_3,Upper middle income,2022.5,2020–25,ours,69.20269045388827,31.0,True
+cr_1,High income,2000.0,2000,UIS,99.40000152587888,,True
+cr_1,High income,2001.0,2001,UIS,99.40000152587888,,True
+cr_1,High income,2002.0,2002,UIS,99.40000152587888,,True
+cr_1,High income,2003.0,2003,UIS,99.5,,True
+cr_1,High income,2004.0,2004,UIS,99.5,,True
+cr_1,High income,2005.0,2005,UIS,99.5,,True
+cr_1,High income,2006.0,2006,UIS,99.5,,True
+cr_1,High income,2007.0,2007,UIS,99.5,,True
+cr_1,High income,2008.0,2008,UIS,99.5,,True
+cr_1,High income,2009.0,2009,UIS,99.5,,True
+cr_1,High income,2010.0,2010,UIS,99.5999984741211,,True
+cr_1,High income,2011.0,2011,UIS,99.5999984741211,,True
+cr_1,High income,2012.0,2012,UIS,99.5999984741211,,True
+cr_1,High income,2013.0,2013,UIS,99.5999984741211,,True
+cr_1,High income,2014.0,2014,UIS,99.5999984741211,,True
+cr_1,High income,2015.0,2015,UIS,99.5999984741211,,True
+cr_1,High income,2016.0,2016,UIS,99.5999984741211,,True
+cr_1,High income,2017.0,2017,UIS,99.5999984741211,,True
+cr_1,High income,2018.0,2018,UIS,99.5999984741211,,True
+cr_1,High income,2019.0,2019,UIS,99.69999694824216,,True
+cr_1,High income,2020.0,2020,UIS,99.69999694824216,,True
+cr_1,High income,2021.0,2021,UIS,99.69999694824216,,True
+cr_1,High income,2022.0,2022,UIS,99.69999694824216,,True
+cr_1,High income,2023.0,2023,UIS,99.69999694824216,,True
+cr_1,High income,2024.0,2024,UIS,99.69999694824216,,True
+cr_1,High income,2025.0,2025,UIS,99.69999694824216,,True
+cr_1,Low income,2000.0,2000,UIS,31.5,,True
+cr_1,Low income,2001.0,2001,UIS,32.5,,True
+cr_1,Low income,2002.0,2002,UIS,33.5,,True
+cr_1,Low income,2003.0,2003,UIS,34.70000076293945,,True
+cr_1,Low income,2004.0,2004,UIS,36.0,,True
+cr_1,Low income,2005.0,2005,UIS,37.29999923706056,,True
+cr_1,Low income,2006.0,2006,UIS,38.700000762939446,,True
+cr_1,Low income,2007.0,2007,UIS,40.200000762939446,,True
+cr_1,Low income,2008.0,2008,UIS,41.59999847412109,,True
+cr_1,Low income,2009.0,2009,UIS,43.0,,True
+cr_1,Low income,2010.0,2010,UIS,44.40000152587891,,True
+cr_1,Low income,2011.0,2011,UIS,45.700000762939446,,True
+cr_1,Low income,2012.0,2012,UIS,46.90000152587891,,True
+cr_1,Low income,2013.0,2013,UIS,48.0,,True
+cr_1,Low income,2014.0,2014,UIS,49.0,,True
+cr_1,Low income,2015.0,2015,UIS,50.09999847412109,,True
+cr_1,Low income,2016.0,2016,UIS,51.200000762939446,,True
+cr_1,Low income,2017.0,2017,UIS,52.29999923706056,,True
+cr_1,Low income,2018.0,2018,UIS,53.40000152587891,,True
+cr_1,Low income,2019.0,2019,UIS,54.5,,True
+cr_1,Low income,2020.0,2020,UIS,55.5,,True
+cr_1,Low income,2021.0,2021,UIS,56.59999847412109,,True
+cr_1,Low income,2022.0,2022,UIS,57.79999923706056,,True
+cr_1,Low income,2023.0,2023,UIS,58.90000152587891,,True
+cr_1,Low income,2024.0,2024,UIS,59.90000152587891,,True
+cr_1,Low income,2025.0,2025,UIS,60.90000152587891,,True
+cr_1,Lower middle income,2000.0,2000,UIS,66.4000015258789,,True
+cr_1,Lower middle income,2001.0,2001,UIS,67.69999694824219,,True
+cr_1,Lower middle income,2002.0,2002,UIS,69.0,,True
+cr_1,Lower middle income,2003.0,2003,UIS,70.19999694824219,,True
+cr_1,Lower middle income,2004.0,2004,UIS,71.5,,True
+cr_1,Lower middle income,2005.0,2005,UIS,72.69999694824217,,True
+cr_1,Lower middle income,2006.0,2006,UIS,73.80000305175781,,True
+cr_1,Lower middle income,2007.0,2007,UIS,74.90000152587889,,True
+cr_1,Lower middle income,2008.0,2008,UIS,75.90000152587889,,True
+cr_1,Lower middle income,2009.0,2009,UIS,76.90000152587889,,True
+cr_1,Lower middle income,2010.0,2010,UIS,77.80000305175781,,True
+cr_1,Lower middle income,2011.0,2011,UIS,78.69999694824217,,True
+cr_1,Lower middle income,2012.0,2012,UIS,79.5,,True
+cr_1,Lower middle income,2013.0,2013,UIS,80.30000305175781,,True
+cr_1,Lower middle income,2014.0,2014,UIS,81.0999984741211,,True
+cr_1,Lower middle income,2015.0,2015,UIS,81.90000152587889,,True
+cr_1,Lower middle income,2016.0,2016,UIS,82.5999984741211,,True
+cr_1,Lower middle income,2017.0,2017,UIS,83.30000305175781,,True
+cr_1,Lower middle income,2018.0,2018,UIS,84.0,,True
+cr_1,Lower middle income,2019.0,2019,UIS,84.5999984741211,,True
+cr_2,High income,2000.0,2000,UIS,95.5,,True
+cr_2,High income,2001.0,2001,UIS,95.69999694824216,,True
+cr_2,High income,2002.0,2002,UIS,95.8000030517578,,True
+cr_2,High income,2003.0,2003,UIS,96.0,,True
+cr_2,High income,2004.0,2004,UIS,96.0999984741211,,True
+cr_2,High income,2005.0,2005,UIS,96.3000030517578,,True
+cr_2,High income,2006.0,2006,UIS,96.40000152587888,,True
+cr_2,High income,2007.0,2007,UIS,96.5999984741211,,True
+cr_2,High income,2008.0,2008,UIS,96.69999694824216,,True
+cr_2,High income,2009.0,2009,UIS,96.90000152587888,,True
+cr_2,High income,2010.0,2010,UIS,97.0,,True
+cr_2,High income,2011.0,2011,UIS,97.0,,True
+cr_2,High income,2012.0,2012,UIS,97.0999984741211,,True
+cr_2,High income,2013.0,2013,UIS,97.19999694824216,,True
+cr_2,High income,2014.0,2014,UIS,97.3000030517578,,True
+cr_2,High income,2015.0,2015,UIS,97.3000030517578,,True
+cr_2,High income,2016.0,2016,UIS,97.40000152587888,,True
+cr_2,High income,2017.0,2017,UIS,97.40000152587888,,True
+cr_2,High income,2018.0,2018,UIS,97.5,,True
+cr_2,High income,2019.0,2019,UIS,97.5,,True
+cr_2,High income,2020.0,2020,UIS,97.5999984741211,,True
+cr_2,High income,2021.0,2021,UIS,97.69999694824216,,True
+cr_2,High income,2022.0,2022,UIS,97.8000030517578,,True
+cr_2,High income,2023.0,2023,UIS,97.8000030517578,,True
+cr_2,High income,2024.0,2024,UIS,97.90000152587888,,True
+cr_2,High income,2025.0,2025,UIS,98.0,,True
+cr_2,Low income,2000.0,2000,UIS,16.79999923706055,,True
+cr_2,Low income,2001.0,2001,UIS,17.29999923706055,,True
+cr_2,Low income,2002.0,2002,UIS,18.0,,True
+cr_2,Low income,2003.0,2003,UIS,18.70000076293945,,True
+cr_2,Low income,2004.0,2004,UIS,19.60000038146973,,True
+cr_2,Low income,2005.0,2005,UIS,20.5,,True
+cr_2,Low income,2006.0,2006,UIS,21.5,,True
+cr_2,Low income,2007.0,2007,UIS,22.5,,True
+cr_2,Low income,2008.0,2008,UIS,23.5,,True
+cr_2,Low income,2009.0,2009,UIS,24.39999961853027,,True
+cr_2,Low income,2010.0,2010,UIS,25.29999923706055,,True
+cr_2,Low income,2011.0,2011,UIS,26.20000076293945,,True
+cr_2,Low income,2012.0,2012,UIS,27.10000038146973,,True
+cr_2,Low income,2013.0,2013,UIS,27.89999961853027,,True
+cr_2,Low income,2014.0,2014,UIS,28.60000038146973,,True
+cr_2,Low income,2015.0,2015,UIS,29.29999923706055,,True
+cr_2,Low income,2016.0,2016,UIS,30.10000038146973,,True
+cr_2,Low income,2017.0,2017,UIS,30.89999961853027,,True
+cr_2,Low income,2018.0,2018,UIS,31.79999923706055,,True
+cr_2,Low income,2019.0,2019,UIS,32.70000076293945,,True
+cr_2,Low income,2020.0,2020,UIS,33.5,,True
+cr_2,Low income,2021.0,2021,UIS,34.29999923706055,,True
+cr_2,Low income,2022.0,2022,UIS,35.20000076293945,,True
+cr_2,Low income,2023.0,2023,UIS,36.0,,True
+cr_2,Low income,2024.0,2024,UIS,36.90000152587891,,True
+cr_2,Low income,2025.0,2025,UIS,37.700000762939446,,True
+cr_2,Lower middle income,2000.0,2000,UIS,48.90000152587891,,True
+cr_2,Lower middle income,2001.0,2001,UIS,50.200000762939446,,True
+cr_2,Lower middle income,2002.0,2002,UIS,51.59999847412109,,True
+cr_2,Lower middle income,2003.0,2003,UIS,52.90000152587891,,True
+cr_2,Lower middle income,2004.0,2004,UIS,54.09999847412109,,True
+cr_2,Lower middle income,2005.0,2005,UIS,55.5,,True
+cr_2,Lower middle income,2006.0,2006,UIS,56.90000152587891,,True
+cr_2,Lower middle income,2007.0,2007,UIS,58.29999923706056,,True
+cr_2,Lower middle income,2008.0,2008,UIS,59.79999923706056,,True
+cr_2,Lower middle income,2009.0,2009,UIS,61.09999847412109,,True
+cr_2,Lower middle income,2010.0,2010,UIS,62.5,,True
+cr_2,Lower middle income,2011.0,2011,UIS,63.90000152587891,,True
+cr_2,Lower middle income,2012.0,2012,UIS,65.19999694824219,,True
+cr_2,Lower middle income,2013.0,2013,UIS,66.4000015258789,,True
+cr_2,Lower middle income,2014.0,2014,UIS,67.5999984741211,,True
+cr_2,Lower middle income,2015.0,2015,UIS,68.69999694824219,,True
+cr_2,Lower middle income,2016.0,2016,UIS,69.69999694824219,,True
+cr_2,Lower middle income,2017.0,2017,UIS,70.69999694824219,,True
+cr_2,Lower middle income,2018.0,2018,UIS,71.69999694824219,,True
+cr_2,Lower middle income,2019.0,2019,UIS,72.69999694824217,,True
+cr_3,High income,2000.0,2000,UIS,82.90000152587889,,True
+cr_3,High income,2001.0,2001,UIS,83.40000152587889,,True
+cr_3,High income,2002.0,2002,UIS,83.69999694824217,,True
+cr_3,High income,2003.0,2003,UIS,84.0,,True
+cr_3,High income,2004.0,2004,UIS,84.19999694824217,,True
+cr_3,High income,2005.0,2005,UIS,84.5,,True
+cr_3,High income,2006.0,2006,UIS,84.69999694824217,,True
+cr_3,High income,2007.0,2007,UIS,84.90000152587889,,True
+cr_3,High income,2008.0,2008,UIS,85.0999984741211,,True
+cr_3,High income,2009.0,2009,UIS,85.30000305175781,,True
+cr_3,High income,2010.0,2010,UIS,85.5999984741211,,True
+cr_3,High income,2011.0,2011,UIS,86.0,,True
+cr_3,High income,2012.0,2012,UIS,86.40000152587889,,True
+cr_3,High income,2013.0,2013,UIS,86.80000305175781,,True
+cr_3,High income,2014.0,2014,UIS,87.0999984741211,,True
+cr_3,High income,2015.0,2015,UIS,87.5,,True
+cr_3,High income,2016.0,2016,UIS,87.69999694824217,,True
+cr_3,High income,2017.0,2017,UIS,87.80000305175781,,True
+cr_3,High income,2018.0,2018,UIS,88.0,,True
+cr_3,High income,2019.0,2019,UIS,88.19999694824217,,True
+cr_3,High income,2020.0,2020,UIS,88.5,,True
+cr_3,High income,2021.0,2021,UIS,88.69999694824217,,True
+cr_3,High income,2022.0,2022,UIS,88.90000152587889,,True
+cr_3,High income,2023.0,2023,UIS,89.0999984741211,,True
+cr_3,High income,2024.0,2024,UIS,89.30000305175781,,True
+cr_3,High income,2025.0,2025,UIS,89.5,,True
+cr_3,Low income,2000.0,2000,UIS,9.800000190734863,,True
+cr_3,Low income,2001.0,2001,UIS,10.0,,True
+cr_3,Low income,2002.0,2002,UIS,10.30000019073486,,True
+cr_3,Low income,2003.0,2003,UIS,10.5,,True
+cr_3,Low income,2004.0,2004,UIS,10.89999961853027,,True
+cr_3,Low income,2005.0,2005,UIS,11.30000019073486,,True
+cr_3,Low income,2006.0,2006,UIS,11.69999980926514,,True
+cr_3,Low income,2007.0,2007,UIS,12.30000019073486,,True
+cr_3,Low income,2008.0,2008,UIS,12.80000019073486,,True
+cr_3,Low income,2009.0,2009,UIS,13.39999961853027,,True
+cr_3,Low income,2010.0,2010,UIS,14.0,,True
+cr_3,Low income,2011.0,2011,UIS,14.60000038146973,,True
+cr_3,Low income,2012.0,2012,UIS,15.0,,True
+cr_3,Low income,2013.0,2013,UIS,15.39999961853027,,True
+cr_3,Low income,2014.0,2014,UIS,15.80000019073486,,True
+cr_3,Low income,2015.0,2015,UIS,16.20000076293945,,True
+cr_3,Low income,2016.0,2016,UIS,16.70000076293945,,True
+cr_3,Low income,2017.0,2017,UIS,17.20000076293945,,True
+cr_3,Low income,2018.0,2018,UIS,17.70000076293945,,True
+cr_3,Low income,2019.0,2019,UIS,18.20000076293945,,True
+cr_3,Low income,2020.0,2020,UIS,18.60000038146973,,True
+cr_3,Low income,2021.0,2021,UIS,19.10000038146973,,True
+cr_3,Low income,2022.0,2022,UIS,19.60000038146973,,True
+cr_3,Low income,2023.0,2023,UIS,20.0,,True
+cr_3,Low income,2024.0,2024,UIS,20.39999961853027,,True
+cr_3,Low income,2025.0,2025,UIS,20.79999923706055,,True
+cr_3,Lower middle income,2000.0,2000,UIS,25.39999961853027,,True
+cr_3,Lower middle income,2001.0,2001,UIS,26.10000038146973,,True
+cr_3,Lower middle income,2002.0,2002,UIS,26.89999961853027,,True
+cr_3,Lower middle income,2003.0,2003,UIS,27.79999923706055,,True
+cr_3,Lower middle income,2004.0,2004,UIS,28.70000076293945,,True
+cr_3,Lower middle income,2005.0,2005,UIS,29.70000076293945,,True
+cr_3,Lower middle income,2006.0,2006,UIS,30.79999923706055,,True
+cr_3,Lower middle income,2007.0,2007,UIS,31.89999961853027,,True
+cr_3,Lower middle income,2008.0,2008,UIS,33.20000076293945,,True
+cr_3,Lower middle income,2009.0,2009,UIS,34.5,,True
+cr_3,Lower middle income,2010.0,2010,UIS,36.0,,True
+cr_3,Lower middle income,2011.0,2011,UIS,37.40000152587891,,True
+cr_3,Lower middle income,2012.0,2012,UIS,38.90000152587891,,True
+cr_3,Lower middle income,2013.0,2013,UIS,40.29999923706056,,True
+cr_3,Lower middle income,2014.0,2014,UIS,41.79999923706056,,True
+cr_3,Lower middle income,2015.0,2015,UIS,43.40000152587891,,True
+cr_3,Lower middle income,2016.0,2016,UIS,44.79999923706056,,True
+cr_3,Lower middle income,2017.0,2017,UIS,46.09999847412109,,True
+cr_3,Lower middle income,2018.0,2018,UIS,47.5,,True
+cr_3,Lower middle income,2019.0,2019,UIS,48.90000152587891,,True
+cr_3,Lower middle income,2020.0,2020,UIS,50.200000762939446,,True
+cr_3,Lower middle income,2021.0,2021,UIS,51.40000152587891,,True
+cr_3,Lower middle income,2022.0,2022,UIS,52.5,,True
+cr_3,Lower middle income,2023.0,2023,UIS,53.5,,True
+cr_3,Lower middle income,2024.0,2024,UIS,54.40000152587891,,True
+cr_3,Lower middle income,2025.0,2025,UIS,55.29999923706056,,True
+cr_3,Upper middle income,2000.0,2000,UIS,36.5,,True
+cr_3,Upper middle income,2001.0,2001,UIS,37.79999923706056,,True
+cr_3,Upper middle income,2002.0,2002,UIS,38.700000762939446,,True
+cr_3,Upper middle income,2003.0,2003,UIS,39.59999847412109,,True
+cr_3,Upper middle income,2004.0,2004,UIS,40.700000762939446,,True
+cr_3,Upper middle income,2005.0,2005,UIS,41.79999923706056,,True
+cr_3,Upper middle income,2006.0,2006,UIS,43.0,,True
+cr_3,Upper middle income,2007.0,2007,UIS,44.5,,True
+cr_3,Upper middle income,2008.0,2008,UIS,46.200000762939446,,True
+cr_3,Upper middle income,2009.0,2009,UIS,48.29999923706056,,True
+cr_3,Upper middle income,2010.0,2010,UIS,50.700000762939446,,True
+cr_3,Upper middle income,2011.0,2011,UIS,53.40000152587891,,True
+cr_3,Upper middle income,2012.0,2012,UIS,56.09999847412109,,True
+cr_3,Upper middle income,2013.0,2013,UIS,58.59999847412109,,True
+cr_3,Upper middle income,2014.0,2014,UIS,60.59999847412109,,True
+cr_3,Upper middle income,2015.0,2015,UIS,62.5,,True
+cr_3,Upper middle income,2016.0,2016,UIS,64.4000015258789,,True
+cr_3,Upper middle income,2017.0,2017,UIS,66.30000305175781,,True
+cr_3,Upper middle income,2018.0,2018,UIS,68.0999984741211,,True
+cr_3,Upper middle income,2019.0,2019,UIS,69.80000305175781,,True
+cr_3,Upper middle income,2020.0,2020,UIS,71.5,,True
+cr_3,Upper middle income,2021.0,2021,UIS,73.0,,True
+cr_3,Upper middle income,2022.0,2022,UIS,74.30000305175781,,True
+cr_3,Upper middle income,2023.0,2023,UIS,75.5999984741211,,True
+cr_3,Upper middle income,2024.0,2024,UIS,76.69999694824217,,True
+cr_3,Upper middle income,2025.0,2025,UIS,77.80000305175781,,True
+ger_tertiary,High income,2000.0,2000,UIS,56.61915969848633,,True
+ger_tertiary,High income,2001.0,2001,UIS,59.51390838623047,,True
+ger_tertiary,High income,2002.0,2002,UIS,62.52764129638672,,True
+ger_tertiary,High income,2003.0,2003,UIS,64.60868072509766,,True
+ger_tertiary,High income,2004.0,2004,UIS,65.9248275756836,,True
+ger_tertiary,High income,2005.0,2005,UIS,66.98193359375,,True
+ger_tertiary,High income,2006.0,2006,UIS,68.32157135009766,,True
+ger_tertiary,High income,2007.0,2007,UIS,69.45185089111328,,True
+ger_tertiary,High income,2008.0,2008,UIS,70.38249969482422,,True
+ger_tertiary,High income,2009.0,2009,UIS,71.66956329345703,,True
+ger_tertiary,High income,2010.0,2010,UIS,72.72506713867188,,True
+ger_tertiary,High income,2011.0,2011,UIS,73.46730804443358,,True
+ger_tertiary,High income,2012.0,2012,UIS,73.9660415649414,,True
+ger_tertiary,High income,2013.0,2013,UIS,74.67115020751953,,True
+ger_tertiary,High income,2014.0,2014,UIS,75.57222747802734,,True
+ger_tertiary,High income,2015.0,2015,UIS,76.16471099853516,,True
+ger_tertiary,High income,2016.0,2016,UIS,76.81881713867188,,True
+ger_tertiary,High income,2017.0,2017,UIS,76.98162841796875,,True
+ger_tertiary,High income,2018.0,2018,UIS,77.31137084960938,,True
+ger_tertiary,High income,2019.0,2019,UIS,78.1505126953125,,True
+ger_tertiary,High income,2020.0,2020,UIS,78.8942108154297,,True
+ger_tertiary,High income,2021.0,2021,UIS,80.3660430908203,,True
+ger_tertiary,High income,2022.0,2022,UIS,80.00000762939453,,True
+ger_tertiary,High income,2023.0,2023,UIS,81.38265991210938,,True
+ger_tertiary,High income,2024.0,2024,UIS,82.03565216064453,,True
+ger_tertiary,Low income,2000.0,2000,UIS,4.487289905548096,,True
+ger_tertiary,Low income,2001.0,2001,UIS,4.717830181121825,,True
+ger_tertiary,Low income,2002.0,2002,UIS,4.921110153198241,,True
+ger_tertiary,Low income,2003.0,2003,UIS,5.086289882659912,,True
+ger_tertiary,Low income,2004.0,2004,UIS,5.431690216064453,,True
+ger_tertiary,Low income,2005.0,2005,UIS,5.809549808502196,,True
+ger_tertiary,Low income,2006.0,2006,UIS,6.186279773712158,,True
+ger_tertiary,Low income,2007.0,2007,UIS,6.419290065765381,,True
+ger_tertiary,Low income,2008.0,2008,UIS,6.86619997024536,,True
+ger_tertiary,Low income,2009.0,2009,UIS,7.437930107116699,,True
+ger_tertiary,Low income,2010.0,2010,UIS,7.939579963684082,,True
+ger_tertiary,Low income,2011.0,2011,UIS,8.074080467224121,,True
+ger_tertiary,Low income,2012.0,2012,UIS,8.427760124206543,,True
+ger_tertiary,Low income,2013.0,2013,UIS,8.531749725341797,,True
+ger_tertiary,Low income,2014.0,2014,UIS,8.910110473632812,,True
+ger_tertiary,Low income,2015.0,2015,UIS,8.86390972137451,,True
+ger_tertiary,Low income,2016.0,2016,UIS,8.713170051574707,,True
+ger_tertiary,Low income,2017.0,2017,UIS,8.794670104980467,,True
+ger_tertiary,Low income,2018.0,2018,UIS,8.88230037689209,,True
+ger_tertiary,Low income,2019.0,2019,UIS,9.013139724731444,,True
+ger_tertiary,Low income,2020.0,2020,UIS,9.197970390319824,,True
+ger_tertiary,Low income,2021.0,2021,UIS,9.280150413513184,,True
+ger_tertiary,Lower middle income,2000.0,2000,UIS,9.763970375061035,,True
+ger_tertiary,Lower middle income,2001.0,2001,UIS,10.04356002807617,,True
+ger_tertiary,Lower middle income,2002.0,2002,UIS,10.42852973937988,,True
+ger_tertiary,Lower middle income,2003.0,2003,UIS,10.66996955871582,,True
+ger_tertiary,Lower middle income,2004.0,2004,UIS,11.06087017059326,,True
+ger_tertiary,Lower middle income,2005.0,2005,UIS,11.27116012573242,,True
+ger_tertiary,Lower middle income,2006.0,2006,UIS,11.84819984436035,,True
+ger_tertiary,Lower middle income,2007.0,2007,UIS,12.93418025970459,,True
+ger_tertiary,Lower middle income,2008.0,2008,UIS,14.095339775085447,,True
+ger_tertiary,Lower middle income,2009.0,2009,UIS,14.89295959472656,,True
+ger_tertiary,Lower middle income,2010.0,2010,UIS,16.17506980895996,,True
+ger_tertiary,Lower middle income,2011.0,2011,UIS,18.60260009765625,,True
+ger_tertiary,Lower middle income,2012.0,2012,UIS,19.55113983154297,,True
+ger_tertiary,Lower middle income,2013.0,2013,UIS,19.659769058227536,,True
+ger_tertiary,Lower middle income,2014.0,2014,UIS,20.786859512329105,,True
+ger_tertiary,Lower middle income,2015.0,2015,UIS,21.69710922241211,,True
+ger_tertiary,Lower middle income,2016.0,2016,UIS,21.85190963745117,,True
+ger_tertiary,Lower middle income,2017.0,2017,UIS,22.03199958801269,,True
+ger_tertiary,Lower middle income,2018.0,2018,UIS,22.33859062194824,,True
+ger_tertiary,Lower middle income,2019.0,2019,UIS,23.10195922851563,,True
+ger_tertiary,Lower middle income,2020.0,2020,UIS,23.790449142456048,,True
+ger_tertiary,Lower middle income,2021.0,2021,UIS,24.95808029174805,,True
+rofst_1,High income,2000.0,2000,UIS,3.400000095367432,,True
+rofst_1,High income,2001.0,2001,UIS,3.599999904632568,,True
+rofst_1,High income,2002.0,2002,UIS,3.400000095367432,,True
+rofst_1,High income,2003.0,2003,UIS,2.700000047683716,,True
+rofst_1,High income,2004.0,2004,UIS,2.700000047683716,,True
+rofst_1,High income,2005.0,2005,UIS,2.200000047683716,,True
+rofst_1,High income,2006.0,2006,UIS,2.099999904632568,,True
+rofst_1,High income,2007.0,2007,UIS,2.099999904632568,,True
+rofst_1,High income,2008.0,2008,UIS,2.099999904632568,,True
+rofst_1,High income,2009.0,2009,UIS,2.0,,True
+rofst_1,High income,2010.0,2010,UIS,2.0,,True
+rofst_1,High income,2011.0,2011,UIS,1.899999976158142,,True
+rofst_1,High income,2012.0,2012,UIS,1.799999952316284,,True
+rofst_1,High income,2013.0,2013,UIS,1.799999952316284,,True
+rofst_1,High income,2014.0,2014,UIS,1.700000047683716,,True
+rofst_1,High income,2015.0,2015,UIS,1.600000023841858,,True
+rofst_1,High income,2016.0,2016,UIS,1.600000023841858,,True
+rofst_1,High income,2017.0,2017,UIS,1.5,,True
+rofst_1,High income,2018.0,2018,UIS,1.600000023841858,,True
+rofst_1,High income,2019.0,2019,UIS,1.600000023841858,,True
+rofst_1,High income,2020.0,2020,UIS,1.700000047683716,,True
+rofst_1,High income,2021.0,2021,UIS,1.899999976158142,,True
+rofst_1,High income,2022.0,2022,UIS,2.099999904632568,,True
+rofst_1,High income,2023.0,2023,UIS,2.299999952316284,,True
+rofst_1,High income,2024.0,2024,UIS,2.400000095367432,,True
+rofst_1,High income,2025.0,2025,UIS,2.5,,True
+rofst_1,Low income,2000.0,2000,UIS,44.59999847412109,,True
+rofst_1,Low income,2001.0,2001,UIS,42.40000152587891,,True
+rofst_1,Low income,2002.0,2002,UIS,40.29999923706056,,True
+rofst_1,Low income,2003.0,2003,UIS,38.700000762939446,,True
+rofst_1,Low income,2004.0,2004,UIS,36.700000762939446,,True
+rofst_1,Low income,2005.0,2005,UIS,34.79999923706055,,True
+rofst_1,Low income,2006.0,2006,UIS,33.09999847412109,,True
+rofst_1,Low income,2007.0,2007,UIS,31.5,,True
+rofst_1,Low income,2008.0,2008,UIS,30.0,,True
+rofst_1,Low income,2009.0,2009,UIS,28.70000076293945,,True
+rofst_1,Low income,2010.0,2010,UIS,27.79999923706055,,True
+rofst_1,Low income,2011.0,2011,UIS,27.10000038146973,,True
+rofst_1,Low income,2012.0,2012,UIS,26.5,,True
+rofst_1,Low income,2013.0,2013,UIS,26.10000038146973,,True
+rofst_1,Low income,2014.0,2014,UIS,25.60000038146973,,True
+rofst_1,Low income,2015.0,2015,UIS,25.60000038146973,,True
+rofst_1,Low income,2016.0,2016,UIS,25.60000038146973,,True
+rofst_1,Low income,2017.0,2017,UIS,25.5,,True
+rofst_1,Low income,2018.0,2018,UIS,25.5,,True
+rofst_1,Low income,2019.0,2019,UIS,25.5,,True
+rofst_1,Low income,2020.0,2020,UIS,25.29999923706055,,True
+rofst_1,Low income,2021.0,2021,UIS,25.0,,True
+rofst_1,Low income,2022.0,2022,UIS,25.0,,True
+rofst_1,Low income,2023.0,2023,UIS,24.70000076293945,,True
+rofst_1,Low income,2024.0,2024,UIS,24.39999961853027,,True
+rofst_1,Low income,2025.0,2025,UIS,24.10000038146973,,True
+rofst_1,Lower middle income,2000.0,2000,UIS,18.5,,True
+rofst_1,Lower middle income,2001.0,2001,UIS,17.60000038146973,,True
+rofst_1,Lower middle income,2002.0,2002,UIS,16.89999961853027,,True
+rofst_1,Lower middle income,2003.0,2003,UIS,16.29999923706055,,True
+rofst_1,Lower middle income,2004.0,2004,UIS,15.39999961853027,,True
+rofst_1,Lower middle income,2005.0,2005,UIS,14.69999980926514,,True
+rofst_1,Lower middle income,2006.0,2006,UIS,14.0,,True
+rofst_1,Lower middle income,2007.0,2007,UIS,13.19999980926514,,True
+rofst_1,Lower middle income,2008.0,2008,UIS,12.5,,True
+rofst_1,Lower middle income,2009.0,2009,UIS,11.89999961853027,,True
+rofst_1,Lower middle income,2010.0,2010,UIS,11.19999980926514,,True
+rofst_1,Lower middle income,2011.0,2011,UIS,10.69999980926514,,True
+rofst_1,Lower middle income,2012.0,2012,UIS,10.30000019073486,,True
+rofst_1,Lower middle income,2013.0,2013,UIS,10.10000038146973,,True
+rofst_1,Lower middle income,2014.0,2014,UIS,9.899999618530272,,True
+rofst_1,Lower middle income,2015.0,2015,UIS,9.699999809265137,,True
+rofst_2,High income,2000.0,2000,UIS,3.799999952316284,,True
+rofst_2,High income,2001.0,2001,UIS,3.200000047683716,,True
+rofst_2,High income,2002.0,2002,UIS,3.0,,True
+rofst_2,High income,2003.0,2003,UIS,3.5,,True
+rofst_2,High income,2004.0,2004,UIS,2.900000095367432,,True
+rofst_2,High income,2005.0,2005,UIS,3.0,,True
+rofst_2,High income,2006.0,2006,UIS,2.799999952316284,,True
+rofst_2,High income,2007.0,2007,UIS,2.599999904632568,,True
+rofst_2,High income,2008.0,2008,UIS,2.5,,True
+rofst_2,High income,2009.0,2009,UIS,2.200000047683716,,True
+rofst_2,High income,2010.0,2010,UIS,1.899999976158142,,True
+rofst_2,High income,2011.0,2011,UIS,2.0,,True
+rofst_2,High income,2012.0,2012,UIS,2.099999904632568,,True
+rofst_2,High income,2013.0,2013,UIS,2.099999904632568,,True
+rofst_2,High income,2014.0,2014,UIS,2.099999904632568,,True
+rofst_2,High income,2015.0,2015,UIS,2.099999904632568,,True
+rofst_2,High income,2016.0,2016,UIS,2.0,,True
+rofst_2,High income,2017.0,2017,UIS,1.899999976158142,,True
+rofst_2,High income,2018.0,2018,UIS,1.799999952316284,,True
+rofst_2,High income,2019.0,2019,UIS,1.700000047683716,,True
+rofst_2,High income,2020.0,2020,UIS,1.600000023841858,,True
+rofst_2,High income,2021.0,2021,UIS,1.600000023841858,,True
+rofst_2,High income,2022.0,2022,UIS,1.5,,True
+rofst_2,High income,2023.0,2023,UIS,1.5,,True
+rofst_2,High income,2024.0,2024,UIS,1.700000047683716,,True
+rofst_2,High income,2025.0,2025,UIS,1.899999976158142,,True
+rofst_2,Low income,2000.0,2000,UIS,51.29999923706056,,True
+rofst_2,Low income,2001.0,2001,UIS,50.0,,True
+rofst_2,Low income,2002.0,2002,UIS,48.40000152587891,,True
+rofst_2,Low income,2003.0,2003,UIS,45.5,,True
+rofst_2,Low income,2004.0,2004,UIS,43.700000762939446,,True
+rofst_2,Low income,2005.0,2005,UIS,42.200000762939446,,True
+rofst_2,Low income,2006.0,2006,UIS,40.79999923706056,,True
+rofst_2,Low income,2007.0,2007,UIS,39.5,,True
+rofst_2,Low income,2008.0,2008,UIS,38.40000152587891,,True
+rofst_2,Low income,2009.0,2009,UIS,37.40000152587891,,True
+rofst_2,Low income,2010.0,2010,UIS,36.59999847412109,,True
+rofst_2,Low income,2011.0,2011,UIS,36.09999847412109,,True
+rofst_2,Low income,2012.0,2012,UIS,35.79999923706055,,True
+rofst_2,Low income,2013.0,2013,UIS,35.5,,True
+rofst_2,Low income,2014.0,2014,UIS,35.90000152587891,,True
+rofst_2,Low income,2015.0,2015,UIS,36.09999847412109,,True
+rofst_2,Low income,2016.0,2016,UIS,36.700000762939446,,True
+rofst_2,Low income,2017.0,2017,UIS,37.29999923706056,,True
+rofst_2,Low income,2018.0,2018,UIS,37.79999923706056,,True
+rofst_2,Low income,2019.0,2019,UIS,38.29999923706056,,True
+rofst_2,Low income,2020.0,2020,UIS,39.09999847412109,,True
+rofst_2,Low income,2021.0,2021,UIS,39.79999923706056,,True
+rofst_2,Low income,2022.0,2022,UIS,41.5,,True
+rofst_2,Low income,2023.0,2023,UIS,41.79999923706056,,True
+rofst_2,Low income,2024.0,2024,UIS,42.0,,True
+rofst_2,Low income,2025.0,2025,UIS,41.700000762939446,,True
+rofst_2,Lower middle income,2000.0,2000,UIS,24.20000076293945,,True
+rofst_2,Lower middle income,2001.0,2001,UIS,22.70000076293945,,True
+rofst_2,Lower middle income,2002.0,2002,UIS,21.10000038146973,,True
+rofst_2,Lower middle income,2003.0,2003,UIS,19.60000038146973,,True
+rofst_2,Lower middle income,2004.0,2004,UIS,18.60000038146973,,True
+rofst_2,Lower middle income,2005.0,2005,UIS,18.0,,True
+rofst_2,Lower middle income,2006.0,2006,UIS,17.60000038146973,,True
+rofst_2,Lower middle income,2007.0,2007,UIS,17.10000038146973,,True
+rofst_2,Lower middle income,2008.0,2008,UIS,16.29999923706055,,True
+rofst_2,Lower middle income,2009.0,2009,UIS,15.60000038146973,,True
+rofst_2,Lower middle income,2010.0,2010,UIS,15.10000038146973,,True
+rofst_2,Lower middle income,2011.0,2011,UIS,14.69999980926514,,True
+rofst_2,Lower middle income,2012.0,2012,UIS,14.19999980926514,,True
+rofst_2,Lower middle income,2013.0,2013,UIS,13.5,,True
+rofst_2,Lower middle income,2014.0,2014,UIS,12.89999961853027,,True
+rofst_2,Lower middle income,2015.0,2015,UIS,12.69999980926514,,True
+rofst_2,Lower middle income,2016.0,2016,UIS,12.69999980926514,,True
+rofst_2,Lower middle income,2017.0,2017,UIS,12.60000038146973,,True
+rofst_2,Lower middle income,2018.0,2018,UIS,12.60000038146973,,True
+rofst_2,Lower middle income,2019.0,2019,UIS,12.5,,True
+rofst_2,Lower middle income,2020.0,2020,UIS,12.5,,True
+rofst_2,Lower middle income,2021.0,2021,UIS,12.39999961853027,,True
+rofst_2,Lower middle income,2022.0,2022,UIS,12.30000019073486,,True
+rofst_2,Lower middle income,2023.0,2023,UIS,12.10000038146973,,True
+rofst_2,Lower middle income,2024.0,2024,UIS,11.89999961853027,,True
+rofst_2,Lower middle income,2025.0,2025,UIS,11.60000038146973,,True
+rofst_2,Upper middle income,2000.0,2000,UIS,11.80000019073486,,True
+rofst_2,Upper middle income,2001.0,2001,UIS,10.69999980926514,,True
+rofst_2,Upper middle income,2002.0,2002,UIS,9.899999618530272,,True
+rofst_2,Upper middle income,2003.0,2003,UIS,9.300000190734863,,True
+rofst_2,Upper middle income,2004.0,2004,UIS,9.199999809265137,,True
+rofst_2,Upper middle income,2005.0,2005,UIS,9.300000190734863,,True
+rofst_2,Upper middle income,2006.0,2006,UIS,9.5,,True
+rofst_2,Upper middle income,2007.0,2007,UIS,9.600000381469728,,True
+rofst_2,Upper middle income,2008.0,2008,UIS,9.199999809265137,,True
+rofst_2,Upper middle income,2009.0,2009,UIS,8.699999809265137,,True
+rofst_2,Upper middle income,2010.0,2010,UIS,8.399999618530273,,True
+rofst_2,Upper middle income,2011.0,2011,UIS,7.900000095367431,,True
+rofst_2,Upper middle income,2012.0,2012,UIS,7.199999809265137,,True
+rofst_2,Upper middle income,2013.0,2013,UIS,6.400000095367432,,True
+rofst_2,Upper middle income,2014.0,2014,UIS,5.900000095367432,,True
+rofst_2,Upper middle income,2015.0,2015,UIS,5.699999809265137,,True
+rofst_2,Upper middle income,2016.0,2016,UIS,5.800000190734863,,True
+rofst_2,Upper middle income,2017.0,2017,UIS,5.900000095367432,,True
+rofst_2,Upper middle income,2018.0,2018,UIS,5.900000095367432,,True
+rofst_2,Upper middle income,2019.0,2019,UIS,6.0,,True
+rofst_2,Upper middle income,2020.0,2020,UIS,6.199999809265137,,True
+rofst_2,Upper middle income,2021.0,2021,UIS,6.199999809265137,,True
+rofst_2,Upper middle income,2022.0,2022,UIS,6.099999904632568,,True
+rofst_2,Upper middle income,2023.0,2023,UIS,6.0,,True
+rofst_2,Upper middle income,2024.0,2024,UIS,6.0,,True
+rofst_2,Upper middle income,2025.0,2025,UIS,5.900000095367432,,True
+rofst_3,High income,2000.0,2000,UIS,11.0,,True
+rofst_3,High income,2001.0,2001,UIS,10.80000019073486,,True
+rofst_3,High income,2002.0,2002,UIS,10.5,,True
+rofst_3,High income,2003.0,2003,UIS,9.899999618530272,,True
+rofst_3,High income,2004.0,2004,UIS,9.199999809265137,,True
+rofst_3,High income,2005.0,2005,UIS,8.399999618530273,,True
+rofst_3,High income,2006.0,2006,UIS,8.100000381469727,,True
+rofst_3,High income,2007.0,2007,UIS,8.199999809265137,,True
+rofst_3,High income,2008.0,2008,UIS,8.199999809265137,,True
+rofst_3,High income,2009.0,2009,UIS,8.300000190734863,,True
+rofst_3,High income,2010.0,2010,UIS,8.0,,True
+rofst_3,High income,2011.0,2011,UIS,7.199999809265137,,True
+rofst_3,High income,2012.0,2012,UIS,6.5,,True
+rofst_3,High income,2013.0,2013,UIS,6.0,,True
+rofst_3,High income,2014.0,2014,UIS,5.800000190734863,,True
+rofst_3,High income,2015.0,2015,UIS,5.699999809265137,,True
+rofst_3,High income,2016.0,2016,UIS,5.800000190734863,,True
+rofst_3,High income,2017.0,2017,UIS,5.800000190734863,,True
+rofst_3,High income,2018.0,2018,UIS,5.699999809265137,,True
+rofst_3,High income,2019.0,2019,UIS,5.5,,True
+rofst_3,High income,2020.0,2020,UIS,5.300000190734863,,True
+rofst_3,High income,2021.0,2021,UIS,5.300000190734863,,True
+rofst_3,High income,2022.0,2022,UIS,5.199999809265137,,True
+rofst_3,High income,2023.0,2023,UIS,5.099999904632568,,True
+rofst_3,High income,2024.0,2024,UIS,5.0,,True
+rofst_3,High income,2025.0,2025,UIS,4.900000095367432,,True
+rofst_3,Low income,2000.0,2000,UIS,65.19999694824219,,True
+rofst_3,Low income,2001.0,2001,UIS,64.69999694824219,,True
+rofst_3,Low income,2002.0,2002,UIS,64.30000305175781,,True
+rofst_3,Low income,2003.0,2003,UIS,63.79999923706056,,True
+rofst_3,Low income,2004.0,2004,UIS,63.0,,True
+rofst_3,Low income,2005.0,2005,UIS,61.79999923706056,,True
+rofst_3,Low income,2006.0,2006,UIS,60.40000152587891,,True
+rofst_3,Low income,2007.0,2007,UIS,59.0,,True
+rofst_3,Low income,2008.0,2008,UIS,57.79999923706056,,True
+rofst_3,Low income,2009.0,2009,UIS,56.90000152587891,,True
+rofst_3,Low income,2010.0,2010,UIS,55.90000152587891,,True
+rofst_3,Low income,2011.0,2011,UIS,55.09999847412109,,True
+rofst_3,Low income,2012.0,2012,UIS,54.59999847412109,,True
+rofst_3,Low income,2013.0,2013,UIS,54.200000762939446,,True
+rofst_3,Low income,2014.0,2014,UIS,54.700000762939446,,True
+rofst_3,Low income,2015.0,2015,UIS,54.700000762939446,,True
+rofst_3,Low income,2016.0,2016,UIS,54.700000762939446,,True
+rofst_3,Low income,2017.0,2017,UIS,54.700000762939446,,True
+rofst_3,Low income,2018.0,2018,UIS,54.90000152587891,,True
+rofst_3,Low income,2019.0,2019,UIS,55.09999847412109,,True
+rofst_3,Low income,2020.0,2020,UIS,55.90000152587891,,True
+rofst_3,Low income,2021.0,2021,UIS,56.0,,True
+rofst_3,Low income,2022.0,2022,UIS,56.40000152587891,,True
+rofst_3,Low income,2023.0,2023,UIS,56.09999847412109,,True
+rofst_3,Low income,2024.0,2024,UIS,55.90000152587891,,True
+rofst_3,Low income,2025.0,2025,UIS,55.79999923706056,,True
+rofst_3,Lower middle income,2000.0,2000,UIS,50.200000762939446,,True
+rofst_3,Lower middle income,2001.0,2001,UIS,48.40000152587891,,True
+rofst_3,Lower middle income,2002.0,2002,UIS,46.5,,True
+rofst_3,Lower middle income,2003.0,2003,UIS,44.5,,True
+rofst_3,Lower middle income,2004.0,2004,UIS,42.700000762939446,,True
+rofst_3,Lower middle income,2005.0,2005,UIS,41.0,,True
+rofst_3,Lower middle income,2006.0,2006,UIS,39.29999923706056,,True
+rofst_3,Lower middle income,2007.0,2007,UIS,38.40000152587891,,True
+rofst_3,Lower middle income,2008.0,2008,UIS,38.0,,True
+rofst_3,Lower middle income,2009.0,2009,UIS,37.700000762939446,,True
+rofst_3,Lower middle income,2010.0,2010,UIS,37.200000762939446,,True
+rofst_3,Lower middle income,2011.0,2011,UIS,36.5,,True
+rofst_3,Lower middle income,2012.0,2012,UIS,35.79999923706055,,True
+rofst_3,Lower middle income,2013.0,2013,UIS,35.29999923706055,,True
+rofst_3,Lower middle income,2014.0,2014,UIS,34.79999923706055,,True
+rofst_3,Lower middle income,2015.0,2015,UIS,33.90000152587891,,True
+rofst_3,Lower middle income,2016.0,2016,UIS,33.0,,True
+rofst_3,Lower middle income,2017.0,2017,UIS,32.20000076293945,,True
+rofst_3,Lower middle income,2018.0,2018,UIS,31.79999923706055,,True
+rofst_3,Lower middle income,2019.0,2019,UIS,31.60000038146973,,True
+rofst_3,Lower middle income,2020.0,2020,UIS,31.39999961853027,,True
+rofst_3,Lower middle income,2021.0,2021,UIS,31.20000076293945,,True
+rofst_3,Lower middle income,2022.0,2022,UIS,31.10000038146973,,True
+rofst_3,Lower middle income,2023.0,2023,UIS,31.0,,True
+rofst_3,Lower middle income,2024.0,2024,UIS,30.70000076293945,,True
+rofst_3,Lower middle income,2025.0,2025,UIS,30.39999961853027,,True
+rofst_3,Upper middle income,2000.0,2000,UIS,40.90000152587891,,True
+rofst_3,Upper middle income,2001.0,2001,UIS,37.79999923706056,,True
+rofst_3,Upper middle income,2002.0,2002,UIS,34.40000152587891,,True
+rofst_3,Upper middle income,2003.0,2003,UIS,31.20000076293945,,True
+rofst_3,Upper middle income,2004.0,2004,UIS,28.89999961853027,,True
+rofst_3,Upper middle income,2005.0,2005,UIS,27.0,,True
+rofst_3,Upper middle income,2006.0,2006,UIS,25.79999923706055,,True
+rofst_3,Upper middle income,2007.0,2007,UIS,25.79999923706055,,True
+rofst_3,Upper middle income,2008.0,2008,UIS,26.29999923706055,,True
+rofst_3,Upper middle income,2009.0,2009,UIS,26.60000038146973,,True
+rofst_3,Upper middle income,2010.0,2010,UIS,26.39999961853027,,True
+rofst_3,Upper middle income,2011.0,2011,UIS,25.60000038146973,,True
+rofst_3,Upper middle income,2012.0,2012,UIS,24.70000076293945,,True
+rofst_3,Upper middle income,2013.0,2013,UIS,24.10000038146973,,True
+rofst_3,Upper middle income,2014.0,2014,UIS,23.0,,True
+rofst_3,Upper middle income,2015.0,2015,UIS,21.20000076293945,,True
+rofst_3,Upper middle income,2016.0,2016,UIS,19.39999961853027,,True
+rofst_1,Lower middle income,2016.0,2016,UIS,9.5,,True
+rofst_1,Lower middle income,2017.0,2017,UIS,9.199999809265137,,True
+rofst_1,Lower middle income,2018.0,2018,UIS,9.0,,True
+rofst_1,Lower middle income,2019.0,2019,UIS,8.800000190734863,,True
+rofst_1,Lower middle income,2020.0,2020,UIS,8.699999809265137,,True
+rofst_1,Lower middle income,2021.0,2021,UIS,8.5,,True
+rofst_1,Lower middle income,2022.0,2022,UIS,8.399999618530273,,True
+rofst_1,Lower middle income,2023.0,2023,UIS,8.399999618530273,,True
+rofst_1,Lower middle income,2024.0,2024,UIS,8.300000190734863,,True
+rofst_1,Lower middle income,2025.0,2025,UIS,8.300000190734863,,True
+rofst_1,Upper middle income,2000.0,2000,UIS,6.099999904632568,,True
+rofst_1,Upper middle income,2001.0,2001,UIS,5.900000095367432,,True
+rofst_1,Upper middle income,2002.0,2002,UIS,5.800000190734863,,True
+rofst_1,Upper middle income,2003.0,2003,UIS,5.800000190734863,,True
+rofst_1,Upper middle income,2004.0,2004,UIS,5.699999809265137,,True
+rofst_1,Upper middle income,2005.0,2005,UIS,5.300000190734863,,True
+rofst_1,Upper middle income,2006.0,2006,UIS,4.800000190734863,,True
+rofst_1,Upper middle income,2007.0,2007,UIS,4.400000095367432,,True
+rofst_1,Upper middle income,2008.0,2008,UIS,4.0,,True
+rofst_1,Upper middle income,2009.0,2009,UIS,3.700000047683716,,True
+rofst_1,Upper middle income,2010.0,2010,UIS,3.5,,True
+rofst_1,Upper middle income,2011.0,2011,UIS,3.299999952316284,,True
+rofst_1,Upper middle income,2012.0,2012,UIS,3.299999952316284,,True
+rofst_1,Upper middle income,2013.0,2013,UIS,3.400000095367432,,True
+rofst_1,Upper middle income,2014.0,2014,UIS,3.5,,True
+rofst_1,Upper middle income,2015.0,2015,UIS,3.599999904632568,,True
+rofst_1,Upper middle income,2016.0,2016,UIS,3.700000047683716,,True
+rofst_1,Upper middle income,2017.0,2017,UIS,3.700000047683716,,True
+rofst_1,Upper middle income,2018.0,2018,UIS,3.799999952316284,,True
+rofst_1,Upper middle income,2019.0,2019,UIS,3.799999952316284,,True
+rofst_1,Upper middle income,2020.0,2020,UIS,3.799999952316284,,True
+rofst_1,Upper middle income,2021.0,2021,UIS,3.900000095367432,,True
+rofst_1,Upper middle income,2022.0,2022,UIS,3.900000095367432,,True
+rofst_1,Upper middle income,2023.0,2023,UIS,4.0,,True
+rofst_1,Upper middle income,2024.0,2024,UIS,4.0,,True
+rofst_1,Upper middle income,2025.0,2025,UIS,4.0,,True
+cr_2,Lower middle income,2020.0,2020,UIS,73.5999984741211,,True
+cr_2,Lower middle income,2021.0,2021,UIS,74.40000152587889,,True
+cr_2,Lower middle income,2022.0,2022,UIS,75.0,,True
+cr_2,Lower middle income,2023.0,2023,UIS,75.5999984741211,,True
+cr_2,Lower middle income,2024.0,2024,UIS,76.19999694824217,,True
+cr_2,Lower middle income,2025.0,2025,UIS,76.69999694824217,,True
+cr_2,Upper middle income,2000.0,2000,UIS,67.5999984741211,,True
+cr_2,Upper middle income,2001.0,2001,UIS,69.0,,True
+cr_2,Upper middle income,2002.0,2002,UIS,70.19999694824219,,True
+cr_2,Upper middle income,2003.0,2003,UIS,71.5999984741211,,True
+cr_2,Upper middle income,2004.0,2004,UIS,73.0999984741211,,True
+cr_2,Upper middle income,2005.0,2005,UIS,74.5999984741211,,True
+cr_2,Upper middle income,2006.0,2006,UIS,76.0,,True
+cr_2,Upper middle income,2007.0,2007,UIS,77.40000152587889,,True
+cr_2,Upper middle income,2008.0,2008,UIS,78.69999694824217,,True
+cr_2,Upper middle income,2009.0,2009,UIS,80.0,,True
+cr_2,Upper middle income,2010.0,2010,UIS,81.0999984741211,,True
+cr_2,Upper middle income,2011.0,2011,UIS,81.90000152587889,,True
+cr_2,Upper middle income,2012.0,2012,UIS,82.80000305175781,,True
+cr_2,Upper middle income,2013.0,2013,UIS,83.5,,True
+cr_2,Upper middle income,2014.0,2014,UIS,84.30000305175781,,True
+cr_2,Upper middle income,2015.0,2015,UIS,85.0,,True
+cr_2,Upper middle income,2016.0,2016,UIS,85.5999984741211,,True
+cr_2,Upper middle income,2017.0,2017,UIS,86.30000305175781,,True
+cr_2,Upper middle income,2018.0,2018,UIS,87.0,,True
+cr_2,Upper middle income,2019.0,2019,UIS,87.5999984741211,,True
+cr_2,Upper middle income,2020.0,2020,UIS,88.19999694824217,,True
+cr_2,Upper middle income,2021.0,2021,UIS,88.69999694824217,,True
+cr_2,Upper middle income,2022.0,2022,UIS,89.19999694824217,,True
+cr_2,Upper middle income,2023.0,2023,UIS,89.5999984741211,,True
+cr_2,Upper middle income,2024.0,2024,UIS,90.0999984741211,,True
+cr_2,Upper middle income,2025.0,2025,UIS,90.5999984741211,,True
+ger_tertiary,Lower middle income,2022.0,2022,UIS,25.67420959472656,,True
+ger_tertiary,Lower middle income,2023.0,2023,UIS,26.79347991943359,,True
+ger_tertiary,Lower middle income,2024.0,2024,UIS,27.44046974182129,,True
+ger_tertiary,Upper middle income,2000.0,2000,UIS,15.3636999130249,,True
+ger_tertiary,Upper middle income,2001.0,2001,UIS,16.51880073547363,,True
+ger_tertiary,Upper middle income,2002.0,2002,UIS,18.32538986206055,,True
+ger_tertiary,Upper middle income,2003.0,2003,UIS,20.42538070678711,,True
+ger_tertiary,Upper middle income,2004.0,2004,UIS,22.15608024597168,,True
+ger_tertiary,Upper middle income,2005.0,2005,UIS,23.55562019348145,,True
+ger_tertiary,Upper middle income,2006.0,2006,UIS,26.24036979675293,,True
+ger_tertiary,Upper middle income,2007.0,2007,UIS,26.45649909973145,,True
+ger_tertiary,Upper middle income,2008.0,2008,UIS,27.74704933166504,,True
+ger_tertiary,Upper middle income,2009.0,2009,UIS,29.04009056091309,,True
+ger_tertiary,Upper middle income,2010.0,2010,UIS,30.99677085876465,,True
+ger_tertiary,Upper middle income,2011.0,2011,UIS,32.87067031860352,,True
+ger_tertiary,Upper middle income,2012.0,2012,UIS,35.34407043457031,,True
+ger_tertiary,Upper middle income,2013.0,2013,UIS,37.85076141357422,,True
+ger_tertiary,Upper middle income,2014.0,2014,UIS,44.07662963867188,,True
+ger_tertiary,Upper middle income,2015.0,2015,UIS,46.6499481201172,,True
+ger_tertiary,Upper middle income,2016.0,2016,UIS,48.63045120239258,,True
+ger_tertiary,Upper middle income,2017.0,2017,UIS,50.17070007324219,,True
+ger_tertiary,Upper middle income,2018.0,2018,UIS,51.44511032104492,,True
+ger_tertiary,Upper middle income,2019.0,2019,UIS,53.27104949951172,,True
+ger_tertiary,Upper middle income,2020.0,2020,UIS,56.021671295166016,,True
+ger_tertiary,Upper middle income,2021.0,2021,UIS,58.98313903808594,,True
+ger_tertiary,Upper middle income,2022.0,2022,UIS,61.78022003173828,,True
+ger_tertiary,Upper middle income,2023.0,2023,UIS,64.09774780273438,,True
+ger_tertiary,Upper middle income,2024.0,2024,UIS,64.59947204589844,,True
+cr_1,Lower middle income,2020.0,2020,UIS,85.0999984741211,,True
+cr_1,Lower middle income,2021.0,2021,UIS,85.5999984741211,,True
+cr_1,Lower middle income,2022.0,2022,UIS,86.0999984741211,,True
+cr_1,Lower middle income,2023.0,2023,UIS,86.5999984741211,,True
+cr_1,Lower middle income,2024.0,2024,UIS,87.0,,True
+cr_1,Lower middle income,2025.0,2025,UIS,87.40000152587889,,True
+cr_1,Upper middle income,2000.0,2000,UIS,89.40000152587889,,True
+cr_1,Upper middle income,2001.0,2001,UIS,90.0,,True
+cr_1,Upper middle income,2002.0,2002,UIS,90.69999694824216,,True
+cr_1,Upper middle income,2003.0,2003,UIS,91.3000030517578,,True
+cr_1,Upper middle income,2004.0,2004,UIS,91.8000030517578,,True
+cr_1,Upper middle income,2005.0,2005,UIS,92.19999694824216,,True
+cr_1,Upper middle income,2006.0,2006,UIS,92.5,,True
+cr_1,Upper middle income,2007.0,2007,UIS,92.8000030517578,,True
+cr_1,Upper middle income,2008.0,2008,UIS,93.0999984741211,,True
+cr_1,Upper middle income,2009.0,2009,UIS,93.40000152587888,,True
+cr_1,Upper middle income,2010.0,2010,UIS,93.69999694824216,,True
+cr_1,Upper middle income,2011.0,2011,UIS,93.90000152587888,,True
+cr_1,Upper middle income,2012.0,2012,UIS,94.19999694824216,,True
+cr_1,Upper middle income,2013.0,2013,UIS,94.40000152587888,,True
+cr_1,Upper middle income,2014.0,2014,UIS,94.69999694824216,,True
+cr_1,Upper middle income,2015.0,2015,UIS,95.0,,True
+cr_1,Upper middle income,2016.0,2016,UIS,95.3000030517578,,True
+cr_1,Upper middle income,2017.0,2017,UIS,95.5999984741211,,True
+cr_1,Upper middle income,2018.0,2018,UIS,95.90000152587888,,True
+cr_1,Upper middle income,2019.0,2019,UIS,96.19999694824216,,True
+cr_1,Upper middle income,2020.0,2020,UIS,96.5,,True
+cr_1,Upper middle income,2021.0,2021,UIS,96.69999694824216,,True
+cr_1,Upper middle income,2022.0,2022,UIS,96.90000152587888,,True
+cr_1,Upper middle income,2023.0,2023,UIS,97.0999984741211,,True
+cr_1,Upper middle income,2024.0,2024,UIS,97.3000030517578,,True
+cr_1,Upper middle income,2025.0,2025,UIS,97.40000152587888,,True
+rofst_3,Upper middle income,2017.0,2017,UIS,18.20000076293945,,True
+rofst_3,Upper middle income,2018.0,2018,UIS,17.70000076293945,,True
+rofst_3,Upper middle income,2019.0,2019,UIS,17.60000038146973,,True
+rofst_3,Upper middle income,2020.0,2020,UIS,17.39999961853027,,True
+rofst_3,Upper middle income,2021.0,2021,UIS,17.29999923706055,,True
+rofst_3,Upper middle income,2022.0,2022,UIS,17.29999923706055,,True
+rofst_3,Upper middle income,2023.0,2023,UIS,17.5,,True
+rofst_3,Upper middle income,2024.0,2024,UIS,17.29999923706055,,True
+rofst_3,Upper middle income,2025.0,2025,UIS,16.89999961853027,,True

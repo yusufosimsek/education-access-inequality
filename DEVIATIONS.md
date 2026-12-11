@@ -1,0 +1,24 @@
+# DEVIATIONS
+
+Deviations from [`docs/analysis_plan.md`](docs/analysis_plan.md) (2026-12-11). Source of D1–D6: [`docs/plan_update_2026-12-11.md`](docs/plan_update_2026-12-11.md), section A. Rule (plan, preamble): every change records the date,
+what changed, why, and whether results had been seen at that point.
+
+| # | Date | Change | Reason | Results seen at that point |
+|---|---|---|---|---|
+| D1 | 2026-12-11 | Descriptive statistics were computed on **all countries**, not only on the exploration set (plan §4.1). | Execution order. | Descriptives only. No hypothesis test. No decision rule changed afterwards. |
+| D2 | 2026-12-11 | Bounded 0–100 outcomes (`rofst_*`, `cr_*`, `prof_*`) are modelled with **fractional logit** (binomial family, logit link, GEE with exchangeable correlation, clusters = countries) as the **main** model. The normal linear mixed model is kept as the **reference** model and reported as a sensitivity analysis. Plan §4.4 had the reverse (linear main, logit robustness). | Residual diagnostics showed boundary effects (floor at 0, ceiling at 100) and heavy tails. | Descriptives and residual diagnostics only. No hypothesis test. |
+| D3 | 2026-12-11 | Model comparison rule added: main vs reference model are compared on AIC/QIC and residual diagnostics. **The choice is never made on the basis of hypothesis-test results.** If both models agree in direction and significance, the finding is reported as robust; if they disagree, both are reported and discussed. | Author's strategy: normal model as reference, alternative distributions evaluated against it. | As D2. |
+| D4 | 2026-12-11 | Exploratory analyses added (plan_update section B): level × income pivot, gender (inductive), group-level (pseudo-panel) series. Labelled exploratory, kept separate from H1–H3. | Author's request after descriptives. | Descriptives only. |
+| D5 | 2026-12-11 | Descriptive trend extraction added for all dimensions and for Türkiye (plan_update sections C–D). | Author's request. | Descriptives only. |
+| D6 | 2026-12-11 | Normality and Levene homogeneity tests were added to the descriptive stage (not in the plan). Rules used are documented inside the normality notebook by the author. | Author's request. | — |
+| D7 | 2026-12-11 | A piecewise (segmented) model with a break in 2015 was added to the linear trend models as a sensitivity analysis. | Descriptive trends showed that progress has slowed. | Descriptives only. |
+| D8 | 2026-12-11 | The World Bank variable "Refugee population by country of asylum" (SM.POP.REFG) was added to H1 as a sensitivity analysis. | Abductive hypothesis on Türkiye (Tümen, 2018). | Descriptives only. |
+
+## Exploratory hypotheses
+
+Any new hypothesis that comes out of the exploratory notebooks (plan_update B) is written here
+**before** it is checked on the test set.
+
+| # | Date | Hypothesis | Source (notebook / figure) | Checked on test set? |
+|---|---|---|---|---|
+| | | | | |

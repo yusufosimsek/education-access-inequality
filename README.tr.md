@@ -1,0 +1,155 @@
+# Eğitime Erişim ve Eşitsizlik Analitiği: SDG 4, 2000–2025
+
+*[English version: README.md](README.md)*
+
+2000'den bu yana 217 ülkede eğitime erişimin, eşitsizliğin ve öğrenmenin nasıl değiştiğini inceleyen uçtan uca bir veri analizi. Türkiye için ayrı bir modül içerir. UNESCO'nun resmî SDG 4 verisine, Dünya Bankası göstergelerine ve OECD PISA verisine dayanır.
+
+> **Durum:** Tanımlayıcı aşama tamamlandı. Hipotez testleri sürüyor (bkz. [Yol haritası](#yol-haritası)).
+> Aşağıdaki bulguların tamamı **betimseldir**; testlerden sonra doğrulanacak ya da güncellenecektir.
+
+---
+
+## Soru
+
+Son 25 yılda eğitime erişim dünya genelinde genişledi. Peki **ilerleme nerede yavaşladı, kimler geride kalıyor ve daha fazla erişim daha fazla öğrenme anlamına geliyor mu?**
+
+## Kimler için?
+
+| Paydaş | Analizin yanıtladığı soru |
+|---|---|
+| **Uluslararası kalkınma kuruluşları** | İlerleme nerede durdu, kaynaklar bundan sonra nereye yönlendirilmeli? |
+| **Hükümet yetkilileri** | Ülkem benzer ülkelere göre nerede, hangi gruplar geride kalıyor? |
+| **Özel sektördeki eğitim paydaşları** | Katılım hangi kademelerde ve hangi ülke gruplarında en hızlı artıyor? |
+| **Şirketlere danışmanlık verenler** | Geleceğin işgücünün eğitim profili nasıl değişiyor? |
+
+---
+
+## Temel bulgular (betimsel)
+
+![Servet dilimine göre trend: Q1 ve Q5, mutlak fark ve WPIA (tüm ülkeler)](figures/fig_c4_wealth.png)
+
+**1. Erişim genişledi, ama ilerleme yavaşladı.**
+İlkokul çağındaki çocukların okul dışında kalma oranı %16,6'dan (2000) %8,0'a (2024) düştü, ancak kazanımın büyük kısmı 2008'den önce gerçekleşti. Ortaokulda oran 2010'dan bu yana %12 civarında sabit. Yükseköğretimde brüt kayıt oranı ise %20'den %52'ye düzenli olarak yükseldi.
+*(Ağırlıksız ülke ortalamaları; ağırlıklandırma notu aşağıda.)*
+
+**2. Düşük gelirli ülkeler "son kilometrede" takıldı.**
+Bu ülkelerde ilkokulda okul dışında kalma oranı 2009'a kadar %48'den %25'e indi, sonra ilerleme durdu. Lise çağındaki her üç çocuktan ikisi hâlâ okul dışında.
+
+**3. Eşitsizlik eğitim basamaklarında yukarı taşındı.**
+En zengin ve en yoksul %20'lik hane grupları arasındaki tamamlama farkı:
+
+| Kademe | 2000–04 | 2020–25 | Yön |
+|---|---|---|---|
+| İlkokul | 38 puan | 11 puan | Kapanıyor |
+| Ortaokul | 42 puan | 31 puan | Kapanıyor |
+| Lise | 34 puan | 40 puan | **Açılıyor** |
+
+Örüntü, aynı sürecin üç farklı aşamasına işaret ediyor: Fark ancak en zengin grup tam tamamlamaya yaklaştıktan sonra kapanıyor. Lisede bu eşiğe henüz ulaşılmadı.
+
+**4. Ülke grupları alt kademelerde yakınsıyor, üst kademelerde ayrışıyor.**
+Yükseköğretim kayıt oranında yüksek ve düşük gelirli ülkeler arasındaki fark 41 yüzde puandan 65 yüzde puana açıldı.
+
+**5. Daha fazla erişim daha fazla öğrenme getirmedi.**
+Erişim genişlerken ortaokul düzeyinde asgari okuma yeterliliğine ulaşan öğrencilerin oranı yılda ortalama 0,14 puan geriledi.
+
+**6. Türkiye: erişimde hızlı ilerleme, yetişkin eğitim düzeyinde yavaş ilerleme.**
+- Lise çağında okul dışında kalma oranı: **%52 (2000) → %6 (2022)**. Türkiye ülkeler arasında alt ve orta üçte birden üst üçte bire geçti.
+- Ortaokulda asgari matematik yeterliliği %33'ten %60'a yükseldi ve üst-orta gelir ortalamasını geçti.
+- 25 yaş üstünde en az lise mezunu olanların oranı %13'ten %41'e çıktı, ancak üst-orta gelir (%56) ve OECD (%76) ortalamalarının belirgin biçimde altında kalıyor.
+
+> **Ağırlıklandırmanın önemi.** Ağırlıksız ortalama *tipik bir ülkeyi*, UIS'in nüfus ağırlıklı ortalamaları ise *tipik bir çocuğu* betimler. İkisi belirgin biçimde ayrışabilir (örneğin üst-orta gelir grubunun yükseköğretim serisini büyük ölçüde Çin belirliyor). İki bakış da raporlanmaktadır.
+
+## Çıkarımlar (ön değerlendirme)
+
+- **Sınır liseye taşındı.** Yalnızca ilkokulu hedefleyen eşitlik politikaları büyük ölçüde kapanmış bir farka odaklanıyor.
+- **Düşük gelirli ülkeler farklı bir yaklaşım gerektiriyor.** Okul dışında kalan çocuklar ulaşılması en zor gruplardan oluşuyor; aynı stratejilerin sürdürülmesi ilerlemeyi yeniden başlatmayabilir.
+- **Yalnızca kaydı değil, öğrenmeyi de izleyin.** Öğrenme kazanımı olmadan genişleme bir kalite riski taşıyor.
+- **Türkiye için** bir sonraki sınır erişim değil; yetişkinlerin eğitim düzeyi ile öğrenmenin kalitesi ve eşitliği.
+
+---
+
+## Çıktılar
+
+| Çıktı | Durum |
+|---|---|
+| Temiz ülke-yıl paneli (2000–2025) ve PISA kohort eşleştirme tablosu | Tamamlandı |
+| SQL veri hattı (yükleme, eşleştirme, türetme, bağlama, kontrol) | Tamamlandı |
+| Tanımlayıcı analiz notebook'ları ve grafikler | Tamamlandı |
+| Çıkarımsal testler ve modeller (H1–H3) | Sürüyor |
+| Nihai rapor, Türkçe ve İngilizce (PDF) | Testlerden sonra |
+
+## Veri
+
+| Kaynak | İçerik | Sürüm |
+|---|---|---|
+| [UNESCO UIS SDG 4 toplu verisi](https://databrowser.uis.unesco.org/resources) | Erişim, eşitlik ve öğrenme göstergeleri | Şubat 2026 |
+| [Dünya Bankası WDI](https://data.worldbank.org) | Kişi başına GSYH (SGP), okula başlama yaşı, ilkokul süresi, gelir grupları | Kasım 2026 |
+| [OECD PISA](https://www.oecd.org/en/about/programmes/pisa/pisa-data.html) | Öğrenci düzeyinde puanlar ve sosyoekonomik endeks | 2000–2025 döngüleri |
+
+Ham veri bu depoda **yer almıyor**. İndirme adımları için bkz. [Yeniden üretme](#yeniden-üretme).
+
+**Kapsam uyarısı:** Gelir kırılımları hane anketlerinden (DHS, MICS) geliyor ve çoğunluğu düşük ve orta gelirli olmak üzere yaklaşık 125 ülke için mevcut. Eşitsizliğe ilişkin bulgular öncelikle bu ülkeler için geçerlidir.
+
+## Yaklaşım
+
+- **Kısaca kuram:** Analiz, eğitimin genişlemesinin eşitsizliği kendiliğinden azaltıp azaltmadığını (beşerî sermaye yaklaşımı) ya da avantajlı grupların üstünlüklerini daha üst kademelere taşıyarak koruyup korumadığını (Bourdieu'nün yeniden üretim kuramı; azami ve etkili biçimde korunan eşitsizlik) sınar. Ayrıntılar raporda yer almaktadır.
+- **Önceden kayıt:** Hipotezler, değişken rolleri ve karar kuralları hiçbir test yapılmadan önce yazılıp kaydedildi ([`docs/analysis_plan.md`](docs/analysis_plan.md)). Her değişiklik [`DEVIATIONS.md`](DEVIATIONS.md) dosyasında kayıt altında.
+- **Keşif ve test ayrımı:** Ülkeler gelir gruplarına göre tabakalanarak ikiye ayrıldı. Yeni fikirler keşif yarısından çıkıyor; hipotezler yalnızca diğer yarıda test ediliyor.
+- **Kohort eşleştirme:** Her PISA kohortu, ülkeye özgü okula başlama yaşı ve ilkokul süresi kullanılarak gerçekte deneyimlediği eğitim koşullarıyla (okula giriş, ilkokul sonu, ortaokul) eşleştiriliyor.
+- **Modeller:** Sınırlı oranlar için kesirli logit (GEE), sürekli sonuçlar için karma modeller, PISA için anket yöntemine uygun tahmin (10 olası değer, 80 replikasyon ağırlığı).
+
+## Araçlar
+
+SQL Server · Python (pandas, statsmodels) · Jupyter
+
+## Depo yapısı
+
+```
+├── sql/                    # 01_create_and_load.sql … 06_quality_checks.sql (SQL Server)
+├── python/                 # wb_wide_to_long.py (Dünya Bankası geniş → uzun format dönüşümü)
+├── notebooks/              # 00_export_sql, 00_country_split, 01_descriptive_statistics,
+│                           # 02_normality_homogeneity, 03_exploratory_pivot_gender_group,
+│                           # 04_trends, 05_turkiye (.ipynb)
+├── data/
+│   ├── extract/            # SQL Server'dan dışa aktarılan analiz tabloları (CSV)
+│   └── processed/          # country_split.csv, Dünya Bankası uzun format girdileri (ham veri dahil değil)
+├── outputs/                # notebook çıktıları: descriptives/, assumptions/, exploratory/, trends/, turkiye/
+├── figures/                # README'de ve raporlarda kullanılan grafikler
+├── docs/                   # analysis_plan.md, plan_update_2026-12-11.md
+├── reports/                # 01_descriptive_report.en.md, 01_descriptive_report.tr.md
+├── DEVIATIONS.md
+├── LICENSE
+├── README.md
+└── README.tr.md
+```
+
+## Yeniden üretme
+
+1. UIS SDG 4 toplu dosyasını ve yukarıdaki Dünya Bankası göstergelerini `data/raw/` klasörüne indirin.
+2. Dünya Bankası dosyalarını `python/wb_wide_to_long.py` ile dönüştürün.
+3. SQL Server'da `sql/01`'den `sql/06`'ya kadar betikleri sırayla çalıştırın (`01`'in başındaki klasör yollarını kendinize göre ayarlayın).
+4. Notebook'ları numara sırasıyla çalıştırın.
+
+## Yol haritası
+
+| Aşama | İçerik | Durum |
+|---|---|---|
+| 1 | Veri hattı ve tanımlayıcı analiz | ✅ |
+| 2 | İki değişkenli keşifsel analiz (keşif seti) | ⏳ |
+| 3 | Zaman serisi çıkarımları | ⏳ |
+| 4 | Hipotez testleri ve modeller; nihai rapor | ⏳ |
+
+## Sınırlılıklar
+
+- Ülke düzeyindeki örüntüler, ülkelerin içindeki bireyler için geçerli olmayabilir (ekolojik yanılgı).
+- SDG 4 göstergeleri bir yaş grubundaki tüm çocukları betimler, test edilen PISA kohortunun kendisini değil.
+- Gelir grupları ve OECD üyeliği tüm yıllar için bugünkü sınıflandırmaya göre alınmıştır.
+- PISA yalnızca okula kayıtlı 15 yaşındakileri test eder; kapsam ülkeden ülkeye ve zaman içinde büyük farklılık gösterir.
+
+## İletişim
+
+**Yusuf Onur Şimşek** · [GitHub](https://github.com/yusufosimsek) · [LinkedIn](https://linkedin.com/in/yusuf-onur-simsek)
+
+## Lisans
+
+Kod [MIT Lisansı](LICENSE) ile yayımlanmaktadır. Kaynak veriler UNESCO UIS, Dünya Bankası ve OECD'nin kullanım koşullarına tabidir.

@@ -1,0 +1,365 @@
+year,mean,n_countries,used,variable,benchmark
+2000,1.0393433359762032,9.0,False,rofst_1,OECD
+2001,0.909714825451374,27.0,True,rofst_1,OECD
+2002,1.2119172979101465,26.0,True,rofst_1,OECD
+2003,1.3327116720999281,24.0,True,rofst_1,OECD
+2004,1.3309080004692078,25.0,True,rofst_1,OECD
+2005,0.9796453923560106,26.0,True,rofst_1,OECD
+2006,1.0712239990383388,25.0,True,rofst_1,OECD
+2007,1.1468233356459274,27.0,True,rofst_1,OECD
+2008,1.1066040789570522,27.0,True,rofst_1,OECD
+2009,1.2486004033484137,26.0,True,rofst_1,OECD
+2010,1.2490725158713756,28.0,True,rofst_1,OECD
+2011,1.5733114267765944,28.0,True,rofst_1,OECD
+2012,1.5447186530878148,30.0,True,rofst_1,OECD
+2013,1.6608963781459765,33.0,True,rofst_1,OECD
+2014,1.8765912070644624,33.0,True,rofst_1,OECD
+2015,1.6930448635880435,35.0,True,rofst_1,OECD
+2016,1.81865382201367,34.0,True,rofst_1,OECD
+2017,1.869632018463952,35.0,True,rofst_1,OECD
+2018,1.688926940990819,36.0,True,rofst_1,OECD
+2019,1.518588113321646,37.0,True,rofst_1,OECD
+2020,1.5391746009825855,37.0,True,rofst_1,OECD
+2021,1.6164508059406906,37.0,True,rofst_1,OECD
+2022,1.533747317571495,37.0,True,rofst_1,OECD
+2023,1.203620887881912,34.0,True,rofst_1,OECD
+2024,1.339655662846306,23.0,True,rofst_1,OECD
+2025,,,False,rofst_1,OECD
+2000,7.440668205018429,34.0,True,rofst_1,Üst-orta gelir
+2001,5.931171191235383,33.0,True,rofst_1,Üst-orta gelir
+2002,5.873452242463826,36.0,True,rofst_1,Üst-orta gelir
+2003,6.55349536878722,35.0,True,rofst_1,Üst-orta gelir
+2004,5.04412748105824,36.0,True,rofst_1,Üst-orta gelir
+2005,5.0237513415907555,38.0,True,rofst_1,Üst-orta gelir
+2006,4.564868120124212,37.0,True,rofst_1,Üst-orta gelir
+2007,5.199783450678775,38.0,True,rofst_1,Üst-orta gelir
+2008,6.711678200940552,38.0,True,rofst_1,Üst-orta gelir
+2009,6.264136636923802,38.0,True,rofst_1,Üst-orta gelir
+2010,6.125220197186955,34.0,True,rofst_1,Üst-orta gelir
+2011,5.693600606973091,40.0,True,rofst_1,Üst-orta gelir
+2012,6.02906626012781,42.0,True,rofst_1,Üst-orta gelir
+2013,4.942204637155751,38.0,True,rofst_1,Üst-orta gelir
+2014,5.156240080706618,41.0,True,rofst_1,Üst-orta gelir
+2015,6.056920247478345,45.0,True,rofst_1,Üst-orta gelir
+2016,4.680867267535104,45.0,True,rofst_1,Üst-orta gelir
+2017,4.664494578278593,44.0,True,rofst_1,Üst-orta gelir
+2018,4.456318173837233,44.0,True,rofst_1,Üst-orta gelir
+2019,5.339166223801896,46.0,True,rofst_1,Üst-orta gelir
+2020,5.331538587007788,47.0,True,rofst_1,Üst-orta gelir
+2021,5.940327495918993,44.0,True,rofst_1,Üst-orta gelir
+2022,6.240023020121309,45.0,True,rofst_1,Üst-orta gelir
+2023,6.178390124471057,42.0,True,rofst_1,Üst-orta gelir
+2024,5.461476204150553,37.0,True,rofst_1,Üst-orta gelir
+2025,2.7931817059147837,4.0,False,rofst_1,Üst-orta gelir
+2000,3.811765015125274,6.0,False,rofst_2,OECD
+2001,1.975428201935508,22.0,True,rofst_2,OECD
+2002,2.5142118498958923,27.0,True,rofst_2,OECD
+2003,2.497268360182643,25.0,True,rofst_2,OECD
+2004,2.3456142350601463,26.0,True,rofst_2,OECD
+2005,2.009237074189716,27.0,True,rofst_2,OECD
+2006,1.7090618527597852,27.0,True,rofst_2,OECD
+2007,1.7529784712868814,26.0,True,rofst_2,OECD
+2008,1.5420833305386756,27.0,True,rofst_2,OECD
+2009,1.365756399333477,25.0,True,rofst_2,OECD
+2010,1.4525959170509681,27.0,True,rofst_2,OECD
+2011,2.0054918557267496,27.0,True,rofst_2,OECD
+2012,2.082371792622975,28.0,True,rofst_2,OECD
+2013,1.8310527355889932,33.0,True,rofst_2,OECD
+2014,1.8772699918597937,35.0,True,rofst_2,OECD
+2015,1.9376991529845529,36.0,True,rofst_2,OECD
+2016,2.09146969054233,33.0,True,rofst_2,OECD
+2017,2.1637170586173475,34.0,True,rofst_2,OECD
+2018,1.9630376374458565,34.0,True,rofst_2,OECD
+2019,1.8578388991041317,36.0,True,rofst_2,OECD
+2020,1.9462943273420266,37.0,True,rofst_2,OECD
+2021,1.6524478619205576,37.0,True,rofst_2,OECD
+2022,1.5131794728238035,37.0,True,rofst_2,OECD
+2023,1.5232953087371939,34.0,True,rofst_2,OECD
+2024,2.000179136900798,23.0,True,rofst_2,OECD
+2025,,,False,rofst_2,OECD
+2000,14.263726527874287,26.0,True,rofst_2,Üst-orta gelir
+2001,16.066156854996315,26.0,True,rofst_2,Üst-orta gelir
+2002,11.878945485309318,27.0,True,rofst_2,Üst-orta gelir
+2003,12.247041394764727,22.0,True,rofst_2,Üst-orta gelir
+2004,9.882869577926138,23.0,True,rofst_2,Üst-orta gelir
+2005,8.12716688156128,25.0,True,rofst_2,Üst-orta gelir
+2006,6.992657360823257,23.0,True,rofst_2,Üst-orta gelir
+2007,8.06351412832737,24.0,True,rofst_2,Üst-orta gelir
+2008,7.924963252110914,22.0,True,rofst_2,Üst-orta gelir
+2009,8.65548465507371,28.0,True,rofst_2,Üst-orta gelir
+2010,7.918304866917785,30.0,True,rofst_2,Üst-orta gelir
+2011,7.939083081986518,30.0,True,rofst_2,Üst-orta gelir
+2012,7.708458694987865,31.0,True,rofst_2,Üst-orta gelir
+2013,7.4892206243612796,34.0,True,rofst_2,Üst-orta gelir
+2014,7.362206353913501,37.0,True,rofst_2,Üst-orta gelir
+2015,7.259330662399458,40.0,True,rofst_2,Üst-orta gelir
+2016,8.106496773782293,41.0,True,rofst_2,Üst-orta gelir
+2017,8.29926863239323,37.0,True,rofst_2,Üst-orta gelir
+2018,8.525350959363912,42.0,True,rofst_2,Üst-orta gelir
+2019,9.649626213604403,44.0,True,rofst_2,Üst-orta gelir
+2020,8.425827372888163,46.0,True,rofst_2,Üst-orta gelir
+2021,8.133949897108252,46.0,True,rofst_2,Üst-orta gelir
+2022,8.548828061812019,47.0,True,rofst_2,Üst-orta gelir
+2023,8.660080621069367,42.0,True,rofst_2,Üst-orta gelir
+2024,9.649272600345308,34.0,True,rofst_2,Üst-orta gelir
+2025,21.03772780858696,4.0,False,rofst_2,Üst-orta gelir
+2000,23.12185462315877,6.0,False,rofst_3,OECD
+2001,11.929204453121532,22.0,True,rofst_3,OECD
+2002,11.735260906127783,26.0,True,rofst_3,OECD
+2003,11.425102783987919,24.0,True,rofst_3,OECD
+2004,11.12073082419542,26.0,True,rofst_3,OECD
+2005,10.795677419062015,27.0,True,rofst_3,OECD
+2006,11.141101026979204,26.0,True,rofst_3,OECD
+2007,10.630961462855339,26.0,True,rofst_3,OECD
+2008,10.14717305967441,26.0,True,rofst_3,OECD
+2009,9.799852732419968,25.0,True,rofst_3,OECD
+2010,8.77917644491902,27.0,True,rofst_3,OECD
+2011,9.173374840506801,27.0,True,rofst_3,OECD
+2012,9.627552230443273,28.0,True,rofst_3,OECD
+2013,8.383632849901915,32.0,True,rofst_3,OECD
+2014,8.03863762319088,34.0,True,rofst_3,OECD
+2015,7.212950787610477,36.0,True,rofst_3,OECD
+2016,7.357702338520219,34.0,True,rofst_3,OECD
+2017,7.223891683987209,35.0,True,rofst_3,OECD
+2018,7.31829777274813,35.0,True,rofst_3,OECD
+2019,6.819693352613184,36.0,True,rofst_3,OECD
+2020,7.112033204452412,37.0,True,rofst_3,OECD
+2021,6.533751922684747,37.0,True,rofst_3,OECD
+2022,6.727704618428205,37.0,True,rofst_3,OECD
+2023,7.033680887783275,34.0,True,rofst_3,OECD
+2024,7.47632922037788,23.0,True,rofst_3,OECD
+2025,,,False,rofst_3,OECD
+2000,41.26132654260706,27.0,True,rofst_3,Üst-orta gelir
+2001,37.05457397607657,26.0,True,rofst_3,Üst-orta gelir
+2002,33.60094365367183,27.0,True,rofst_3,Üst-orta gelir
+2003,30.392300898378547,22.0,True,rofst_3,Üst-orta gelir
+2004,30.225080469380256,23.0,True,rofst_3,Üst-orta gelir
+2005,28.702505845289963,26.0,True,rofst_3,Üst-orta gelir
+2006,29.03190529346466,22.0,True,rofst_3,Üst-orta gelir
+2007,28.239185571670532,22.0,True,rofst_3,Üst-orta gelir
+2008,28.622062558219547,21.0,True,rofst_3,Üst-orta gelir
+2009,28.139548707891393,27.0,True,rofst_3,Üst-orta gelir
+2010,26.666783686912265,32.0,True,rofst_3,Üst-orta gelir
+2011,24.605684954072835,33.0,True,rofst_3,Üst-orta gelir
+2012,25.144954570603492,32.0,True,rofst_3,Üst-orta gelir
+2013,24.17563172917284,35.0,True,rofst_3,Üst-orta gelir
+2014,25.128810006374046,37.0,True,rofst_3,Üst-orta gelir
+2015,23.916883602149436,40.0,True,rofst_3,Üst-orta gelir
+2016,23.38436511388667,41.0,True,rofst_3,Üst-orta gelir
+2017,21.909969279394403,38.0,True,rofst_3,Üst-orta gelir
+2018,22.56467819253506,42.0,True,rofst_3,Üst-orta gelir
+2019,23.411249518012895,43.0,True,rofst_3,Üst-orta gelir
+2020,21.380037701401708,46.0,True,rofst_3,Üst-orta gelir
+2021,19.577878578692484,46.0,True,rofst_3,Üst-orta gelir
+2022,20.510778205982557,48.0,True,rofst_3,Üst-orta gelir
+2023,21.476606978153047,43.0,True,rofst_3,Üst-orta gelir
+2024,23.019870291925375,36.0,True,rofst_3,Üst-orta gelir
+2025,22.380943402944666,3.0,False,rofst_3,Üst-orta gelir
+2000,45.415990617540146,9.0,False,ger_tertiary,OECD
+2001,52.00792725880941,27.0,True,ger_tertiary,OECD
+2002,54.702016830444336,29.0,True,ger_tertiary,OECD
+2003,58.61002169715034,27.0,True,ger_tertiary,OECD
+2004,60.77484900610788,28.0,True,ger_tertiary,OECD
+2005,65.24368831089565,28.0,True,ger_tertiary,OECD
+2006,63.74293317113604,28.0,True,ger_tertiary,OECD
+2007,66.24606231163288,29.0,True,ger_tertiary,OECD
+2008,63.65212042578335,29.0,True,ger_tertiary,OECD
+2009,66.27212510790143,28.0,True,ger_tertiary,OECD
+2010,67.42999757130941,30.0,True,ger_tertiary,OECD
+2011,69.49398689270019,30.0,True,ger_tertiary,OECD
+2012,68.44372170971286,31.0,True,ger_tertiary,OECD
+2013,70.68955340529934,33.0,True,ger_tertiary,OECD
+2014,71.39662858211634,33.0,True,ger_tertiary,OECD
+2015,70.39409801695082,36.0,True,ger_tertiary,OECD
+2016,72.71933540138039,37.0,True,ger_tertiary,OECD
+2017,73.46290377024057,37.0,True,ger_tertiary,OECD
+2018,73.76199634655102,37.0,True,ger_tertiary,OECD
+2019,74.30855072869196,36.0,True,ger_tertiary,OECD
+2020,75.92308685514662,36.0,True,ger_tertiary,OECD
+2021,79.31623278723822,36.0,True,ger_tertiary,OECD
+2022,79.9578118460519,35.0,True,ger_tertiary,OECD
+2023,80.06504220673533,33.0,True,ger_tertiary,OECD
+2024,78.70930775729093,22.0,True,ger_tertiary,OECD
+2025,,,False,ger_tertiary,OECD
+2000,22.496697124312906,34.0,True,ger_tertiary,Üst-orta gelir
+2001,24.595605416731402,33.0,True,ger_tertiary,Üst-orta gelir
+2002,25.18281378617158,37.0,True,ger_tertiary,Üst-orta gelir
+2003,26.597951382398605,36.0,True,ger_tertiary,Üst-orta gelir
+2004,28.853879711844705,33.0,True,ger_tertiary,Üst-orta gelir
+2005,29.91001857028288,34.0,True,ger_tertiary,Üst-orta gelir
+2006,33.154763741926715,33.0,True,ger_tertiary,Üst-orta gelir
+2007,34.17546704411507,32.0,True,ger_tertiary,Üst-orta gelir
+2008,36.97184623371471,33.0,True,ger_tertiary,Üst-orta gelir
+2009,38.85602678972132,34.0,True,ger_tertiary,Üst-orta gelir
+2010,37.80324445547149,37.0,True,ger_tertiary,Üst-orta gelir
+2011,39.50036567369501,35.0,True,ger_tertiary,Üst-orta gelir
+2012,39.97082403153675,41.0,True,ger_tertiary,Üst-orta gelir
+2013,40.963668960274326,38.0,True,ger_tertiary,Üst-orta gelir
+2014,42.55333329860283,40.0,True,ger_tertiary,Üst-orta gelir
+2015,45.26317792241079,43.0,True,ger_tertiary,Üst-orta gelir
+2016,48.06362639185586,40.0,True,ger_tertiary,Üst-orta gelir
+2017,47.835229512351155,42.0,True,ger_tertiary,Üst-orta gelir
+2018,48.42880545687627,38.0,True,ger_tertiary,Üst-orta gelir
+2019,44.12856080471917,43.0,True,ger_tertiary,Üst-orta gelir
+2020,46.102080828617815,42.0,True,ger_tertiary,Üst-orta gelir
+2021,47.83506219714146,40.0,True,ger_tertiary,Üst-orta gelir
+2022,48.05042619090655,41.0,True,ger_tertiary,Üst-orta gelir
+2023,47.111894383579745,40.0,True,ger_tertiary,Üst-orta gelir
+2024,49.45895951515037,29.0,True,ger_tertiary,Üst-orta gelir
+2025,63.80835079313931,3.0,False,ger_tertiary,Üst-orta gelir
+2000,59.97784019588759,23.0,True,ea_upsec_25plus,OECD
+2001,59.51699011970041,26.0,True,ea_upsec_25plus,OECD
+2002,56.97959594809463,22.0,True,ea_upsec_25plus,OECD
+2003,59.38066301857683,28.0,True,ea_upsec_25plus,OECD
+2004,61.402485634349766,32.0,True,ea_upsec_25plus,OECD
+2005,62.29409843469888,28.0,True,ea_upsec_25plus,OECD
+2006,64.50673053183576,32.0,True,ea_upsec_25plus,OECD
+2007,65.96024317899867,34.0,True,ea_upsec_25plus,OECD
+2008,66.08315537084808,33.0,True,ea_upsec_25plus,OECD
+2009,67.59986635136227,35.0,True,ea_upsec_25plus,OECD
+2010,68.76169441497476,36.0,True,ea_upsec_25plus,OECD
+2011,69.04506297109248,36.0,True,ea_upsec_25plus,OECD
+2012,70.3217128442472,36.0,True,ea_upsec_25plus,OECD
+2013,70.39178588388219,35.0,True,ea_upsec_25plus,OECD
+2014,70.96769952728431,36.0,True,ea_upsec_25plus,OECD
+2015,70.72822069032198,34.0,True,ea_upsec_25plus,OECD
+2016,72.01559784073528,34.0,True,ea_upsec_25plus,OECD
+2017,71.65712843343763,32.0,True,ea_upsec_25plus,OECD
+2018,73.48164691248772,33.0,True,ea_upsec_25plus,OECD
+2019,73.48378903409868,32.0,True,ea_upsec_25plus,OECD
+2020,75.00656065689098,35.0,True,ea_upsec_25plus,OECD
+2021,75.55004114526912,35.0,True,ea_upsec_25plus,OECD
+2022,75.6412550423048,33.0,True,ea_upsec_25plus,OECD
+2023,76.35358971066513,33.0,True,ea_upsec_25plus,OECD
+2024,67.87287354418596,12.0,False,ea_upsec_25plus,OECD
+2025,42.477336918830495,1.0,False,ea_upsec_25plus,OECD
+2000,26.757092876191653,13.0,True,ea_upsec_25plus,Üst-orta gelir
+2001,37.94526460048603,15.0,True,ea_upsec_25plus,Üst-orta gelir
+2002,35.07628073181895,12.0,False,ea_upsec_25plus,Üst-orta gelir
+2003,36.65037773989586,15.0,True,ea_upsec_25plus,Üst-orta gelir
+2004,31.801176840783906,12.0,False,ea_upsec_25plus,Üst-orta gelir
+2005,34.326247176534174,13.0,True,ea_upsec_25plus,Üst-orta gelir
+2006,32.28777514285651,18.0,True,ea_upsec_25plus,Üst-orta gelir
+2007,44.680330951513874,19.0,True,ea_upsec_25plus,Üst-orta gelir
+2008,43.95014039335676,21.0,True,ea_upsec_25plus,Üst-orta gelir
+2009,50.13822132239267,25.0,True,ea_upsec_25plus,Üst-orta gelir
+2010,43.53991065295992,31.0,True,ea_upsec_25plus,Üst-orta gelir
+2011,49.34567409948059,26.0,True,ea_upsec_25plus,Üst-orta gelir
+2012,50.36030950744597,26.0,True,ea_upsec_25plus,Üst-orta gelir
+2013,49.093020418722304,29.0,True,ea_upsec_25plus,Üst-orta gelir
+2014,51.08265413004314,29.0,True,ea_upsec_25plus,Üst-orta gelir
+2015,50.16082328564,27.0,True,ea_upsec_25plus,Üst-orta gelir
+2016,53.39200287770014,32.0,True,ea_upsec_25plus,Üst-orta gelir
+2017,53.07155933158188,33.0,True,ea_upsec_25plus,Üst-orta gelir
+2018,56.83930851975315,33.0,True,ea_upsec_25plus,Üst-orta gelir
+2019,55.389418475824364,38.0,True,ea_upsec_25plus,Üst-orta gelir
+2020,56.30077196182223,31.0,True,ea_upsec_25plus,Üst-orta gelir
+2021,54.95330967854105,33.0,True,ea_upsec_25plus,Üst-orta gelir
+2022,55.614773287201686,35.0,True,ea_upsec_25plus,Üst-orta gelir
+2023,57.24609455330718,28.0,True,ea_upsec_25plus,Üst-orta gelir
+2024,56.287405105226924,17.0,True,ea_upsec_25plus,Üst-orta gelir
+2025,42.477336918830495,1.0,False,ea_upsec_25plus,Üst-orta gelir
+2000,80.19913793375595,30.0,True,prof_read_lowsec,OECD
+2001,,,False,prof_read_lowsec,OECD
+2002,,,False,prof_read_lowsec,OECD
+2003,81.6132065914362,29.0,True,prof_read_lowsec,OECD
+2004,,,False,prof_read_lowsec,OECD
+2005,,,False,prof_read_lowsec,OECD
+2006,78.21019458617197,34.0,True,prof_read_lowsec,OECD
+2007,,,False,prof_read_lowsec,OECD
+2008,,,False,prof_read_lowsec,OECD
+2009,79.9432328475394,36.0,True,prof_read_lowsec,OECD
+2010,,,False,prof_read_lowsec,OECD
+2011,,,False,prof_read_lowsec,OECD
+2012,80.5222822771591,36.0,True,prof_read_lowsec,OECD
+2013,,,False,prof_read_lowsec,OECD
+2014,,,False,prof_read_lowsec,OECD
+2015,78.94574020417767,36.0,True,prof_read_lowsec,OECD
+2016,,,False,prof_read_lowsec,OECD
+2017,,,False,prof_read_lowsec,OECD
+2018,76.73981793648454,35.0,True,prof_read_lowsec,OECD
+2019,,,False,prof_read_lowsec,OECD
+2020,,,False,prof_read_lowsec,OECD
+2021,,,False,prof_read_lowsec,OECD
+2022,73.83166666666666,36.0,True,prof_read_lowsec,OECD
+2023,,,False,prof_read_lowsec,OECD
+2024,,,False,prof_read_lowsec,OECD
+2025,,,False,prof_read_lowsec,OECD
+2000,45.385714285714286,7.0,True,prof_read_lowsec,Üst-orta gelir
+2001,,,False,prof_read_lowsec,Üst-orta gelir
+2002,,,False,prof_read_lowsec,Üst-orta gelir
+2003,48.81138736454,5.0,False,prof_read_lowsec,Üst-orta gelir
+2004,,,False,prof_read_lowsec,Üst-orta gelir
+2005,,,False,prof_read_lowsec,Üst-orta gelir
+2006,44.39353149360334,10.0,True,prof_read_lowsec,Üst-orta gelir
+2007,,,False,prof_read_lowsec,Üst-orta gelir
+2008,,,False,prof_read_lowsec,Üst-orta gelir
+2009,49.18514684703438,16.0,True,prof_read_lowsec,Üst-orta gelir
+2010,,,False,prof_read_lowsec,Üst-orta gelir
+2011,,,False,prof_read_lowsec,Üst-orta gelir
+2012,55.21829282245866,13.0,True,prof_read_lowsec,Üst-orta gelir
+2013,,,False,prof_read_lowsec,Üst-orta gelir
+2014,,,False,prof_read_lowsec,Üst-orta gelir
+2015,50.56285871636094,16.0,True,prof_read_lowsec,Üst-orta gelir
+2016,,,False,prof_read_lowsec,Üst-orta gelir
+2017,37.17821119464512,3.0,False,prof_read_lowsec,Üst-orta gelir
+2018,50.17031967914746,21.0,True,prof_read_lowsec,Üst-orta gelir
+2019,,,False,prof_read_lowsec,Üst-orta gelir
+2020,,,False,prof_read_lowsec,Üst-orta gelir
+2021,,,False,prof_read_lowsec,Üst-orta gelir
+2022,40.27230769230769,26.0,True,prof_read_lowsec,Üst-orta gelir
+2023,,,False,prof_read_lowsec,Üst-orta gelir
+2024,,,False,prof_read_lowsec,Üst-orta gelir
+2025,,,False,prof_read_lowsec,Üst-orta gelir
+2000,78.18138009984058,27.0,True,prof_math_lowsec,OECD
+2001,,,False,prof_math_lowsec,OECD
+2002,,,False,prof_math_lowsec,OECD
+2003,77.06111202879543,31.0,True,prof_math_lowsec,OECD
+2004,,,False,prof_math_lowsec,OECD
+2005,,,False,prof_math_lowsec,OECD
+2006,77.91847561100435,32.0,True,prof_math_lowsec,OECD
+2007,69.90605522257279,3.0,False,prof_math_lowsec,OECD
+2008,,,False,prof_math_lowsec,OECD
+2009,76.6210850095928,33.0,True,prof_math_lowsec,OECD
+2010,,,False,prof_math_lowsec,OECD
+2011,59.74100591482499,4.0,False,prof_math_lowsec,OECD
+2012,75.61865978018326,33.0,True,prof_math_lowsec,OECD
+2013,,,False,prof_math_lowsec,OECD
+2014,,,False,prof_math_lowsec,OECD
+2015,73.97393031366975,37.0,True,prof_math_lowsec,OECD
+2016,,,False,prof_math_lowsec,OECD
+2017,,,False,prof_math_lowsec,OECD
+2018,75.829268643594,33.0,True,prof_math_lowsec,OECD
+2019,63.62149982023506,4.0,False,prof_math_lowsec,OECD
+2020,,,False,prof_math_lowsec,OECD
+2021,,,False,prof_math_lowsec,OECD
+2022,69.22156249999999,32.0,True,prof_math_lowsec,OECD
+2023,60.375,4.0,False,prof_math_lowsec,OECD
+2024,,,False,prof_math_lowsec,OECD
+2025,,,False,prof_math_lowsec,OECD
+2000,35.455565572274985,7.0,True,prof_math_lowsec,Üst-orta gelir
+2001,,,False,prof_math_lowsec,Üst-orta gelir
+2002,,,False,prof_math_lowsec,Üst-orta gelir
+2003,36.940917595419705,7.0,True,prof_math_lowsec,Üst-orta gelir
+2004,,,False,prof_math_lowsec,Üst-orta gelir
+2005,,,False,prof_math_lowsec,Üst-orta gelir
+2006,43.66418688334496,10.0,True,prof_math_lowsec,Üst-orta gelir
+2007,28.885326822489336,3.0,False,prof_math_lowsec,Üst-orta gelir
+2008,,,False,prof_math_lowsec,Üst-orta gelir
+2009,40.10007722444196,16.0,True,prof_math_lowsec,Üst-orta gelir
+2010,,,False,prof_math_lowsec,Üst-orta gelir
+2011,37.27444493810746,2.0,False,prof_math_lowsec,Üst-orta gelir
+2012,44.341157410936766,13.0,True,prof_math_lowsec,Üst-orta gelir
+2013,,,False,prof_math_lowsec,Üst-orta gelir
+2014,,,False,prof_math_lowsec,Üst-orta gelir
+2015,39.252818222719924,16.0,True,prof_math_lowsec,Üst-orta gelir
+2016,,,False,prof_math_lowsec,Üst-orta gelir
+2017,16.017394564069907,3.0,False,prof_math_lowsec,Üst-orta gelir
+2018,45.536829233927705,21.0,True,prof_math_lowsec,Üst-orta gelir
+2019,37.13630000771609,1.0,False,prof_math_lowsec,Üst-orta gelir
+2020,,,False,prof_math_lowsec,Üst-orta gelir
+2021,,,False,prof_math_lowsec,Üst-orta gelir
+2022,32.63884615384615,26.0,True,prof_math_lowsec,Üst-orta gelir
+2023,28.55,1.0,False,prof_math_lowsec,Üst-orta gelir
+2024,,,False,prof_math_lowsec,Üst-orta gelir
+2025,,,False,prof_math_lowsec,Üst-orta gelir

@@ -1,0 +1,204 @@
+variable,country_id,income_group,n_points,first_year,last_year,slope_per_year
+prof_read_prim,AUT,High income,4,2006,2021,-0.09236216991489044
+prof_read_prim,BGR,High income,5,2001,2021,-0.0863373410654409
+prof_read_prim,CAN,High income,4,2001,2021,0.04997263239204345
+prof_read_prim,CZE,High income,4,2001,2021,-0.059904318789754094
+prof_read_prim,DEU,High income,5,2001,2021,-0.19588549781655673
+prof_read_prim,ESP,High income,4,2006,2021,0.15551510405691257
+prof_read_prim,FRA,High income,5,2001,2021,-0.10389727508950661
+prof_read_prim,GBR,High income,5,2001,2021,0.1735464558519121
+prof_read_prim,GEO,Upper middle income,4,2006,2021,0.3080233661279734
+prof_read_prim,HKG,High income,5,2001,2021,0.055228260756962036
+prof_read_prim,HUN,High income,5,2001,2021,-0.14245862862189562
+prof_read_prim,IRN,Upper middle income,5,2001,2021,0.2191159491650545
+prof_read_prim,ISR,High income,5,2001,2021,0.16444970250077018
+prof_read_prim,ITA,High income,5,2001,2021,0.01838792643832587
+prof_read_prim,LTU,High income,5,2001,2021,-0.06478846277342806
+prof_read_prim,LVA,High income,4,2001,2021,-0.15074009365176044
+prof_read_prim,MAR,Lower middle income,5,2001,2021,0.4361345159318122
+prof_read_prim,NLD,High income,5,2001,2021,-0.1262807753261935
+prof_read_prim,NZL,High income,5,2001,2021,-0.046245754042677084
+prof_read_prim,POL,High income,4,2006,2021,0.3189118973408181
+prof_read_prim,QAT,High income,4,2006,2021,2.986285905635091
+prof_read_prim,RUS,High income,5,2001,2021,0.099830245326837
+prof_read_prim,SGP,High income,5,2001,2021,0.269988720712805
+prof_read_prim,SVK,High income,5,2001,2021,-0.029459151067756616
+prof_read_prim,SVN,High income,5,2001,2021,0.16699910163903312
+prof_read_prim,SWE,High income,5,2001,2021,-0.1293121963634193
+prof_read_prim,USA,High income,5,2001,2021,0.02344694441165004
+prof_math_prim,ARE,High income,4,2011,2023,2.162705829380604
+prof_math_prim,ARM,Upper middle income,6,2003,2023,1.2450205900592453
+prof_math_prim,AUS,High income,6,2003,2023,0.13697028773148665
+prof_math_prim,BEL,High income,5,2003,2023,-0.8268804110804572
+prof_math_prim,BHR,High income,4,2011,2023,1.2296345236692996
+prof_math_prim,CYP,High income,4,2003,2023,0.2857408841619069
+prof_math_prim,CZE,High income,5,2007,2023,1.1319303185740464
+prof_math_prim,DEU,High income,5,2007,2023,-0.33235517077941124
+prof_math_prim,ESP,High income,4,2011,2023,0.40016161160532815
+prof_math_prim,FIN,High income,4,2011,2023,-0.7243418183750643
+prof_math_prim,GBR,High income,6,2003,2023,0.2986021804594646
+prof_math_prim,GEO,Upper middle income,5,2007,2023,1.757139623366951
+prof_math_prim,HKG,High income,6,2003,2023,-0.10752714567977575
+prof_math_prim,HUN,High income,6,2003,2023,-0.009545995812420363
+prof_math_prim,IRN,Upper middle income,6,2003,2023,0.9222943923855903
+prof_math_prim,ITA,High income,6,2003,2023,0.2844782512793156
+prof_math_prim,KAZ,Upper middle income,5,2007,2023,-1.003538486633102
+prof_math_prim,KOR,High income,4,2011,2023,-0.28212361487127813
+prof_math_prim,KWT,High income,5,2007,2023,1.1684570036654096
+prof_math_prim,LTU,High income,6,2003,2023,0.3711033876947091
+prof_math_prim,LVA,High income,4,2003,2023,-0.019664221634721247
+prof_math_prim,MAR,Lower middle income,6,2003,2023,0.7397351129253837
+prof_math_prim,NLD,High income,6,2003,2023,-0.23212880551474607
+prof_math_prim,NOR,High income,6,2003,2023,1.1545221429857093
+prof_math_prim,NZL,High income,6,2003,2023,-0.24744984852389784
+prof_math_prim,OMN,High income,4,2011,2023,0.6962345725387554
+prof_math_prim,POL,High income,4,2011,2023,1.8832850637872471
+prof_math_prim,PRT,High income,4,2011,2023,-0.9977803795606538
+prof_math_prim,QAT,High income,5,2007,2023,2.4952427417935548
+prof_math_prim,RUS,High income,5,2003,2019,0.9307405882627389
+prof_math_prim,SAU,High income,4,2011,2023,0.505114065200619
+prof_math_prim,SGP,High income,6,2003,2023,0.13002903488221074
+prof_math_prim,SRB,Upper middle income,4,2011,2023,0.21166718039274784
+prof_math_prim,SVK,High income,5,2007,2023,0.5513035860460599
+prof_math_prim,SVN,High income,5,2003,2023,0.7431925069951211
+prof_math_prim,SWE,High income,5,2007,2023,0.6116743508184495
+prof_math_prim,TUR,Upper middle income,4,2011,2023,2.4046958536378473
+prof_math_prim,USA,High income,6,2003,2023,-0.15658390677342965
+prof_read_lowsec,ALB,Upper middle income,6,2000,2022,0.16685066090342582
+prof_read_lowsec,ARE,High income,5,2009,2022,-0.758001725221802
+prof_read_lowsec,ARG,Upper middle income,6,2000,2022,-0.28162479471964147
+prof_read_lowsec,AUS,High income,8,2000,2022,-0.44309526536904015
+prof_read_lowsec,AUT,High income,8,2000,2022,-0.32213881215638285
+prof_read_lowsec,BEL,High income,8,2000,2022,-0.23501204582202087
+prof_read_lowsec,BGR,High income,7,2000,2022,-0.3365452491918572
+prof_read_lowsec,BRA,Upper middle income,8,2000,2022,0.19642084673570068
+prof_read_lowsec,CAN,High income,8,2000,2022,-0.3213768791457028
+prof_read_lowsec,CHE,High income,8,2000,2022,-0.2833534743230069
+prof_read_lowsec,CHL,High income,7,2000,2022,0.6135815606216002
+prof_read_lowsec,COL,Upper middle income,6,2006,2022,0.17911622682236847
+prof_read_lowsec,CRI,High income,5,2009,2022,-1.2026750967772477
+prof_read_lowsec,CYP,High income,4,2012,2022,-2.8278685685247367
+prof_read_lowsec,CZE,High income,8,2000,2022,-0.07501747942420244
+prof_read_lowsec,DEU,High income,8,2000,2022,0.0015047018366164976
+prof_read_lowsec,DNK,High income,8,2000,2022,-0.011417286326743891
+prof_read_lowsec,ESP,High income,7,2000,2022,-0.11721964755738169
+prof_read_lowsec,EST,High income,6,2006,2022,0.027886233628206664
+prof_read_lowsec,FIN,High income,8,2000,2022,-0.638834974189903
+prof_read_lowsec,FRA,High income,8,2000,2022,-0.3811989844744665
+prof_read_lowsec,GBR,High income,8,2000,2022,-0.2230815857552213
+prof_read_lowsec,GEO,Upper middle income,4,2009,2022,-0.49576433375564255
+prof_read_lowsec,GRC,High income,8,2000,2022,-0.47571613030798376
+prof_read_lowsec,HKG,High income,8,2000,2022,-0.2688087038441548
+prof_read_lowsec,HRV,High income,6,2006,2022,-0.04553825873160741
+prof_read_lowsec,HUN,High income,8,2000,2022,-0.27030247372230143
+prof_read_lowsec,IDN,Upper middle income,8,2000,2022,-0.28271588382314305
+prof_read_lowsec,IRL,High income,8,2000,2022,0.028242986199046353
+prof_read_lowsec,ISL,High income,8,2000,2022,-0.8865402713459904
+prof_read_lowsec,ISR,High income,7,2000,2022,0.2632706858305599
+prof_read_lowsec,ITA,High income,8,2000,2022,0.016658516309132537
+prof_read_lowsec,JOR,Upper middle income,6,2006,2022,-1.2381343176559374
+prof_read_lowsec,KAZ,Upper middle income,5,2009,2022,-0.5668561507393975
+prof_read_lowsec,KOR,High income,8,2000,2022,-0.49834719662408433
+prof_read_lowsec,LIE,High income,5,2000,2012,0.47190082974039055
+prof_read_lowsec,LTU,High income,6,2006,2022,-0.0028458818768147907
+prof_read_lowsec,LUX,High income,7,2000,2018,0.14304637111157692
+prof_read_lowsec,LVA,High income,8,2000,2022,0.15914131535662943
+prof_read_lowsec,MAC,High income,7,2003,2022,-0.016250494859194012
+prof_read_lowsec,MDA,Upper middle income,4,2009,2022,0.7537880094719377
+prof_read_lowsec,MEX,Upper middle income,8,2000,2022,0.10902557808713988
+prof_read_lowsec,MKD,Upper middle income,4,2000,2022,-0.2512696075868105
+prof_read_lowsec,MLT,High income,4,2009,2022,0.0005696234682501278
+prof_read_lowsec,MNE,Upper middle income,6,2006,2022,0.26808613808474774
+prof_read_lowsec,MYS,Upper middle income,5,2009,2022,-0.7275750350148407
+prof_read_lowsec,NLD,High income,8,2000,2022,-0.9686495932493294
+prof_read_lowsec,NOR,High income,8,2000,2022,-0.2252865473248273
+prof_read_lowsec,NZL,High income,8,2000,2022,-0.3177076257191839
+prof_read_lowsec,POL,High income,8,2000,2022,0.0888473543395027
+prof_read_lowsec,PRT,High income,8,2000,2022,0.189784153213032
+prof_read_lowsec,QAT,High income,6,2006,2022,1.9217001830435283
+prof_read_lowsec,ROU,High income,7,2000,2022,0.22500095522446564
+prof_read_lowsec,RUS,High income,7,2000,2018,0.7676371697739465
+prof_read_lowsec,SGP,High income,5,2009,2022,0.0363519483583905
+prof_read_lowsec,SRB,Upper middle income,6,2003,2022,0.6088741045812979
+prof_read_lowsec,SVK,High income,7,2003,2022,-0.5637372314528577
+prof_read_lowsec,SVN,High income,6,2006,2022,-0.3126876834295257
+prof_read_lowsec,SWE,High income,8,2000,2022,-0.4765639856678713
+prof_read_lowsec,THA,Upper middle income,8,2000,2022,-1.1046069514701877
+prof_read_lowsec,TUN,Lower middle income,5,2003,2015,-0.2674715662550118
+prof_read_lowsec,TUR,Upper middle income,7,2003,2022,0.2157765743628282
+prof_read_lowsec,URY,High income,7,2003,2022,0.09865030925070624
+prof_read_lowsec,USA,High income,7,2000,2022,-0.0652702967539119
+prof_read_lowsec,VNM,Upper middle income,4,2012,2022,-1.1584644187696613
+prof_math_lowsec,ALB,Upper middle income,6,2000,2022,0.1734030745239057
+prof_math_lowsec,ARE,High income,4,2011,2023,1.0325500850514362
+prof_math_lowsec,ARG,Upper middle income,6,2000,2022,-0.5998147609509583
+prof_math_lowsec,ARM,Upper middle income,4,2003,2015,-0.6288239277266756
+prof_math_lowsec,AUS,High income,8,2000,2022,-0.7089804256411195
+prof_math_lowsec,AUT,High income,8,2000,2022,-0.3010681010019673
+prof_math_lowsec,BEL,High income,8,2000,2022,-0.24160932212051647
+prof_math_lowsec,BGR,High income,7,2000,2022,-0.05084894339749412
+prof_math_lowsec,BHR,High income,6,2003,2023,1.3510481514843564
+prof_math_lowsec,BRA,Upper middle income,8,2000,2022,0.3468653215361482
+prof_math_lowsec,CAN,High income,8,2000,2022,-0.5055548140095938
+prof_math_lowsec,CHE,High income,8,2000,2022,-0.22691145949292799
+prof_math_lowsec,CHL,High income,5,2003,2023,0.6163513439316739
+prof_math_lowsec,COL,Upper middle income,6,2006,2022,0.2183344906900848
+prof_math_lowsec,CRI,High income,5,2009,2022,-0.9816398853909104
+prof_math_lowsec,CYP,High income,4,2012,2022,-0.9253543749981575
+prof_math_lowsec,CZE,High income,8,2000,2022,-0.16862710180085444
+prof_math_lowsec,DEU,High income,8,2000,2022,-0.062318663820292386
+prof_math_lowsec,DNK,High income,8,2000,2022,-0.1685450993386987
+prof_math_lowsec,EGY,Lower middle income,4,2003,2019,0.1626707877190235
+prof_math_lowsec,ESP,High income,8,2000,2022,-0.04073782897154444
+prof_math_lowsec,EST,High income,6,2006,2022,-0.0855237148028335
+prof_math_lowsec,FIN,High income,8,2000,2022,-0.7336577775343189
+prof_math_lowsec,FRA,High income,8,2000,2022,-0.4966952055227509
+prof_math_lowsec,GBR,High income,8,2000,2022,-0.4042253883525931
+prof_math_lowsec,GEO,Upper middle income,4,2009,2022,0.19205771497717974
+prof_math_lowsec,GRC,High income,8,2000,2022,-0.24627550209394022
+prof_math_lowsec,HKG,High income,8,2000,2022,-0.13280877890584608
+prof_math_lowsec,HRV,High income,6,2006,2022,-0.1651829447174348
+prof_math_lowsec,HUN,High income,6,2003,2023,-0.4025503423414855
+prof_math_lowsec,IDN,Upper middle income,8,2000,2022,-0.14385147276406804
+prof_math_lowsec,IRL,High income,8,2000,2022,-0.044786847831053994
+prof_math_lowsec,IRN,Upper middle income,6,2003,2023,0.7441736522707143
+prof_math_lowsec,ISL,High income,8,2000,2022,-0.7946053670240829
+prof_math_lowsec,ISR,High income,7,2000,2022,0.4494934253865975
+prof_math_lowsec,ITA,High income,6,2003,2023,0.376067670869476
+prof_math_lowsec,JOR,Upper middle income,6,2006,2022,-0.6344965726740693
+prof_math_lowsec,JPN,High income,6,2003,2023,0.2478909916988015
+prof_math_lowsec,KAZ,Upper middle income,4,2009,2022,0.45707136532793063
+prof_math_lowsec,KOR,High income,8,2000,2022,-0.4295775230423219
+prof_math_lowsec,KWT,High income,4,2007,2023,0.977152040054992
+prof_math_lowsec,LBN,Lower middle income,5,2003,2019,-0.05058579009285903
+prof_math_lowsec,LIE,High income,5,2000,2012,0.2798085989340688
+prof_math_lowsec,LTU,High income,6,2006,2022,-0.20045316691655793
+prof_math_lowsec,LUX,High income,7,2000,2018,0.2227992872171237
+prof_math_lowsec,LVA,High income,8,2000,2022,0.4228953399948384
+prof_math_lowsec,MAC,High income,7,2003,2022,0.27285787860156957
+prof_math_lowsec,MDA,Upper middle income,4,2009,2022,0.44088838650241685
+prof_math_lowsec,MEX,Upper middle income,8,2000,2022,0.14272388861677102
+prof_math_lowsec,MKD,Upper middle income,4,2000,2022,-0.018595841859047463
+prof_math_lowsec,MNE,Upper middle income,6,2006,2022,0.3597125515206919
+prof_math_lowsec,MYS,Upper middle income,4,2009,2022,0.26051405927971316
+prof_math_lowsec,NLD,High income,8,2000,2022,-0.7412170083662645
+prof_math_lowsec,NOR,High income,8,2000,2022,-0.2703880583086762
+prof_math_lowsec,NZL,High income,8,2000,2022,-0.6871394978737727
+prof_math_lowsec,OMN,High income,5,2007,2023,0.7849736971828116
+prof_math_lowsec,POL,High income,8,2000,2022,0.3809641529696322
+prof_math_lowsec,PRT,High income,8,2000,2022,0.32462029403803866
+prof_math_lowsec,PSE,Lower middle income,4,2003,2023,-0.09762620986398561
+prof_math_lowsec,QAT,High income,5,2007,2023,2.0270366317171336
+prof_math_lowsec,ROU,High income,7,2000,2022,0.1671417155360634
+prof_math_lowsec,RUS,High income,7,2000,2018,0.5626313262673667
+prof_math_lowsec,SGP,High income,6,2003,2023,-0.03970747181140614
+prof_math_lowsec,SRB,Upper middle income,6,2003,2022,0.018011857756851463
+prof_math_lowsec,SVK,High income,7,2003,2022,-0.638380017358136
+prof_math_lowsec,SVN,High income,6,2006,2022,-0.1947808281869473
+prof_math_lowsec,SWE,High income,8,2000,2022,-0.3714807155244506
+prof_math_lowsec,THA,Upper middle income,8,2000,2022,-0.606790239987522
+prof_math_lowsec,TUN,Lower middle income,5,2003,2015,0.369648882142115
+prof_math_lowsec,TUR,Upper middle income,5,2007,2023,1.730042488764731
+prof_math_lowsec,URY,High income,7,2003,2022,-0.4557768549828255
+prof_math_lowsec,USA,High income,8,2000,2022,-0.35162251747303536
+prof_math_lowsec,VNM,Upper middle income,4,2012,2022,-1.212236136490146

@@ -1,0 +1,1044 @@
+country_id,country_name,income_group,year,level,gap_q1,gap_q5
+AGO,Angola,Lower middle income,2015,İlkokul,-4.479978561401371,-4.840919494628935
+AGO,Angola,Lower middle income,2023,İlkokul,-2.53139019012451,3.5030441284179688
+ALB,Albania,Upper middle income,2009,İlkokul,-0.30084991455079546,0.05229187011720171
+ALB,Albania,Upper middle income,2017,İlkokul,2.203880310058608,2.608123779296889
+ARM,Armenia,Upper middle income,2011,İlkokul,0.939788818359375,0.0
+ARM,Armenia,Upper middle income,2016,İlkokul,-0.08624267578123579,0.0
+ARM,Armenia,Upper middle income,2018,İlkokul,2.1899999999999977,0.0
+AUS,Australia,High income,2010,İlkokul,-0.09999999999999432,0.6800000000000068
+AUS,Australia,High income,2014,İlkokul,-0.4100000000000108,-0.5999999999999943
+AUS,Australia,High income,2018,İlkokul,-1.7349999999999994,-0.730000000000004
+BGD,Bangladesh,Lower middle income,2004,İlkokul,15.389999999999997,3.239999999999995
+BGD,Bangladesh,Lower middle income,2006,İlkokul,15.00067138671875,0.6633224487304688
+BGD,Bangladesh,Lower middle income,2007,İlkokul,16.380000000000003,0.5100000000000193
+BGD,Bangladesh,Lower middle income,2011,İlkokul,9.698310852050788,2.370567321777358
+BGD,Bangladesh,Lower middle income,2013,İlkokul,14.019999999999996,2.1299999999999955
+BGD,Bangladesh,Lower middle income,2014,İlkokul,10.501899719238288,4.419548034667969
+BGD,Bangladesh,Lower middle income,2019,İlkokul,17.28619003295899,7.068199157714844
+BGD,Bangladesh,Lower middle income,2022,İlkokul,10.030265808105469,3.6116790771484375
+BIH,Bosnia and Herzegovina,Upper middle income,2012,İlkokul,-0.5911865234375,0.0
+BLZ,Belize,Upper middle income,2011,İlkokul,8.86,3.1299999999999955
+BLZ,Belize,Upper middle income,2015,İlkokul,5.3113250732421875,0.04216003417965908
+BRA,Brazil,Upper middle income,2001,İlkokul,13.0,0.30000000000001137
+BRA,Brazil,Upper middle income,2002,İlkokul,11.899999999999977,0.29999999999999716
+BRA,Brazil,Upper middle income,2003,İlkokul,12.899999999999977,-0.10000000000000853
+BRA,Brazil,Upper middle income,2004,İlkokul,12.600000000000009,0.10000000000000853
+BRA,Brazil,Upper middle income,2005,İlkokul,12.399999999999977,0.5
+BRA,Brazil,Upper middle income,2006,İlkokul,12.40000000000002,-0.7000000000000028
+BRA,Brazil,Upper middle income,2007,İlkokul,11.40000000000002,1.2000000000000028
+BRA,Brazil,Upper middle income,2008,İlkokul,12.59999999999998,0.4000000000000057
+BRA,Brazil,Upper middle income,2009,İlkokul,13.5,0.5999999999999943
+BRA,Brazil,Upper middle income,2011,İlkokul,10.100000000000023,1.2000000000000028
+BRA,Brazil,Upper middle income,2012,İlkokul,10.400000000000006,-0.5
+BRA,Brazil,Upper middle income,2013,İlkokul,8.600000000000023,0.9000000000000057
+BRA,Brazil,Upper middle income,2014,İlkokul,8.0,0.0
+BRA,Brazil,Upper middle income,2015,İlkokul,7.200000000000017,1.0999999999999943
+BRA,Brazil,Upper middle income,2016,İlkokul,5.5,0.09999999999999432
+BRA,Brazil,Upper middle income,2017,İlkokul,5.700000000000003,-0.5
+BRA,Brazil,Upper middle income,2018,İlkokul,5.000000000000014,0.19999999999998863
+BRA,Brazil,Upper middle income,2019,İlkokul,5.299999999999997,0.5999999999999943
+BRA,Brazil,Upper middle income,2020,İlkokul,3.5999999999999943,0.0
+BRA,Brazil,Upper middle income,2021,İlkokul,2.0999999999999943,0.20000000000000284
+BRA,Brazil,Upper middle income,2022,İlkokul,3.200000000000003,0.5
+BRA,Brazil,Upper middle income,2023,İlkokul,2.5,1.9000000000000057
+BTN,Bhutan,Lower middle income,2010,İlkokul,3.6296005249023366,-8.940391540527344
+CAN,Canada,High income,2010,İlkokul,-0.710000000000008,0.0
+CHL,Chile,High income,2000,İlkokul,5.3999999999999915,0.6000000000000085
+CHL,Chile,High income,2003,İlkokul,2.3999999999999915,-0.3999999999999915
+CHL,Chile,High income,2006,İlkokul,0.7000000000000028,0.7999999999999972
+CHL,Chile,High income,2009,İlkokul,3.700000000000003,1.5
+CHL,Chile,High income,2011,İlkokul,1.5,1.5
+CHL,Chile,High income,2013,İlkokul,4.0,1.0999999999999943
+CHL,Chile,High income,2015,İlkokul,2.4000000000000057,-0.19999999999998863
+CHL,Chile,High income,2017,İlkokul,2.6000000000000085,0.10000000000000853
+CHL,Chile,High income,2020,İlkokul,1.2000000000000028,1.4000000000000057
+CHL,Chile,High income,2022,İlkokul,0.0,-0.5999999999999943
+CHN,China,Upper middle income,2010,İlkokul,1.7600000000000051,-2.0999999999999943
+CHN,China,Upper middle income,2012,İlkokul,1.2000000000000028,1.8599999999999994
+CHN,China,Upper middle income,2014,İlkokul,3.9000000000000057,-1.5600000000000023
+CHN,China,Upper middle income,2016,İlkokul,1.0699999999999932,4.689999999999998
+COD,"Congo, Dem. Rep.",Low income,2007,İlkokul,-12.4470796585083,5.942649841308608
+COD,"Congo, Dem. Rep.",Low income,2010,İlkokul,-7.189949035644528,-5.624229431152344
+COD,"Congo, Dem. Rep.",Low income,2013,İlkokul,-13.681529998779304,-1.0102691650390767
+COD,"Congo, Dem. Rep.",Low income,2018,İlkokul,-5.543201446533196,2.6381072998046875
+COD,"Congo, Dem. Rep.",Low income,2023,İlkokul,-9.485107421875014,4.102378845214844
+COL,Colombia,Upper middle income,2002,İlkokul,10.299999999999983,0.4000000000000057
+COL,Colombia,Upper middle income,2003,İlkokul,12.09999999999998,-1.6000000000000085
+COL,Colombia,Upper middle income,2004,İlkokul,6.400000000000006,-0.5
+COL,Colombia,Upper middle income,2005,İlkokul,12.701862335205078,0.18465423583982954
+COL,Colombia,Upper middle income,2008,İlkokul,9.400000000000006,0.7999999999999972
+COL,Colombia,Upper middle income,2009,İlkokul,8.199999999999974,0.10000000000000853
+COL,Colombia,Upper middle income,2010,İlkokul,10.61737060546875,-0.37602996826171875
+COL,Colombia,Upper middle income,2011,İlkokul,9.0,1.0
+COL,Colombia,Upper middle income,2012,İlkokul,8.200000000000003,1.2999999999999972
+COL,Colombia,Upper middle income,2013,İlkokul,8.800000000000026,1.0999999999999943
+COL,Colombia,Upper middle income,2014,İlkokul,8.59999999999998,0.7999999999999972
+COL,Colombia,Upper middle income,2015,İlkokul,5.5212554931640625,-0.31324005126954546
+COL,Colombia,Upper middle income,2016,İlkokul,8.099999999999994,-0.09999999999999432
+COL,Colombia,Upper middle income,2017,İlkokul,7.0,0.20000000000000284
+COL,Colombia,Upper middle income,2018,İlkokul,6.200000000000017,-0.09999999999999432
+COL,Colombia,Upper middle income,2019,İlkokul,5.700000000000003,0.5999999999999943
+COL,Colombia,Upper middle income,2020,İlkokul,5.8999999999999915,0.3999999999999915
+COL,Colombia,Upper middle income,2021,İlkokul,3.0,0.29999999999999716
+COL,Colombia,Upper middle income,2022,İlkokul,5.600000000000023,1.7000000000000028
+COL,Colombia,Upper middle income,2023,İlkokul,5.600000000000023,0.3999999999999915
+COM,Comoros,Lower middle income,2012,İlkokul,5.31434249877929,6.022933959960923
+COM,Comoros,Lower middle income,2022,İlkokul,-1.0872879028320312,9.286262512207017
+CRI,Costa Rica,High income,2000,İlkokul,0.14999999999999147,0.0
+CRI,Costa Rica,High income,2001,İlkokul,-0.8700000000000045,1.7399999999999949
+CRI,Costa Rica,High income,2002,İlkokul,5.799999999999997,4.1000000000000085
+CRI,Costa Rica,High income,2003,İlkokul,4.5,1.3999999999999915
+CRI,Costa Rica,High income,2004,İlkokul,7.799999999999997,1.7999999999999972
+CRI,Costa Rica,High income,2005,İlkokul,9.0,0.0
+CRI,Costa Rica,High income,2006,İlkokul,7.90000000000002,2.0999999999999943
+CRI,Costa Rica,High income,2007,İlkokul,8.600000000000023,0.29999999999999716
+CRI,Costa Rica,High income,2008,İlkokul,7.200000000000003,4.900000000000006
+CRI,Costa Rica,High income,2009,İlkokul,8.299999999999983,0.0
+CRI,Costa Rica,High income,2010,İlkokul,9.200000000000017,-1.5
+CRI,Costa Rica,High income,2011,İlkokul,1.4542999267577983,2.0931396484375
+CRI,Costa Rica,High income,2012,İlkokul,1.2000000000000028,1.3000000000000114
+CRI,Costa Rica,High income,2013,İlkokul,3.90000000000002,2.700000000000003
+CRI,Costa Rica,High income,2014,İlkokul,2.0,-3.0
+CRI,Costa Rica,High income,2015,İlkokul,2.0999999999999943,-1.4000000000000057
+CRI,Costa Rica,High income,2016,İlkokul,2.799999999999997,0.7999999999999972
+CRI,Costa Rica,High income,2017,İlkokul,0.0,1.0
+CRI,Costa Rica,High income,2018,İlkokul,0.5813293457030966,0.0
+CRI,Costa Rica,High income,2019,İlkokul,5.8999999999999915,0.0
+CRI,Costa Rica,High income,2020,İlkokul,3.299999999999997,0.0
+CRI,Costa Rica,High income,2021,İlkokul,1.5999999999999943,0.0
+CRI,Costa Rica,High income,2022,İlkokul,0.29999999999999716,0.0
+CRI,Costa Rica,High income,2023,İlkokul,-1.0,0.0
+CRI,Costa Rica,High income,2024,İlkokul,0.493896484375,0.0
+DZA,Algeria,Upper middle income,2013,İlkokul,-1.5354843139648295,0.8893051147461222
+DZA,Algeria,Upper middle income,2019,İlkokul,6.1595840454101705,0.36096954345703125
+ECU,Ecuador,Upper middle income,2001,İlkokul,2.3999999999999773,1.2000000000000028
+ECU,Ecuador,Upper middle income,2003,İlkokul,0.700000000000017,2.3999999999999915
+ECU,Ecuador,Upper middle income,2005,İlkokul,0.5,5.700000000000003
+ECU,Ecuador,Upper middle income,2006,İlkokul,1.200000000000017,-1.7000000000000028
+ECU,Ecuador,Upper middle income,2007,İlkokul,1.90000000000002,-1.3999999999999915
+ECU,Ecuador,Upper middle income,2008,İlkokul,-1.0,2.200000000000003
+ECU,Ecuador,Upper middle income,2009,İlkokul,3.700000000000003,-2.299999999999997
+ECU,Ecuador,Upper middle income,2010,İlkokul,4.299999999999997,1.0
+ECU,Ecuador,Upper middle income,2011,İlkokul,2.700000000000003,0.6000000000000085
+ECU,Ecuador,Upper middle income,2012,İlkokul,0.09999999999999432,0.10000000000000853
+ECU,Ecuador,Upper middle income,2013,İlkokul,-0.09999999999999432,-0.4000000000000057
+ECU,Ecuador,Upper middle income,2014,İlkokul,0.7999999999999972,-0.10000000000000853
+ECU,Ecuador,Upper middle income,2015,İlkokul,3.799999999999997,0.10000000000000853
+ECU,Ecuador,Upper middle income,2016,İlkokul,0.7999999999999972,-0.20000000000000284
+ECU,Ecuador,Upper middle income,2017,İlkokul,0.6000000000000085,0.09999999999999432
+ECU,Ecuador,Upper middle income,2018,İlkokul,-0.19999999999998863,1.1000000000000085
+ECU,Ecuador,Upper middle income,2019,İlkokul,4.299999999999997,1.2999999999999972
+ECU,Ecuador,Upper middle income,2020,İlkokul,-1.0999999999999943,1.1000000000000085
+ECU,Ecuador,Upper middle income,2021,İlkokul,0.10000000000000853,0.4000000000000057
+ECU,Ecuador,Upper middle income,2022,İlkokul,-1.2000000000000028,0.0
+ECU,Ecuador,Upper middle income,2023,İlkokul,0.0,0.4000000000000057
+EGY,"Egypt, Arab Rep.",Lower middle income,2005,İlkokul,-15.638195037841797,0.9979858398437642
+EGY,"Egypt, Arab Rep.",Lower middle income,2009,İlkokul,-7.8369598388671875,0.9510726928710795
+EGY,"Egypt, Arab Rep.",Lower middle income,2014,İlkokul,0.5834197998046875,0.5072402954101562
+EGY,"Egypt, Arab Rep.",Lower middle income,2015,İlkokul,-2.9200000000000017,1.3500000000000085
+EGY,"Egypt, Arab Rep.",Lower middle income,2017,İlkokul,-3.6100000000000136,0.0
+EGY,"Egypt, Arab Rep.",Lower middle income,2021,İlkokul,-0.18128204345701704,0.1888732910156392
+ETH,Ethiopia,Low income,2005,İlkokul,-4.947080135345456,-17.87250518798828
+ETH,Ethiopia,Low income,2011,İlkokul,5.3124694824218714,-5.469367980957031
+ETH,Ethiopia,Low income,2016,İlkokul,-1.7201099395751847,-3.2057266235351562
+ETH,Ethiopia,Low income,2019,İlkokul,1.5350017547607528,2.0289764404297017
+GAB,Gabon,Upper middle income,2012,İlkokul,5.75864219665527,3.762786865234375
+GAB,Gabon,Upper middle income,2017,İlkokul,8.699999999999996,4.3100000000000165
+GHA,Ghana,Lower middle income,2003,İlkokul,-2.9899999999999984,-6.769999999999982
+GHA,Ghana,Lower middle income,2009,İlkokul,-4.6160011291503835,-4.5423965454101705
+GHA,Ghana,Lower middle income,2011,İlkokul,6.029999999999994,-4.790000000000006
+GHA,Ghana,Lower middle income,2014,İlkokul,1.5812110900878906,-10.728958129882812
+GHA,Ghana,Lower middle income,2017,İlkokul,3.265899658203132,-4.088066101074219
+GHA,Ghana,Lower middle income,2022,İlkokul,1.8452415466308665,0.2273254394531108
+GTM,Guatemala,Upper middle income,2000,İlkokul,-14.3,1.0
+GTM,Guatemala,Upper middle income,2006,İlkokul,-15.700000000000003,-1.5
+GTM,Guatemala,Upper middle income,2011,İlkokul,-16.939999999999998,-0.12000000000001876
+GTM,Guatemala,Upper middle income,2014,İlkokul,-7.100000000000001,-2.6000000000000227
+GTM,Guatemala,Upper middle income,2015,İlkokul,-3.9815597534179688,-2.9443511962890625
+GUY,Guyana,High income,2006,İlkokul,2.4027786254882955,2.4709701538085938
+GUY,Guyana,High income,2009,İlkokul,-11.241600036621094,1.6526794433593608
+GUY,Guyana,High income,2014,İlkokul,6.535079956054673,2.0204620361327983
+GUY,Guyana,High income,2019,İlkokul,3.7544784545898438,0.76220703125
+HND,Honduras,Lower middle income,2001,İlkokul,4.0,-2.40000000000002
+HND,Honduras,Lower middle income,2004,İlkokul,7.600000000000001,1.5999999999999943
+HND,Honduras,Lower middle income,2005,İlkokul,15.799999999999997,-4.5
+HND,Honduras,Lower middle income,2006,İlkokul,7.460000000000001,0.6200000000000045
+HND,Honduras,Lower middle income,2009,İlkokul,8.199999999999996,0.6999999999999886
+HND,Honduras,Lower middle income,2010,İlkokul,1.5999999999999943,-0.09999999999999432
+HND,Honduras,Lower middle income,2011,İlkokul,4.996334075927734,-0.6214141845703125
+HND,Honduras,Lower middle income,2012,İlkokul,8.0,0.3999999999999915
+HND,Honduras,Lower middle income,2013,İlkokul,3.5,4.200000000000003
+HND,Honduras,Lower middle income,2014,İlkokul,0.0,1.9000000000000057
+HND,Honduras,Lower middle income,2015,İlkokul,9.200000000000003,-2.6000000000000085
+HND,Honduras,Lower middle income,2016,İlkokul,5.399999999999977,-0.5999999999999943
+HND,Honduras,Lower middle income,2018,İlkokul,3.59999999999998,5.599999999999994
+HND,Honduras,Lower middle income,2019,İlkokul,9.44644927978517,-1.0030899047851562
+HND,Honduras,Lower middle income,2023,İlkokul,4.300000000000026,-0.8999999999999915
+IDN,Indonesia,Upper middle income,2003,İlkokul,3.936286926269517,-0.428497314453125
+IDN,Indonesia,Upper middle income,2008,İlkokul,5.370697021484375,-0.6499786376953125
+IDN,Indonesia,Upper middle income,2012,İlkokul,1.2800000000000296,-0.7099999999999937
+IDN,Indonesia,Upper middle income,2017,İlkokul,6.6367721557617045,-0.4733734130859375
+JOR,Jordan,Upper middle income,2007,İlkokul,1.0903015136718892,0.40697479248048296
+JOR,Jordan,Upper middle income,2012,İlkokul,4.710000000000008,-1.8599999999999994
+JOR,Jordan,Upper middle income,2013,İlkokul,3.219999999999999,1.8400000000000034
+JOR,Jordan,Upper middle income,2017,İlkokul,4.836280822753892,0.9268798828125
+JOR,Jordan,Upper middle income,2023,İlkokul,2.576133728027358,0.35755157470704546
+KHM,Cambodia,Lower middle income,2005,İlkokul,-5.962940216064457,-2.7323455810546875
+KHM,Cambodia,Lower middle income,2010,İlkokul,3.8325576782226562,-1.133094787597642
+KHM,Cambodia,Lower middle income,2014,İlkokul,12.09231948852539,3.010810852050767
+KHM,Cambodia,Lower middle income,2021,İlkokul,16.597934722900405,3.3580322265624716
+KOR,"Korea, Rep.",High income,2012,İlkokul,0.0,0.0
+LAO,Lao PDR,Lower middle income,2006,İlkokul,-14.85547924041748,3.564880371093764
+LAO,Lao PDR,Lower middle income,2012,İlkokul,-4.28136062622071,1.7269897460937358
+LAO,Lao PDR,Lower middle income,2017,İlkokul,-5.8642730712890625,1.313568115234375
+LAO,Lao PDR,Lower middle income,2023,İlkokul,-2.7246322631835938,1.671058654785142
+LBR,Liberia,Low income,2007,İlkokul,-3.174170017242432,-3.085670471191399
+LBR,Liberia,Low income,2013,İlkokul,0.5263299942016602,-9.46446228027343
+LBR,Liberia,Low income,2019,İlkokul,5.089030265808108,-2.6517181396484446
+LSO,Lesotho,Lower middle income,2005,İlkokul,27.41403865814209,18.10614013671875
+LSO,Lesotho,Lower middle income,2009,İlkokul,36.79249191284179,8.496574401855483
+LSO,Lesotho,Lower middle income,2014,İlkokul,34.675750732421875,8.824111938476562
+LSO,Lesotho,Lower middle income,2018,İlkokul,38.8329200744629,4.739936828613281
+LSO,Lesotho,Lower middle income,2024,İlkokul,34.805702209472656,-2.589538574218736
+MDA,Moldova,Upper middle income,2005,İlkokul,3.5376434326172017,0.40271759033201704
+MDA,Moldova,Upper middle income,2012,İlkokul,0.13392639160153408,0.0
+MDG,Madagascar,Low income,2004,İlkokul,-1.3299999999999996,-0.46999999999998465
+MDG,Madagascar,Low income,2009,İlkokul,2.8639497756958043,0.06325531005856533
+MDG,Madagascar,Low income,2018,İlkokul,6.17049026489258,2.5097427368164205
+MDG,Madagascar,Low income,2021,İlkokul,-0.06044960021972656,3.4124832153320597
+MDV,Maldives,Upper middle income,2008,İlkokul,4.7787933349609375,1.7497329711914062
+MDV,Maldives,Upper middle income,2017,İlkokul,1.7250900268554545,0.0
+MEX,Mexico,Upper middle income,2000,İlkokul,0.29999999999999716,-0.6000000000000085
+MEX,Mexico,Upper middle income,2002,İlkokul,2.40000000000002,-0.6000000000000085
+MEX,Mexico,Upper middle income,2004,İlkokul,0.10000000000002274,-0.7000000000000028
+MEX,Mexico,Upper middle income,2006,İlkokul,2.0,0.7000000000000028
+MEX,Mexico,Upper middle income,2008,İlkokul,2.000000000000014,0.6000000000000085
+MEX,Mexico,Upper middle income,2010,İlkokul,3.1000000000000227,0.29999999999999716
+MEX,Mexico,Upper middle income,2012,İlkokul,-0.5,1.0
+MEX,Mexico,Upper middle income,2014,İlkokul,0.5,0.5999999999999943
+MEX,Mexico,Upper middle income,2015,İlkokul,3.3140106201171875,-0.7559280395507812
+MEX,Mexico,Upper middle income,2016,İlkokul,-0.6999999999999886,-0.10000000000000853
+MEX,Mexico,Upper middle income,2018,İlkokul,2.5999999999999943,0.29999999999999716
+MEX,Mexico,Upper middle income,2020,İlkokul,1.0999999999999943,0.19999999999998863
+MEX,Mexico,Upper middle income,2022,İlkokul,2.200000000000003,-0.29999999999999716
+MKD,North Macedonia,Upper middle income,2011,İlkokul,-2.275489807128892,0.0
+MOZ,Mozambique,Low income,2003,İlkokul,0.029990017414093018,1.0375900268554688
+MOZ,Mozambique,Low income,2008,İlkokul,-4.797449588775631,1.451019287109375
+MOZ,Mozambique,Low income,2011,İlkokul,-15.903999328613285,4.425842285156264
+MOZ,Mozambique,Low income,2022,İlkokul,-0.3334312438964915,5.008552551269517
+MWI,Malawi,Low income,2004,İlkokul,4.0598201751709055,3.6441497802734375
+MWI,Malawi,Low income,2010,İlkokul,11.288349151611328,3.6509017944335795
+MWI,Malawi,Low income,2014,İlkokul,1.8500000000000014,3.089999999999989
+MWI,Malawi,Low income,2015,İlkokul,6.899028778076168,5.247917175292969
+MWI,Malawi,Low income,2020,İlkokul,8.540781021118171,9.246536254882841
+NAM,Namibia,Lower middle income,2007,İlkokul,24.328433990478516,-0.2666168212890341
+NAM,Namibia,Lower middle income,2013,İlkokul,20.84796142578125,-2.6297760009765625
+NAM,Namibia,Lower middle income,2015,İlkokul,7.9599999999999795,2.8599999999999994
+NPL,Nepal,Lower middle income,2007,İlkokul,-22.807441711425774,0.19782257080076704
+NPL,Nepal,Lower middle income,2011,İlkokul,-11.377826690673828,-0.21540069580078125
+NPL,Nepal,Lower middle income,2014,İlkokul,0.13341522216796875,2.1315841674804688
+NPL,Nepal,Lower middle income,2016,İlkokul,-1.5059356689453125,3.5596160888671733
+NPL,Nepal,Lower middle income,2019,İlkokul,2.071685791015611,-1.1817474365234375
+NPL,Nepal,Lower middle income,2021,İlkokul,-2.0026092529297017,-2.6468124389648438
+PAK,Pakistan,Lower middle income,2007,İlkokul,-18.800700187683105,1.664520263671875
+PAK,Pakistan,Lower middle income,2012,İlkokul,-14.096368789672859,4.852485656738281
+PAK,Pakistan,Lower middle income,2018,İlkokul,-20.090349197387702,-1.4655532836914205
+PER,Peru,Upper middle income,2000,İlkokul,-8.999999999999986,-18.5
+PER,Peru,Upper middle income,2001,İlkokul,-4.899999999999977,-6.1000000000000085
+PER,Peru,Upper middle income,2002,İlkokul,-3.09999999999998,-0.09999999999999432
+PER,Peru,Upper middle income,2003,İlkokul,-2.299999999999983,-7.1000000000000085
+PER,Peru,Upper middle income,2004,İlkokul,-1.5,-2.5
+PER,Peru,Upper middle income,2005,İlkokul,-4.600000000000023,-2.0
+PER,Peru,Upper middle income,2006,İlkokul,-3.59999999999998,-0.7000000000000028
+PER,Peru,Upper middle income,2007,İlkokul,-1.3000000000000256,-1.0999999999999943
+PER,Peru,Upper middle income,2008,İlkokul,-2.6999999999999744,-1.0
+PER,Peru,Upper middle income,2009,İlkokul,-1.5,-2.200000000000003
+PER,Peru,Upper middle income,2010,İlkokul,-1.5,0.7999999999999972
+PER,Peru,Upper middle income,2011,İlkokul,0.7000000000000028,0.29999999999999716
+PER,Peru,Upper middle income,2012,İlkokul,-1.1999999999999886,-0.5
+PER,Peru,Upper middle income,2013,İlkokul,0.9000000000000057,-0.29999999999999716
+PER,Peru,Upper middle income,2014,İlkokul,2.0,-1.2000000000000028
+PER,Peru,Upper middle income,2015,İlkokul,-0.30000000000001137,-0.09999999999999432
+PER,Peru,Upper middle income,2016,İlkokul,1.3999999999999915,0.9000000000000057
+PER,Peru,Upper middle income,2017,İlkokul,-0.7000000000000028,-1.0
+PER,Peru,Upper middle income,2018,İlkokul,-2.200000000000003,0.10000000000000853
+PER,Peru,Upper middle income,2019,İlkokul,0.5,0.3999999999999915
+PER,Peru,Upper middle income,2020,İlkokul,-2.0,-0.5
+PER,Peru,Upper middle income,2021,İlkokul,0.5,-1.2999999999999972
+PER,Peru,Upper middle income,2022,İlkokul,0.3999999999999915,0.4000000000000057
+PER,Peru,Upper middle income,2023,İlkokul,1.0,-0.7999999999999972
+PNG,Papua New Guinea,Lower middle income,2018,İlkokul,-4.135509490966797,8.64926147460936
+PSE,West Bank and Gaza,Lower middle income,2010,İlkokul,0.14000000000000057,0.4899999999999949
+PSE,West Bank and Gaza,Lower middle income,2014,İlkokul,2.3013076782226562,-0.475677490234375
+PSE,West Bank and Gaza,Lower middle income,2017,İlkokul,0.5,2.480000000000004
+PSE,West Bank and Gaza,Lower middle income,2019,İlkokul,-0.07707977294921875,-0.4212036132812358
+RWA,Rwanda,Low income,2010,İlkokul,-1.9893417358398402,3.742561340332024
+RWA,Rwanda,Low income,2015,İlkokul,10.820770263671868,8.88021469116211
+RWA,Rwanda,Low income,2020,İlkokul,9.146190643310543,4.890830993652344
+SLE,Sierra Leone,Low income,2008,İlkokul,5.290390968322765,-8.921112060546875
+SLE,Sierra Leone,Low income,2010,İlkokul,-5.949999999999999,1.4500000000000028
+SLE,Sierra Leone,Low income,2013,İlkokul,6.0938377380371165,-1.01068115234375
+SLE,Sierra Leone,Low income,2017,İlkokul,2.7218017578125,-1.1271209716796875
+SLE,Sierra Leone,Low income,2019,İlkokul,2.2237510681152344,-2.125762939453111
+SOM,"Somalia, Fed. Rep.",Low income,2011,İlkokul,-5.8500000000000005,-16.799999999999983
+SRB,Serbia,Upper middle income,2011,İlkokul,-0.6304931640625,0.0
+SRB,Serbia,Upper middle income,2014,İlkokul,1.7671051025390625,0.0
+SRB,Serbia,Upper middle income,2019,İlkokul,-7.219337463378906,0.0
+SSD,South Sudan,Low income,2010,İlkokul,-7.403239488601685,-15.931503295898438
+STP,São Tomé and Principe,Lower middle income,2009,İlkokul,4.013179779052749,-1.0188751220702983
+STP,São Tomé and Principe,Lower middle income,2014,İlkokul,3.170494079589858,3.4332046508789062
+STP,São Tomé and Principe,Lower middle income,2019,İlkokul,24.326770782470703,1.3475570678711222
+SWZ,Eswatini,Lower middle income,2006,İlkokul,2.9625205993652273,4.658470153808594
+SWZ,Eswatini,Lower middle income,2010,İlkokul,22.49445724487306,2.071716308593764
+SWZ,Eswatini,Lower middle income,2014,İlkokul,6.700641632080078,-4.607261657714844
+SWZ,Eswatini,Lower middle income,2022,İlkokul,12.91024780273436,0.36676788330076704
+TCD,Chad,Low income,2004,İlkokul,-0.2399199903011322,-14.28592300415039
+TCD,Chad,Low income,2010,İlkokul,-10.839999999999998,-7.939999999999998
+TCD,Chad,Low income,2014,İlkokul,-7.27203941345215,-8.782310485839837
+TCD,Chad,Low income,2019,İlkokul,-3.392919540405275,-9.1474609375
+TON,Tonga,Upper middle income,2019,İlkokul,-0.0199127197265625,-0.22530364990234375
+TUN,Tunisia,Lower middle income,2012,İlkokul,4.746726989746094,0.3507080078124716
+TUN,Tunisia,Lower middle income,2018,İlkokul,6.579208374023423,0.7547531127929545
+TUN,Tunisia,Lower middle income,2021,İlkokul,7.276336669921889,1.2452392578125
+TUN,Tunisia,Lower middle income,2023,İlkokul,9.77789306640625,0.8869476318359375
+TUR,Türkiye,Upper middle income,2004,İlkokul,-16.90971755981446,-1.5693588256835938
+TUR,Türkiye,Upper middle income,2008,İlkokul,-7.450000000000003,3.6500000000000057
+TUR,Türkiye,Upper middle income,2014,İlkokul,-3.50994873046875,-0.15912628173823862
+TUR,Türkiye,Upper middle income,2018,İlkokul,0.4899999999999949,-1.6800000000000068
+TZA,Tanzania,Lower middle income,2004,İlkokul,4.183841705322273,2.8574905395507812
+TZA,Tanzania,Lower middle income,2010,İlkokul,-8.258480072021499,-1.8855743408203267
+TZA,Tanzania,Lower middle income,2015,İlkokul,14.628467559814453,-1.8045883178710795
+TZA,Tanzania,Lower middle income,2022,İlkokul,11.27621841430664,2.4607772827148438
+USA,United States,High income,2013,İlkokul,0.030000000000001137,0.0
+USA,United States,High income,2016,İlkokul,-0.47999999999998977,-0.18000000000000682
+USA,United States,High income,2017,İlkokul,1.210000000000008,-0.07000000000000739
+USA,United States,High income,2018,İlkokul,0.23999999999999488,0.3499999999999943
+USA,United States,High income,2019,İlkokul,0.1599999999999966,-2.280000000000001
+USA,United States,High income,2020,İlkokul,0.4000000000000057,-0.3699999999999761
+VEN,"Venezuela, RB",Lower middle income,2000,İlkokul,14.100000000000023,3.700000000000003
+VEN,"Venezuela, RB",Lower middle income,2001,İlkokul,9.799999999999997,0.7000000000000028
+VEN,"Venezuela, RB",Lower middle income,2002,İlkokul,9.5,1.7000000000000028
+VEN,"Venezuela, RB",Lower middle income,2003,İlkokul,11.200000000000003,0.30000000000001137
+VEN,"Venezuela, RB",Lower middle income,2004,İlkokul,11.0,3.1000000000000085
+VEN,"Venezuela, RB",Lower middle income,2005,İlkokul,8.0,1.7000000000000028
+VEN,"Venezuela, RB",Lower middle income,2006,İlkokul,7.700000000000003,1.5
+VEN,"Venezuela, RB",Lower middle income,2007,İlkokul,6.800000000000026,0.7000000000000028
+VEN,"Venezuela, RB",Lower middle income,2008,İlkokul,8.800000000000026,2.200000000000003
+VEN,"Venezuela, RB",Lower middle income,2009,İlkokul,5.5,2.3000000000000114
+VEN,"Venezuela, RB",Lower middle income,2010,İlkokul,7.099999999999994,1.0
+VEN,"Venezuela, RB",Lower middle income,2011,İlkokul,4.40000000000002,0.7000000000000028
+VEN,"Venezuela, RB",Lower middle income,2012,İlkokul,5.3999999999999915,-1.5999999999999943
+VEN,"Venezuela, RB",Lower middle income,2013,İlkokul,3.700000000000017,2.0
+VEN,"Venezuela, RB",Lower middle income,2014,İlkokul,3.500000000000014,0.7999999999999972
+VNM,Viet Nam,Upper middle income,2011,İlkokul,-5.107437133789048,0.30626678466795454
+VNM,Viet Nam,Upper middle income,2014,İlkokul,2.6134414672851562,-0.5537109375
+VNM,Viet Nam,Upper middle income,2021,İlkokul,1.226524353027358,-0.3480834960937642
+VUT,Vanuatu,Lower middle income,2007,İlkokul,0.840984344482429,5.558143615722656
+VUT,Vanuatu,Lower middle income,2023,İlkokul,8.367469787597663,-1.78619384765625
+WSM,Samoa,Upper middle income,2019,İlkokul,4.925697326660156,2.9553298950195312
+YEM,"Yemen, Rep.",Low income,2006,İlkokul,-44.82231903076172,-17.299148559570312
+YEM,"Yemen, Rep.",Low income,2013,İlkokul,-27.26371955871583,1.0306472778320312
+YEM,"Yemen, Rep.",Low income,2023,İlkokul,-6.5735397338867045,1.089302062988267
+ZAF,South Africa,Upper middle income,2016,İlkokul,7.369270324707003,-0.41942596435546875
+ZMB,Zambia,Lower middle income,2001,İlkokul,-5.1479797363281214,-1.5860900878906108
+ZMB,Zambia,Lower middle income,2007,İlkokul,-6.882061004638668,0.2191314697265767
+ZMB,Zambia,Lower middle income,2013,İlkokul,1.5295791625976562,-1.5080261230468608
+ZMB,Zambia,Lower middle income,2018,İlkokul,2.5838890075683665,-0.9847106933593608
+ZMB,Zambia,Lower middle income,2024,İlkokul,3.7518577575683594,-0.9637298583983949
+AGO,Angola,Lower middle income,2015,Ortaokul,-2.0717101097106934,-6.029640197753906
+AGO,Angola,Lower middle income,2023,Ortaokul,-2.8902400732040405,11.255653381347656
+ALB,Albania,Upper middle income,2009,Ortaokul,-5.942447662353516,-1.8441314697265625
+ALB,Albania,Upper middle income,2017,Ortaokul,-3.178199768066392,1.3245086669922017
+ARM,Armenia,Upper middle income,2011,Ortaokul,3.7188568115234375,0.0
+ARM,Armenia,Upper middle income,2016,Ortaokul,15.204811096191435,0.0
+AUS,Australia,High income,2010,Ortaokul,-0.20000000000000284,1.3599999999999994
+AUS,Australia,High income,2014,Ortaokul,-0.8199999999999932,-1.2000000000000028
+AUS,Australia,High income,2016,Ortaokul,4.969999999999999,0.35999999999999943
+AUS,Australia,High income,2018,Ortaokul,-3.470000000000013,-1.4599999999999937
+BGD,Bangladesh,Lower middle income,2004,Ortaokul,-0.4299999999999997,5.710000000000008
+BGD,Bangladesh,Lower middle income,2006,Ortaokul,1.2534008026123011,0.7894287109375
+BGD,Bangladesh,Lower middle income,2007,Ortaokul,6.8199999999999985,5.599999999999994
+BGD,Bangladesh,Lower middle income,2011,Ortaokul,-1.7154903411865305,3.8109130859375
+BGD,Bangladesh,Lower middle income,2013,Ortaokul,1.0700000000000003,7.560000000000002
+BGD,Bangladesh,Lower middle income,2014,Ortaokul,-3.1937789916992223,5.1381378173828125
+BGD,Bangladesh,Lower middle income,2019,Ortaokul,10.816509246826172,5.4910125732421875
+BGD,Bangladesh,Lower middle income,2022,Ortaokul,9.091228485107415,6.532279968261719
+BIH,Bosnia and Herzegovina,Upper middle income,2012,Ortaokul,-8.479469299316364,0.0
+BLZ,Belize,Upper middle income,2011,Ortaokul,-1.4299999999999997,14.900000000000006
+BLZ,Belize,Upper middle income,2015,Ortaokul,20.538621902465817,6.6456298828125
+BRA,Brazil,Upper middle income,2001,Ortaokul,6.199999999999999,2.000000000000014
+BRA,Brazil,Upper middle income,2002,Ortaokul,8.5,2.5999999999999943
+BRA,Brazil,Upper middle income,2003,Ortaokul,9.899999999999999,1.7999999999999972
+BRA,Brazil,Upper middle income,2004,Ortaokul,12.3,1.7999999999999972
+BRA,Brazil,Upper middle income,2005,Ortaokul,14.099999999999998,0.7000000000000028
+BRA,Brazil,Upper middle income,2006,Ortaokul,14.700000000000003,2.4000000000000057
+BRA,Brazil,Upper middle income,2007,Ortaokul,15.5,2.5
+BRA,Brazil,Upper middle income,2008,Ortaokul,14.399999999999999,3.0
+BRA,Brazil,Upper middle income,2009,Ortaokul,13.400000000000006,2.200000000000003
+BRA,Brazil,Upper middle income,2011,Ortaokul,13.900000000000006,3.1000000000000085
+BRA,Brazil,Upper middle income,2012,Ortaokul,15.399999999999999,1.4000000000000057
+BRA,Brazil,Upper middle income,2013,Ortaokul,13.000000000000007,3.1000000000000085
+BRA,Brazil,Upper middle income,2014,Ortaokul,14.600000000000009,2.5
+BRA,Brazil,Upper middle income,2015,Ortaokul,14.09999999999998,0.6999999999999886
+BRA,Brazil,Upper middle income,2016,Ortaokul,10.700000000000003,1.8999999999999915
+BRA,Brazil,Upper middle income,2017,Ortaokul,9.199999999999989,0.8999999999999915
+BRA,Brazil,Upper middle income,2018,Ortaokul,11.700000000000003,1.2000000000000028
+BRA,Brazil,Upper middle income,2019,Ortaokul,8.800000000000011,2.200000000000003
+BRA,Brazil,Upper middle income,2020,Ortaokul,11.100000000000023,1.7999999999999972
+BRA,Brazil,Upper middle income,2021,Ortaokul,9.700000000000003,0.7999999999999972
+BRA,Brazil,Upper middle income,2022,Ortaokul,9.200000000000003,1.0
+BRA,Brazil,Upper middle income,2023,Ortaokul,5.299999999999997,1.7999999999999972
+BTN,Bhutan,Lower middle income,2010,Ortaokul,-13.504970550537108,-4.9527130126953125
+CAN,Canada,High income,2010,Ortaokul,-1.4300000000000068,0.0
+CHL,Chile,High income,2000,Ortaokul,7.0,0.09999999999999432
+CHL,Chile,High income,2003,Ortaokul,4.000000000000014,-0.29999999999999716
+CHL,Chile,High income,2006,Ortaokul,5.200000000000003,0.8999999999999915
+CHL,Chile,High income,2009,Ortaokul,2.799999999999997,3.299999999999997
+CHL,Chile,High income,2011,Ortaokul,6.099999999999994,0.7000000000000028
+CHL,Chile,High income,2013,Ortaokul,1.7000000000000028,0.7999999999999972
+CHL,Chile,High income,2015,Ortaokul,0.8999999999999915,0.7999999999999972
+CHL,Chile,High income,2017,Ortaokul,3.4000000000000057,-0.3999999999999915
+CHL,Chile,High income,2020,Ortaokul,0.4000000000000057,0.7000000000000028
+CHL,Chile,High income,2022,Ortaokul,-0.29999999999999716,-1.2000000000000028
+CHN,China,Upper middle income,2010,Ortaokul,9.97999999999999,5.0
+CHN,China,Upper middle income,2012,Ortaokul,8.779999999999987,0.5600000000000023
+CHN,China,Upper middle income,2014,Ortaokul,11.049999999999997,6.920000000000002
+CHN,China,Upper middle income,2016,Ortaokul,12.45999999999998,6.109999999999999
+COD,"Congo, Dem. Rep.",Low income,2007,Ortaokul,-8.844659805297855,-5.5191726684570455
+COD,"Congo, Dem. Rep.",Low income,2010,Ortaokul,-8.211290359497076,0.0319061279296875
+COD,"Congo, Dem. Rep.",Low income,2013,Ortaokul,-12.787078857421868,1.8934860229492188
+COD,"Congo, Dem. Rep.",Low income,2018,Ortaokul,-0.44732856750489347,-1.3474731445312358
+COD,"Congo, Dem. Rep.",Low income,2023,Ortaokul,-10.732589721679688,-2.7403717041015483
+COL,Colombia,Upper middle income,2002,Ortaokul,1.0,-4.5
+COL,Colombia,Upper middle income,2003,Ortaokul,10.399999999999999,-6.299999999999997
+COL,Colombia,Upper middle income,2004,Ortaokul,4.399999999999999,0.0999999999999801
+COL,Colombia,Upper middle income,2005,Ortaokul,6.527811050415032,-0.894775390625
+COL,Colombia,Upper middle income,2008,Ortaokul,6.0,-0.5999999999999943
+COL,Colombia,Upper middle income,2009,Ortaokul,10.200000000000003,2.8999999999999915
+COL,Colombia,Upper middle income,2010,Ortaokul,12.74067687988282,1.9327621459960938
+COL,Colombia,Upper middle income,2011,Ortaokul,10.200000000000003,2.0
+COL,Colombia,Upper middle income,2012,Ortaokul,11.200000000000003,3.799999999999997
+COL,Colombia,Upper middle income,2013,Ortaokul,10.399999999999999,1.2000000000000028
+COL,Colombia,Upper middle income,2014,Ortaokul,12.300000000000004,5.6000000000000085
+COL,Colombia,Upper middle income,2015,Ortaokul,6.697021484375007,5.5999755859375
+COL,Colombia,Upper middle income,2016,Ortaokul,10.700000000000003,4.8999999999999915
+COL,Colombia,Upper middle income,2017,Ortaokul,12.899999999999999,3.6999999999999886
+COL,Colombia,Upper middle income,2018,Ortaokul,10.499999999999993,3.700000000000003
+COL,Colombia,Upper middle income,2019,Ortaokul,12.399999999999999,3.4000000000000057
+COL,Colombia,Upper middle income,2020,Ortaokul,10.700000000000003,4.200000000000003
+COL,Colombia,Upper middle income,2021,Ortaokul,9.0,4.299999999999997
+COL,Colombia,Upper middle income,2022,Ortaokul,7.400000000000006,4.799999999999997
+COL,Colombia,Upper middle income,2023,Ortaokul,10.799999999999997,3.299999999999997
+COM,Comoros,Lower middle income,2012,Ortaokul,-1.2451705932617188,3.922588348388672
+COM,Comoros,Lower middle income,2022,Ortaokul,7.817798614501946,22.497306823730483
+CRI,Costa Rica,High income,2000,Ortaokul,5.57,14.179999999999986
+CRI,Costa Rica,High income,2001,Ortaokul,1.4399999999999977,10.040000000000006
+CRI,Costa Rica,High income,2002,Ortaokul,9.699999999999996,3.6000000000000085
+CRI,Costa Rica,High income,2003,Ortaokul,10.8,8.899999999999977
+CRI,Costa Rica,High income,2004,Ortaokul,9.100000000000001,13.600000000000009
+CRI,Costa Rica,High income,2005,Ortaokul,5.199999999999999,1.3999999999999773
+CRI,Costa Rica,High income,2006,Ortaokul,6.0,7.200000000000003
+CRI,Costa Rica,High income,2007,Ortaokul,4.099999999999994,3.6000000000000227
+CRI,Costa Rica,High income,2008,Ortaokul,-4.199999999999996,7.099999999999994
+CRI,Costa Rica,High income,2009,Ortaokul,-4.099999999999994,0.7000000000000028
+CRI,Costa Rica,High income,2010,Ortaokul,11.299999999999997,6.5
+CRI,Costa Rica,High income,2011,Ortaokul,12.588628768920898,1.8524703979492188
+CRI,Costa Rica,High income,2012,Ortaokul,14.299999999999997,6.799999999999997
+CRI,Costa Rica,High income,2013,Ortaokul,18.1,6.200000000000017
+CRI,Costa Rica,High income,2014,Ortaokul,9.5,0.20000000000000284
+CRI,Costa Rica,High income,2015,Ortaokul,9.200000000000003,6.40000000000002
+CRI,Costa Rica,High income,2016,Ortaokul,4.199999999999996,6.6000000000000085
+CRI,Costa Rica,High income,2017,Ortaokul,7.199999999999996,4.099999999999994
+CRI,Costa Rica,High income,2018,Ortaokul,6.6967926025390625,-6.180114746093736
+CRI,Costa Rica,High income,2019,Ortaokul,7.100000000000001,2.9000000000000057
+CRI,Costa Rica,High income,2020,Ortaokul,11.5,3.5999999999999943
+CRI,Costa Rica,High income,2021,Ortaokul,9.700000000000003,3.799999999999997
+CRI,Costa Rica,High income,2022,Ortaokul,3.799999999999983,4.599999999999994
+CRI,Costa Rica,High income,2023,Ortaokul,8.599999999999994,-9.400000000000006
+CRI,Costa Rica,High income,2024,Ortaokul,2.5619049072265625,1.5401611328124858
+DZA,Algeria,Upper middle income,2013,Ortaokul,16.90789031982422,14.635787963867188
+DZA,Algeria,Upper middle income,2019,Ortaokul,12.894878387451165,9.91422271728517
+ECU,Ecuador,Upper middle income,2001,Ortaokul,-3.9000000000000057,3.700000000000003
+ECU,Ecuador,Upper middle income,2003,Ortaokul,1.1000000000000014,3.299999999999997
+ECU,Ecuador,Upper middle income,2005,Ortaokul,3.3000000000000043,0.9000000000000199
+ECU,Ecuador,Upper middle income,2006,Ortaokul,3.5,-0.4000000000000057
+ECU,Ecuador,Upper middle income,2007,Ortaokul,-0.10000000000000142,5.3999999999999915
+ECU,Ecuador,Upper middle income,2008,Ortaokul,5.399999999999999,1.5
+ECU,Ecuador,Upper middle income,2009,Ortaokul,0.0,0.19999999999997442
+ECU,Ecuador,Upper middle income,2010,Ortaokul,4.200000000000003,-0.29999999999999716
+ECU,Ecuador,Upper middle income,2011,Ortaokul,-3.799999999999983,2.5
+ECU,Ecuador,Upper middle income,2012,Ortaokul,-1.2000000000000028,2.5
+ECU,Ecuador,Upper middle income,2013,Ortaokul,-0.19999999999997442,3.200000000000003
+ECU,Ecuador,Upper middle income,2014,Ortaokul,-3.59999999999998,-0.8000000000000114
+ECU,Ecuador,Upper middle income,2015,Ortaokul,5.0,1.6000000000000085
+ECU,Ecuador,Upper middle income,2016,Ortaokul,-6.099999999999994,0.7999999999999972
+ECU,Ecuador,Upper middle income,2017,Ortaokul,-1.09999999999998,1.7000000000000028
+ECU,Ecuador,Upper middle income,2018,Ortaokul,2.5,3.5
+ECU,Ecuador,Upper middle income,2019,Ortaokul,-4.299999999999997,-0.7000000000000028
+ECU,Ecuador,Upper middle income,2020,Ortaokul,9.0,0.29999999999999716
+ECU,Ecuador,Upper middle income,2021,Ortaokul,-4.5,-0.5999999999999943
+ECU,Ecuador,Upper middle income,2022,Ortaokul,2.799999999999997,-2.5
+ECU,Ecuador,Upper middle income,2023,Ortaokul,2.1000000000000227,0.5999999999999943
+EGY,"Egypt, Arab Rep.",Lower middle income,2005,Ortaokul,-21.3466796875,0.03943634033201704
+EGY,"Egypt, Arab Rep.",Lower middle income,2009,Ortaokul,-12.114170074462884,1.1839904785156392
+EGY,"Egypt, Arab Rep.",Lower middle income,2014,Ortaokul,0.5615997314453125,-2.8684616088867188
+EGY,"Egypt, Arab Rep.",Lower middle income,2015,Ortaokul,-2.499999999999986,2.6599999999999966
+EGY,"Egypt, Arab Rep.",Lower middle income,2017,Ortaokul,7.010000000000005,6.340000000000018
+EGY,"Egypt, Arab Rep.",Lower middle income,2021,Ortaokul,-1.4420166015625,-0.620361328125
+ETH,Ethiopia,Low income,2005,Ortaokul,-0.4722799956798552,-7.477128982543952
+ETH,Ethiopia,Low income,2011,Ortaokul,1.2966399192810063,-11.042381286621094
+ETH,Ethiopia,Low income,2016,Ortaokul,2.1261298656463623,-4.548137664794922
+ETH,Ethiopia,Low income,2019,Ortaokul,-3.713280200958252,-2.2365493774414134
+GAB,Gabon,Upper middle income,2012,Ortaokul,-5.7144203186035085,-0.6785621643066406
+GAB,Gabon,Upper middle income,2017,Ortaokul,9.059999999999999,5.1200000000000045
+GHA,Ghana,Lower middle income,2003,Ortaokul,-4.579999999999998,-10.229999999999976
+GHA,Ghana,Lower middle income,2009,Ortaokul,-7.833681106567388,-8.43365478515625
+GHA,Ghana,Lower middle income,2011,Ortaokul,-3.049999999999999,-9.590000000000003
+GHA,Ghana,Lower middle income,2014,Ortaokul,-2.8032798767089773,-15.766624450683594
+GHA,Ghana,Lower middle income,2017,Ortaokul,3.7582511901855504,-3.6680755615234517
+GHA,Ghana,Lower middle income,2022,Ortaokul,0.014678955078125,-5.637214660644503
+GTM,Guatemala,Upper middle income,2000,Ortaokul,-3.0,1.7999999999999972
+GTM,Guatemala,Upper middle income,2006,Ortaokul,-1.6999999999999975,-5.100000000000001
+GTM,Guatemala,Upper middle income,2011,Ortaokul,-5.9,-2.8100000000000023
+GTM,Guatemala,Upper middle income,2014,Ortaokul,-1.3000000000000007,2.3999999999999773
+GTM,Guatemala,Upper middle income,2015,Ortaokul,-11.564649581909183,-2.3353500366210795
+GUY,Guyana,High income,2006,Ortaokul,21.98013687133789,6.285766601562486
+GUY,Guyana,High income,2009,Ortaokul,2.840778350830064,3.2482147216797017
+GUY,Guyana,High income,2014,Ortaokul,18.402065277099616,12.368408203125
+GUY,Guyana,High income,2019,Ortaokul,14.951541900634766,2.992927551269517
+HND,Honduras,Lower middle income,2001,Ortaokul,11.0,3.6000000000000014
+HND,Honduras,Lower middle income,2004,Ortaokul,-0.700000000000002,6.800000000000004
+HND,Honduras,Lower middle income,2005,Ortaokul,2.4999999999999982,1.1999999999999957
+HND,Honduras,Lower middle income,2006,Ortaokul,1.3899999999999988,-7.579999999999984
+HND,Honduras,Lower middle income,2009,Ortaokul,4.300000000000001,3.999999999999986
+HND,Honduras,Lower middle income,2010,Ortaokul,-0.8000000000000007,3.3999999999999773
+HND,Honduras,Lower middle income,2011,Ortaokul,4.926450729370121,2.0652618408203125
+HND,Honduras,Lower middle income,2012,Ortaokul,7.299999999999997,9.299999999999997
+HND,Honduras,Lower middle income,2013,Ortaokul,3.900000000000002,3.700000000000003
+HND,Honduras,Lower middle income,2014,Ortaokul,11.100000000000001,13.300000000000011
+HND,Honduras,Lower middle income,2015,Ortaokul,13.499999999999996,9.5
+HND,Honduras,Lower middle income,2016,Ortaokul,6.0,0.6000000000000227
+HND,Honduras,Lower middle income,2018,Ortaokul,4.699999999999999,5.600000000000023
+HND,Honduras,Lower middle income,2019,Ortaokul,4.014608383178711,-3.466033935546875
+HND,Honduras,Lower middle income,2023,Ortaokul,-5.700000000000003,16.700000000000003
+IDN,Indonesia,Upper middle income,2003,Ortaokul,-3.6441402435302805,-6.05987548828125
+IDN,Indonesia,Upper middle income,2008,Ortaokul,-2.722911834716797,-3.774749755859389
+IDN,Indonesia,Upper middle income,2012,Ortaokul,-2.289999999999992,1.0799999999999983
+IDN,Indonesia,Upper middle income,2017,Ortaokul,5.083606719970703,0.21833038330075283
+JOR,Jordan,Upper middle income,2007,Ortaokul,0.67437744140625,-1.745864868164034
+JOR,Jordan,Upper middle income,2012,Ortaokul,9.550000000000026,-3.8900000000000006
+JOR,Jordan,Upper middle income,2013,Ortaokul,7.709999999999994,3.25
+JOR,Jordan,Upper middle income,2017,Ortaokul,1.9424819946289062,-1.1120452880859375
+JOR,Jordan,Upper middle income,2023,Ortaokul,0.13443756103515625,1.114128112792983
+KHM,Cambodia,Lower middle income,2005,Ortaokul,-3.8600699901580806,-12.955871582031236
+KHM,Cambodia,Lower middle income,2010,Ortaokul,-0.45056056976318004,-11.82774734497071
+KHM,Cambodia,Lower middle income,2014,Ortaokul,3.5828905105590785,-2.64727783203125
+KHM,Cambodia,Lower middle income,2021,Ortaokul,-0.21542930603027344,5.649116516113281
+KOR,"Korea, Rep.",High income,2012,Ortaokul,0.0,0.0
+LAO,Lao PDR,Lower middle income,2006,Ortaokul,-3.845119833946228,-2.0618515014648295
+LAO,Lao PDR,Lower middle income,2012,Ortaokul,-3.1145699024200444,1.046684265136733
+LAO,Lao PDR,Lower middle income,2017,Ortaokul,-9.70704936981201,1.9779739379882812
+LAO,Lao PDR,Lower middle income,2023,Ortaokul,-9.33384895324707,0.5672607421875
+LBR,Liberia,Low income,2007,Ortaokul,-4.999030113220215,3.600839614868171
+LBR,Liberia,Low income,2013,Ortaokul,-3.4454097747802734,-3.4567489624023438
+LBR,Liberia,Low income,2019,Ortaokul,-0.3094301223754883,-2.7451210021972656
+LSO,Lesotho,Lower middle income,2005,Ortaokul,3.9909598827362056,1.3000907897949219
+LSO,Lesotho,Lower middle income,2009,Ortaokul,6.775160312652584,3.8710975646972656
+LSO,Lesotho,Lower middle income,2014,Ortaokul,5.242759704589847,20.99095916748047
+LSO,Lesotho,Lower middle income,2018,Ortaokul,12.695260047912598,4.203117370605469
+LSO,Lesotho,Lower middle income,2024,Ortaokul,20.27695989608765,10.82961273193358
+MDA,Moldova,Upper middle income,2005,Ortaokul,17.34008026123047,0.15631866455078125
+MDA,Moldova,Upper middle income,2012,Ortaokul,13.210838317871094,1.1055831909179545
+MDG,Madagascar,Low income,2004,Ortaokul,-0.1499999999999999,-2.969999999999999
+MDG,Madagascar,Low income,2009,Ortaokul,-0.1070600003004074,-1.1921882629394673
+MDG,Madagascar,Low income,2018,Ortaokul,-2.556430220603943,-0.713409423828125
+MDG,Madagascar,Low income,2021,Ortaokul,-2.9169000387191772,3.8079986572265625
+MDV,Maldives,Upper middle income,2008,Ortaokul,19.81099700927733,1.97442626953125
+MDV,Maldives,Upper middle income,2017,Ortaokul,13.867965698242188,6.031730651855483
+MEX,Mexico,Upper middle income,2000,Ortaokul,-0.19999999999999574,-8.700000000000003
+MEX,Mexico,Upper middle income,2002,Ortaokul,6.0,-12.5
+MEX,Mexico,Upper middle income,2004,Ortaokul,-2.200000000000003,-3.0999999999999943
+MEX,Mexico,Upper middle income,2006,Ortaokul,0.6000000000000014,-1.2000000000000028
+MEX,Mexico,Upper middle income,2008,Ortaokul,0.0,-0.30000000000001137
+MEX,Mexico,Upper middle income,2010,Ortaokul,4.799999999999997,1.0
+MEX,Mexico,Upper middle income,2012,Ortaokul,2.200000000000003,1.6999999999999886
+MEX,Mexico,Upper middle income,2014,Ortaokul,1.1000000000000227,2.3000000000000114
+MEX,Mexico,Upper middle income,2015,Ortaokul,1.8436660766601562,-1.389251708984375
+MEX,Mexico,Upper middle income,2016,Ortaokul,-1.5,1.8000000000000114
+MEX,Mexico,Upper middle income,2018,Ortaokul,-0.39999999999997726,1.0
+MEX,Mexico,Upper middle income,2020,Ortaokul,2.1000000000000227,1.4000000000000057
+MEX,Mexico,Upper middle income,2022,Ortaokul,2.700000000000003,1.4000000000000057
+MKD,North Macedonia,Upper middle income,2011,Ortaokul,-1.0523529052734517,0.0
+MOZ,Mozambique,Low income,2003,Ortaokul,0.0,-4.375840187072756
+MOZ,Mozambique,Low income,2008,Ortaokul,-0.3891099989414215,-7.328840255737301
+MOZ,Mozambique,Low income,2011,Ortaokul,-1.9230799674987795,-4.787391662597649
+MOZ,Mozambique,Low income,2015,Ortaokul,-2.24,5.6100000000000065
+MOZ,Mozambique,Low income,2022,Ortaokul,-3.707440137863159,4.7010498046875
+MWI,Malawi,Low income,2004,Ortaokul,-2.5698699951171875,-7.191078186035156
+MWI,Malawi,Low income,2010,Ortaokul,-1.7187399864196777,0.11864852905273438
+MWI,Malawi,Low income,2014,Ortaokul,-1.9300000000000006,1.6200000000000045
+MWI,Malawi,Low income,2015,Ortaokul,-2.3336801528930664,10.895580291748047
+MWI,Malawi,Low income,2020,Ortaokul,-2.3166301250457755,9.190650939941406
+NAM,Namibia,Lower middle income,2007,Ortaokul,-1.5849199295043999,6.543403625488267
+NAM,Namibia,Lower middle income,2013,Ortaokul,2.541099548339851,5.100456237792969
+NAM,Namibia,Lower middle income,2015,Ortaokul,14.530000000000001,7.459999999999994
+NPL,Nepal,Lower middle income,2007,Ortaokul,-12.931680679321289,-4.965820312499986
+NPL,Nepal,Lower middle income,2011,Ortaokul,-22.363958358764652,-7.000762939453125
+NPL,Nepal,Lower middle income,2014,Ortaokul,-6.960491180419922,9.10427856445314
+NPL,Nepal,Lower middle income,2016,Ortaokul,3.4127311706542898,-1.0048446655273722
+NPL,Nepal,Lower middle income,2019,Ortaokul,4.878898620605469,7.196380615234361
+NPL,Nepal,Lower middle income,2021,Ortaokul,-3.2040023803710938,1.1876068115234375
+PAK,Pakistan,Lower middle income,2007,Ortaokul,-18.32944917678833,-0.37410736083985796
+PAK,Pakistan,Lower middle income,2012,Ortaokul,-12.267640590667725,6.885337829589858
+PAK,Pakistan,Lower middle income,2018,Ortaokul,-17.4069299697876,-4.8964385986328125
+PER,Peru,Upper middle income,2000,Ortaokul,5.299999999999997,-5.800000000000011
+PER,Peru,Upper middle income,2001,Ortaokul,-1.7000000000000028,-6.599999999999994
+PER,Peru,Upper middle income,2002,Ortaokul,-0.19999999999999574,-5.5
+PER,Peru,Upper middle income,2003,Ortaokul,-10.700000000000003,-11.700000000000017
+PER,Peru,Upper middle income,2004,Ortaokul,-13.100000000000001,1.9000000000000057
+PER,Peru,Upper middle income,2005,Ortaokul,-5.099999999999994,-5.099999999999994
+PER,Peru,Upper middle income,2006,Ortaokul,-4.600000000000001,-4.3999999999999915
+PER,Peru,Upper middle income,2007,Ortaokul,-8.899999999999999,-2.700000000000003
+PER,Peru,Upper middle income,2008,Ortaokul,-1.6999999999999957,-6.400000000000006
+PER,Peru,Upper middle income,2009,Ortaokul,-5.300000000000004,-1.2000000000000028
+PER,Peru,Upper middle income,2010,Ortaokul,-0.5999999999999943,-1.2999999999999972
+PER,Peru,Upper middle income,2011,Ortaokul,-2.8999999999999915,-4.200000000000003
+PER,Peru,Upper middle income,2012,Ortaokul,-3.1000000000000085,-2.0
+PER,Peru,Upper middle income,2013,Ortaokul,-4.999999999999986,0.9000000000000057
+PER,Peru,Upper middle income,2014,Ortaokul,-0.9000000000000199,1.6000000000000085
+PER,Peru,Upper middle income,2015,Ortaokul,-0.20000000000000284,2.4000000000000057
+PER,Peru,Upper middle income,2016,Ortaokul,-1.3000000000000256,4.700000000000003
+PER,Peru,Upper middle income,2017,Ortaokul,-1.700000000000017,0.7000000000000028
+PER,Peru,Upper middle income,2018,Ortaokul,-1.5,0.29999999999999716
+PER,Peru,Upper middle income,2019,Ortaokul,-3.0,2.700000000000003
+PER,Peru,Upper middle income,2020,Ortaokul,0.5,0.7000000000000028
+PER,Peru,Upper middle income,2021,Ortaokul,1.0999999999999943,4.099999999999994
+PER,Peru,Upper middle income,2022,Ortaokul,-0.19999999999997442,1.5999999999999943
+PER,Peru,Upper middle income,2023,Ortaokul,-0.29999999999999716,2.9000000000000057
+PNG,Papua New Guinea,Lower middle income,2018,Ortaokul,-10.632989883422855,7.735649108886733
+PSE,West Bank and Gaza,Lower middle income,2010,Ortaokul,7.079999999999998,2.1299999999999955
+PSE,West Bank and Gaza,Lower middle income,2014,Ortaokul,15.488571166992202,8.638130187988267
+PSE,West Bank and Gaza,Lower middle income,2017,Ortaokul,17.849999999999994,5.3799999999999955
+PSE,West Bank and Gaza,Lower middle income,2019,Ortaokul,14.80025482177733,4.001106262207031
+RWA,Rwanda,Low income,2010,Ortaokul,-2.1700997352600093,1.3694000244140625
+RWA,Rwanda,Low income,2015,Ortaokul,0.59395027160644,8.665779113769524
+RWA,Rwanda,Low income,2020,Ortaokul,-0.3648700714111337,-0.36309051513671164
+SLE,Sierra Leone,Low income,2008,Ortaokul,-1.8595499992370608,-7.419292449951172
+SLE,Sierra Leone,Low income,2010,Ortaokul,-7.66,-4.3799999999999955
+SLE,Sierra Leone,Low income,2013,Ortaokul,-11.566390037536618,-17.657032012939453
+SLE,Sierra Leone,Low income,2017,Ortaokul,-2.5532302856445286,-3.3755111694335938
+SLE,Sierra Leone,Low income,2019,Ortaokul,-2.2025308609008825,-0.698554992675767
+SOM,"Somalia, Fed. Rep.",Low income,2011,Ortaokul,-1.5099999999999998,-18.700000000000003
+SRB,Serbia,Upper middle income,2011,Ortaokul,-7.67255401611331,0.0
+SRB,Serbia,Upper middle income,2014,Ortaokul,-8.379226684570327,0.0
+SRB,Serbia,Upper middle income,2019,Ortaokul,-2.9033966064453267,0.0
+SSD,South Sudan,Low income,2010,Ortaokul,-1.957039952278138,-12.222091674804691
+STP,São Tomé and Principe,Lower middle income,2009,Ortaokul,5.907360315322877,-4.7532615661621165
+STP,São Tomé and Principe,Lower middle income,2014,Ortaokul,1.776989936828615,14.787418365478516
+STP,São Tomé and Principe,Lower middle income,2019,Ortaokul,-14.13830947875977,4.93231201171875
+SWZ,Eswatini,Lower middle income,2006,Ortaokul,2.947690963745119,-10.36209487915039
+SWZ,Eswatini,Lower middle income,2010,Ortaokul,4.81072998046875,-5.3897552490234375
+SWZ,Eswatini,Lower middle income,2014,Ortaokul,-1.4178791046142614,-0.13204193115232954
+SWZ,Eswatini,Lower middle income,2022,Ortaokul,10.891479492187507,14.849693298339844
+TCD,Chad,Low income,2004,Ortaokul,0.0,-15.662569046020511
+TCD,Chad,Low income,2010,Ortaokul,0.65,-13.27
+TCD,Chad,Low income,2014,Ortaokul,-6.136220455169678,-10.69945144653321
+TCD,Chad,Low income,2019,Ortaokul,-1.663699984550476,-11.549478530883782
+TON,Tonga,Upper middle income,2019,Ortaokul,-2.5665969848632812,-1.0727920532226562
+TUN,Tunisia,Lower middle income,2012,Ortaokul,5.461460113525398,6.074333190917969
+TUN,Tunisia,Lower middle income,2018,Ortaokul,7.117919921875,5.0870132446289205
+TUN,Tunisia,Lower middle income,2021,Ortaokul,22.201076507568374,6.631736755371094
+TUN,Tunisia,Lower middle income,2023,Ortaokul,36.26289176940918,7.8324508666992045
+TUR,Türkiye,Upper middle income,2004,Ortaokul,-32.19944190979004,-4.162681579589858
+TUR,Türkiye,Upper middle income,2008,Ortaokul,-21.66999999999998,0.3199999999999932
+TUR,Türkiye,Upper middle income,2014,Ortaokul,-11.374374389648423,-0.3825073242187642
+TUR,Türkiye,Upper middle income,2018,Ortaokul,-2.219999999999999,-1.4000000000000057
+TUR,Türkiye,Upper middle income,2022,Ortaokul,-1.1899999999999977,2.289999999999992
+TZA,Tanzania,Lower middle income,2004,Ortaokul,-1.030969977378845,-1.1835784912109482
+TZA,Tanzania,Lower middle income,2010,Ortaokul,1.0351100564002995,-11.192298889160167
+TZA,Tanzania,Lower middle income,2015,Ortaokul,-4.35944938659668,-1.147979736328118
+TZA,Tanzania,Lower middle income,2022,Ortaokul,-0.7485599517822257,-2.2282485961914062
+USA,United States,High income,2013,Ortaokul,0.20999999999999375,-0.4100000000000108
+USA,United States,High income,2016,Ortaokul,1.3699999999999761,0.39000000000000057
+USA,United States,High income,2017,Ortaokul,-0.7999999999999972,-0.519999999999996
+USA,United States,High income,2018,Ortaokul,-0.04000000000000625,-0.14999999999999147
+USA,United States,High income,2019,Ortaokul,0.8100000000000023,0.6200000000000188
+USA,United States,High income,2020,Ortaokul,0.5700000000000074,-0.18999999999999773
+VEN,"Venezuela, RB",Lower middle income,2000,Ortaokul,15.5,14.100000000000009
+VEN,"Venezuela, RB",Lower middle income,2001,Ortaokul,15.5,11.200000000000017
+VEN,"Venezuela, RB",Lower middle income,2002,Ortaokul,13.799999999999997,6.799999999999997
+VEN,"Venezuela, RB",Lower middle income,2003,Ortaokul,17.700000000000003,8.5
+VEN,"Venezuela, RB",Lower middle income,2004,Ortaokul,11.600000000000001,10.0
+VEN,"Venezuela, RB",Lower middle income,2005,Ortaokul,8.399999999999999,11.599999999999994
+VEN,"Venezuela, RB",Lower middle income,2006,Ortaokul,9.299999999999997,7.200000000000017
+VEN,"Venezuela, RB",Lower middle income,2007,Ortaokul,11.300000000000004,7.90000000000002
+VEN,"Venezuela, RB",Lower middle income,2008,Ortaokul,10.5,9.200000000000003
+VEN,"Venezuela, RB",Lower middle income,2009,Ortaokul,15.799999999999983,9.799999999999997
+VEN,"Venezuela, RB",Lower middle income,2010,Ortaokul,11.200000000000003,8.700000000000017
+VEN,"Venezuela, RB",Lower middle income,2011,Ortaokul,11.09999999999998,8.599999999999994
+VEN,"Venezuela, RB",Lower middle income,2012,Ortaokul,12.899999999999999,7.59999999999998
+VEN,"Venezuela, RB",Lower middle income,2013,Ortaokul,12.000000000000007,5.5
+VEN,"Venezuela, RB",Lower middle income,2014,Ortaokul,14.299999999999997,8.100000000000023
+VNM,Viet Nam,Upper middle income,2011,Ortaokul,0.681610107421875,3.6540069580078125
+VNM,Viet Nam,Upper middle income,2014,Ortaokul,7.419868469238281,0.567840576171875
+VNM,Viet Nam,Upper middle income,2021,Ortaokul,8.56509780883789,2.3950119018554545
+VUT,Vanuatu,Lower middle income,2007,Ortaokul,9.207940101623539,1.380638122558608
+VUT,Vanuatu,Lower middle income,2023,Ortaokul,11.50197887420653,5.4179840087890625
+WSM,Samoa,Upper middle income,2019,Ortaokul,3.4576797485351562,2.231513977050753
+YEM,"Yemen, Rep.",Low income,2006,Ortaokul,-25.11012971401215,-17.237445831298814
+YEM,"Yemen, Rep.",Low income,2013,Ortaokul,-21.554800033569336,-0.66094970703125
+YEM,"Yemen, Rep.",Low income,2023,Ortaokul,-8.37341117858886,-7.9160003662109375
+ZAF,South Africa,Upper middle income,2016,Ortaokul,1.8434677124023438,4.274665832519517
+ZMB,Zambia,Lower middle income,2001,Ortaokul,-2.207629680633545,-7.68836593627929
+ZMB,Zambia,Lower middle income,2007,Ortaokul,-2.430399894714359,-8.240676879882798
+ZMB,Zambia,Lower middle income,2013,Ortaokul,-7.944399833679199,-6.1419677734375
+ZMB,Zambia,Lower middle income,2018,Ortaokul,-7.941929817199711,-3.9687118530273438
+ZMB,Zambia,Lower middle income,2024,Ortaokul,-3.9266014099121094,1.1655426025390483
+AGO,Angola,Lower middle income,2015,Lise,-1.5886399745941158,-7.840320587158203
+AGO,Angola,Lower middle income,2023,Lise,-0.7285500168800355,5.469230651855469
+ALB,Albania,Upper middle income,2009,Lise,-5.9271287918090785,3.6318359375
+ALB,Albania,Upper middle income,2017,Lise,16.318660736083977,10.581779479980469
+ARM,Armenia,Upper middle income,2011,Lise,11.218612670898438,-0.5644912719726705
+AUS,Australia,High income,2010,Lise,-11.399999999999977,8.949999999999989
+AUS,Australia,High income,2014,Lise,11.640000000000015,3.6299999999999955
+AUS,Australia,High income,2016,Lise,-1.6700000000000017,3.5600000000000023
+AUS,Australia,High income,2018,Lise,1.190000000000012,7.739999999999995
+BGD,Bangladesh,Lower middle income,2004,Lise,0.0,-7.98
+BGD,Bangladesh,Lower middle income,2006,Lise,-0.6351399421691898,-6.405010223388672
+BGD,Bangladesh,Lower middle income,2007,Lise,-0.8699999999999998,-5.5
+BGD,Bangladesh,Lower middle income,2011,Lise,-0.7085400223731994,-10.222051620483395
+BGD,Bangladesh,Lower middle income,2013,Lise,-3.2200000000000006,-12.440000000000001
+BGD,Bangladesh,Lower middle income,2014,Lise,-0.8530700206756587,-6.0561790466308665
+BGD,Bangladesh,Lower middle income,2019,Lise,-7.804220199584956,-6.944530487060547
+BGD,Bangladesh,Lower middle income,2022,Lise,-3.281680107116687,-7.7523231506347585
+BIH,Bosnia and Herzegovina,Upper middle income,2012,Lise,-1.8492965698242188,-0.7641677856445312
+BLZ,Belize,Upper middle income,2011,Lise,4.220000000000001,2.299999999999997
+BLZ,Belize,Upper middle income,2015,Lise,6.287670135498036,-0.5724868774414062
+BRA,Brazil,Upper middle income,2001,Lise,5.000000000000001,8.09999999999998
+BRA,Brazil,Upper middle income,2002,Lise,2.400000000000002,7.200000000000017
+BRA,Brazil,Upper middle income,2003,Lise,4.1,5.399999999999977
+BRA,Brazil,Upper middle income,2004,Lise,3.1999999999999993,5.5
+BRA,Brazil,Upper middle income,2005,Lise,6.0,7.399999999999977
+BRA,Brazil,Upper middle income,2006,Lise,6.799999999999999,7.099999999999994
+BRA,Brazil,Upper middle income,2007,Lise,5.799999999999999,6.40000000000002
+BRA,Brazil,Upper middle income,2008,Lise,6.200000000000003,9.100000000000023
+BRA,Brazil,Upper middle income,2009,Lise,6.0,5.599999999999994
+BRA,Brazil,Upper middle income,2011,Lise,7.800000000000001,6.900000000000006
+BRA,Brazil,Upper middle income,2012,Lise,9.600000000000001,6.90000000000002
+BRA,Brazil,Upper middle income,2013,Lise,10.700000000000003,8.300000000000026
+BRA,Brazil,Upper middle income,2014,Lise,11.7,10.299999999999997
+BRA,Brazil,Upper middle income,2015,Lise,9.700000000000003,7.900000000000006
+BRA,Brazil,Upper middle income,2016,Lise,9.799999999999997,6.799999999999997
+BRA,Brazil,Upper middle income,2017,Lise,8.899999999999999,7.199999999999989
+BRA,Brazil,Upper middle income,2018,Lise,8.200000000000003,6.300000000000026
+BRA,Brazil,Upper middle income,2019,Lise,9.599999999999994,4.299999999999997
+BRA,Brazil,Upper middle income,2020,Lise,10.200000000000003,1.7000000000000028
+BRA,Brazil,Upper middle income,2021,Lise,11.100000000000001,6.200000000000003
+BRA,Brazil,Upper middle income,2022,Lise,6.400000000000006,6.800000000000026
+BRA,Brazil,Upper middle income,2023,Lise,9.299999999999997,5.5
+BTN,Bhutan,Lower middle income,2010,Lise,-8.317499876022332,-16.761920928955085
+CAN,Canada,High income,2010,Lise,10.75,2.6099999999999994
+CAN,Canada,High income,2015,Lise,5.310000000000031,-3.5200000000000102
+CAN,Canada,High income,2016,Lise,0.5699999999999932,2.9399999999999977
+CAN,Canada,High income,2017,Lise,-2.4799999999999756,2.1700000000000017
+CHL,Chile,High income,2000,Lise,6.5,-1.2999999999999972
+CHL,Chile,High income,2003,Lise,5.599999999999994,4.199999999999989
+CHL,Chile,High income,2006,Lise,3.3999999999999986,0.3999999999999915
+CHL,Chile,High income,2009,Lise,-0.5999999999999943,-0.3999999999999915
+CHL,Chile,High income,2011,Lise,5.100000000000001,4.3999999999999915
+CHL,Chile,High income,2013,Lise,8.099999999999994,3.5
+CHL,Chile,High income,2015,Lise,1.7999999999999972,4.799999999999997
+CHL,Chile,High income,2017,Lise,4.09999999999998,2.6000000000000085
+CHL,Chile,High income,2020,Lise,6.700000000000017,0.20000000000000284
+CHL,Chile,High income,2022,Lise,5.3999999999999915,2.0
+CHN,China,Upper middle income,2010,Lise,0.9400000000000013,-5.220000000000006
+CHN,China,Upper middle income,2012,Lise,-6.93,11.93999999999999
+CHN,China,Upper middle income,2014,Lise,3.979999999999997,3.9399999999999835
+CHN,China,Upper middle income,2016,Lise,8.14,12.32
+COD,"Congo, Dem. Rep.",Low income,2007,Lise,-3.335799932479858,-6.482221603393558
+COD,"Congo, Dem. Rep.",Low income,2010,Lise,-4.789420008659363,-7.547607421874986
+COD,"Congo, Dem. Rep.",Low income,2013,Lise,-6.336580276489256,-5.723831176757834
+COD,"Congo, Dem. Rep.",Low income,2018,Lise,-3.0068602561950666,-9.82126235961914
+COD,"Congo, Dem. Rep.",Low income,2023,Lise,-8.144559860229496,-6.308380126953125
+COL,Colombia,Upper middle income,2002,Lise,4.399999999999999,0.29999999999998295
+COL,Colombia,Upper middle income,2003,Lise,4.899999999999999,1.09999999999998
+COL,Colombia,Upper middle income,2004,Lise,3.8999999999999986,2.4000000000000057
+COL,Colombia,Upper middle income,2005,Lise,1.4246902465820312,-2.447212219238267
+COL,Colombia,Upper middle income,2008,Lise,5.100000000000001,1.2999999999999972
+COL,Colombia,Upper middle income,2009,Lise,4.900000000000002,4.8999999999999915
+COL,Colombia,Upper middle income,2010,Lise,5.929880142211921,4.832283020019531
+COL,Colombia,Upper middle income,2011,Lise,5.100000000000001,5.799999999999997
+COL,Colombia,Upper middle income,2012,Lise,6.199999999999996,8.500000000000014
+COL,Colombia,Upper middle income,2013,Lise,6.300000000000004,5.599999999999994
+COL,Colombia,Upper middle income,2014,Lise,10.199999999999996,5.299999999999997
+COL,Colombia,Upper middle income,2015,Lise,4.43434143066407,8.669761657714858
+COL,Colombia,Upper middle income,2016,Lise,3.8000000000000043,7.299999999999997
+COL,Colombia,Upper middle income,2017,Lise,5.899999999999999,6.3999999999999915
+COL,Colombia,Upper middle income,2018,Lise,3.6000000000000014,5.599999999999994
+COL,Colombia,Upper middle income,2019,Lise,11.299999999999997,7.600000000000023
+COL,Colombia,Upper middle income,2020,Lise,8.099999999999994,4.299999999999997
+COL,Colombia,Upper middle income,2021,Lise,7.400000000000006,4.700000000000003
+COL,Colombia,Upper middle income,2022,Lise,3.1000000000000014,5.5
+COL,Colombia,Upper middle income,2023,Lise,9.700000000000003,6.599999999999994
+COM,Comoros,Lower middle income,2012,Lise,-6.899020195007326,9.044208526611328
+COM,Comoros,Lower middle income,2022,Lise,2.4719009399414027,12.025650024414062
+CRI,Costa Rica,High income,2000,Lise,1.6799999999999997,8.0
+CRI,Costa Rica,High income,2001,Lise,-0.620000000000001,7.210000000000008
+CRI,Costa Rica,High income,2002,Lise,7.6,18.09999999999998
+CRI,Costa Rica,High income,2003,Lise,6.9,4.900000000000006
+CRI,Costa Rica,High income,2004,Lise,6.1,12.299999999999997
+CRI,Costa Rica,High income,2005,Lise,-3.599999999999998,5.700000000000003
+CRI,Costa Rica,High income,2006,Lise,0.0,10.700000000000003
+CRI,Costa Rica,High income,2007,Lise,6.9,8.899999999999977
+CRI,Costa Rica,High income,2008,Lise,1.8000000000000007,15.600000000000001
+CRI,Costa Rica,High income,2009,Lise,-8.799999999999999,19.399999999999977
+CRI,Costa Rica,High income,2010,Lise,-1.7999999999999972,13.200000000000003
+CRI,Costa Rica,High income,2011,Lise,8.326239585876468,2.2379150390625
+CRI,Costa Rica,High income,2012,Lise,7.9999999999999964,8.099999999999994
+CRI,Costa Rica,High income,2013,Lise,9.299999999999997,3.5
+CRI,Costa Rica,High income,2014,Lise,10.100000000000001,3.299999999999983
+CRI,Costa Rica,High income,2015,Lise,1.8000000000000007,9.40000000000002
+CRI,Costa Rica,High income,2016,Lise,7.700000000000003,4.800000000000026
+CRI,Costa Rica,High income,2017,Lise,10.599999999999998,-0.20000000000000284
+CRI,Costa Rica,High income,2018,Lise,6.966960906982411,7.588294982910156
+CRI,Costa Rica,High income,2019,Lise,5.5,2.799999999999997
+CRI,Costa Rica,High income,2020,Lise,12.5,-0.5
+CRI,Costa Rica,High income,2021,Lise,6.5,2.3999999999999915
+CRI,Costa Rica,High income,2022,Lise,14.299999999999997,4.099999999999994
+CRI,Costa Rica,High income,2023,Lise,12.699999999999996,2.0
+CRI,Costa Rica,High income,2024,Lise,6.895599365234375,3.269981384277358
+DZA,Algeria,Upper middle income,2013,Lise,10.029089927673342,15.022571563720703
+DZA,Algeria,Upper middle income,2019,Lise,17.263080596923828,20.89625930786132
+ECU,Ecuador,Upper middle income,2001,Lise,5.0,7.499999999999993
+ECU,Ecuador,Upper middle income,2003,Lise,-3.3000000000000007,1.6000000000000227
+ECU,Ecuador,Upper middle income,2005,Lise,-2.1999999999999993,10.399999999999977
+ECU,Ecuador,Upper middle income,2006,Lise,-2.6000000000000014,7.90000000000002
+ECU,Ecuador,Upper middle income,2007,Lise,-0.5999999999999979,1.2000000000000028
+ECU,Ecuador,Upper middle income,2008,Lise,3.6000000000000014,7.5
+ECU,Ecuador,Upper middle income,2009,Lise,2.8000000000000043,10.59999999999998
+ECU,Ecuador,Upper middle income,2010,Lise,2.200000000000003,13.000000000000014
+ECU,Ecuador,Upper middle income,2011,Lise,6.899999999999999,6.799999999999997
+ECU,Ecuador,Upper middle income,2012,Lise,-0.7999999999999972,6.200000000000017
+ECU,Ecuador,Upper middle income,2013,Lise,0.29999999999999716,3.6000000000000227
+ECU,Ecuador,Upper middle income,2014,Lise,3.299999999999997,3.5999999999999943
+ECU,Ecuador,Upper middle income,2015,Lise,0.3999999999999986,10.799999999999997
+ECU,Ecuador,Upper middle income,2016,Lise,-9.300000000000004,7.000000000000014
+ECU,Ecuador,Upper middle income,2017,Lise,-0.5,5.5
+ECU,Ecuador,Upper middle income,2018,Lise,2.0,-1.0
+ECU,Ecuador,Upper middle income,2019,Lise,-0.7999999999999972,0.30000000000001137
+ECU,Ecuador,Upper middle income,2020,Lise,3.200000000000003,4.3999999999999915
+ECU,Ecuador,Upper middle income,2021,Lise,4.8999999999999915,5.0
+ECU,Ecuador,Upper middle income,2022,Lise,5.900000000000006,5.900000000000006
+ECU,Ecuador,Upper middle income,2023,Lise,7.000000000000007,2.6000000000000085
+EGY,"Egypt, Arab Rep.",Lower middle income,2015,Lise,-17.169999999999995,7.570000000000007
+EGY,"Egypt, Arab Rep.",Lower middle income,2017,Lise,-9.5,10.400000000000006
+EGY,"Egypt, Arab Rep.",Lower middle income,2021,Lise,-2.1205215454101562,-8.701194763183594
+ETH,Ethiopia,Low income,2005,Lise,-0.0257099997252226,-1.2580013275146484
+ETH,Ethiopia,Low income,2011,Lise,-0.9357100129127502,-5.675289154052727
+ETH,Ethiopia,Low income,2016,Lise,0.2304400205612187,-0.46715164184571023
+GAB,Gabon,Upper middle income,2012,Lise,-0.3249999880790709,0.9035530090332031
+GAB,Gabon,Upper middle income,2017,Lise,0.7599999999999998,8.240000000000002
+GHA,Ghana,Lower middle income,2003,Lise,-1.63,3.539999999999999
+GHA,Ghana,Lower middle income,2009,Lise,-2.637199878692627,-10.888786315917969
+GHA,Ghana,Lower middle income,2011,Lise,0.3799999999999999,0.8000000000000043
+GHA,Ghana,Lower middle income,2017,Lise,-0.5122594833374041,-5.473640441894531
+GHA,Ghana,Lower middle income,2022,Lise,0.2674789428710902,-3.932983398437514
+GTM,Guatemala,Upper middle income,2000,Lise,0.2999999999999998,3.5
+GTM,Guatemala,Upper middle income,2006,Lise,1.3000000000000003,-2.5
+GTM,Guatemala,Upper middle income,2011,Lise,-1.8099999999999998,-0.4299999999999997
+GTM,Guatemala,Upper middle income,2014,Lise,-3.9000000000000004,11.59999999999998
+GTM,Guatemala,Upper middle income,2015,Lise,-1.9814300537109366,6.9477500915527415
+GUY,Guyana,High income,2006,Lise,8.469718933105472,0.3696441650390625
+GUY,Guyana,High income,2009,Lise,11.865739822387692,7.581077575683594
+GUY,Guyana,High income,2014,Lise,10.33877944946289,19.349830627441392
+GUY,Guyana,High income,2019,Lise,13.89472961425782,-0.5736541748047017
+HND,Honduras,Lower middle income,2001,Lise,2.9,4.5
+HND,Honduras,Lower middle income,2004,Lise,-0.9999999999999996,4.100000000000001
+HND,Honduras,Lower middle income,2005,Lise,1.1999999999999997,4.399999999999999
+HND,Honduras,Lower middle income,2006,Lise,0.7,-4.980000000000004
+HND,Honduras,Lower middle income,2009,Lise,3.2,4.400000000000006
+HND,Honduras,Lower middle income,2010,Lise,0.2999999999999998,8.399999999999991
+HND,Honduras,Lower middle income,2011,Lise,3.751959800720213,-2.3460693359375
+HND,Honduras,Lower middle income,2012,Lise,7.899999999999999,11.000000000000007
+HND,Honduras,Lower middle income,2013,Lise,6.1,16.60000000000001
+HND,Honduras,Lower middle income,2014,Lise,1.6999999999999993,18.800000000000004
+HND,Honduras,Lower middle income,2015,Lise,7.500000000000002,7.299999999999997
+HND,Honduras,Lower middle income,2016,Lise,-0.1999999999999993,-6.799999999999997
+HND,Honduras,Lower middle income,2018,Lise,5.800000000000001,11.09999999999998
+HND,Honduras,Lower middle income,2019,Lise,3.267600059509278,-0.29364776611328125
+HND,Honduras,Lower middle income,2023,Lise,5.700000000000003,15.999999999999986
+IDN,Indonesia,Upper middle income,2003,Lise,0.3806495666503871,-2.5658340454101705
+IDN,Indonesia,Upper middle income,2008,Lise,-1.8345699310302805,-1.3219757080078125
+IDN,Indonesia,Upper middle income,2012,Lise,-3.16,-3.950000000000003
+IDN,Indonesia,Upper middle income,2017,Lise,1.0939197540283203,-1.80487060546875
+JOR,Jordan,Upper middle income,2007,Lise,7.351238250732422,3.6469039916992188
+JOR,Jordan,Upper middle income,2012,Lise,22.189999999999998,-4.610000000000028
+JOR,Jordan,Upper middle income,2013,Lise,-1.769999999999996,30.560000000000002
+JOR,Jordan,Upper middle income,2017,Lise,10.84485054016113,4.392189025878892
+JOR,Jordan,Upper middle income,2023,Lise,18.346099853515625,7.586570739746094
+KHM,Cambodia,Lower middle income,2005,Lise,-1.432500004768372,-11.289539337158221
+KHM,Cambodia,Lower middle income,2010,Lise,-0.6134199798107145,-5.042461395263672
+KHM,Cambodia,Lower middle income,2014,Lise,-0.7237498760223406,-5.266662597656243
+KHM,Cambodia,Lower middle income,2021,Lise,-0.2713899612426758,-3.848960876464851
+KOR,"Korea, Rep.",High income,2010,Lise,-4.170000000000002,-0.4200000000000017
+KOR,"Korea, Rep.",High income,2012,Lise,-4.640000000000001,-0.3199999999999932
+KOR,"Korea, Rep.",High income,2014,Lise,-5.980000000000004,-0.8900000000000006
+KOR,"Korea, Rep.",High income,2016,Lise,6.299999999999997,2.980000000000004
+LAO,Lao PDR,Lower middle income,2006,Lise,-0.5422799587249757,-7.177452087402337
+LAO,Lao PDR,Lower middle income,2012,Lise,0.1994700431823726,-1.7312278747558452
+LAO,Lao PDR,Lower middle income,2017,Lise,-0.9237997531890874,-6.534027099609375
+LAO,Lao PDR,Lower middle income,2023,Lise,-6.090899467468262,5.5694580078125
+LBR,Liberia,Low income,2007,Lise,0.0,8.95301055908203
+LBR,Liberia,Low income,2013,Lise,-1.7225599884986873,-6.86697959899902
+LBR,Liberia,Low income,2019,Lise,-3.4460902214050284,-1.5592536926269602
+LSO,Lesotho,Lower middle income,2005,Lise,2.55987012386322,-2.6755905151367188
+LSO,Lesotho,Lower middle income,2009,Lise,2.3586599826812744,-6.639888763427749
+LSO,Lesotho,Lower middle income,2014,Lise,0.920549988746643,6.328800201416012
+LSO,Lesotho,Lower middle income,2018,Lise,5.397179961204529,1.3298416137695241
+LSO,Lesotho,Lower middle income,2024,Lise,3.6526799201965328,2.9665069580078125
+MDA,Moldova,Upper middle income,2005,Lise,9.914730072021484,2.0728912353515625
+MDA,Moldova,Upper middle income,2012,Lise,-2.1124000549316406,7.823326110839844
+MDG,Madagascar,Low income,2004,Lise,-1.69,15.149999999999995
+MDG,Madagascar,Low income,2009,Lise,0.0,3.479610443115238
+MDG,Madagascar,Low income,2018,Lise,-0.7756799459457399,2.1404304504394602
+MDG,Madagascar,Low income,2021,Lise,0.6064000129699707,-1.7242317199707031
+MDV,Maldives,Upper middle income,2008,Lise,-3.594670057296753,-1.2204685211181605
+MDV,Maldives,Upper middle income,2017,Lise,7.203639984130861,10.45304107666015
+MEX,Mexico,Upper middle income,2000,Lise,1.7000000000000028,-2.3999999999999986
+MEX,Mexico,Upper middle income,2002,Lise,7.4,5.400000000000006
+MEX,Mexico,Upper middle income,2004,Lise,-2.1999999999999993,9.499999999999986
+MEX,Mexico,Upper middle income,2006,Lise,1.6999999999999993,5.400000000000006
+MEX,Mexico,Upper middle income,2008,Lise,1.1999999999999993,4.399999999999977
+MEX,Mexico,Upper middle income,2010,Lise,0.3999999999999986,9.299999999999997
+MEX,Mexico,Upper middle income,2012,Lise,1.4000000000000021,7.599999999999994
+MEX,Mexico,Upper middle income,2014,Lise,-4.900000000000002,5.59999999999998
+MEX,Mexico,Upper middle income,2015,Lise,-14.6833610534668,2.5815200805664205
+MEX,Mexico,Upper middle income,2016,Lise,-3.599999999999998,1.8999999999999773
+MEX,Mexico,Upper middle income,2018,Lise,-2.1000000000000014,12.399999999999977
+MEX,Mexico,Upper middle income,2020,Lise,-2.299999999999997,3.0
+MEX,Mexico,Upper middle income,2022,Lise,1.1000000000000014,9.299999999999997
+MKD,North Macedonia,Upper middle income,2011,Lise,-20.16981887817382,1.412429809570341
+MOZ,Mozambique,Low income,2003,Lise,0.0,-4.42448043823242
+MOZ,Mozambique,Low income,2008,Lise,0.0,-3.34027004241943
+MOZ,Mozambique,Low income,2011,Lise,0.0,-5.301290512084961
+MOZ,Mozambique,Low income,2015,Lise,0.0,4.5
+MOZ,Mozambique,Low income,2022,Lise,-2.424340069293976,-3.5575828552246023
+MWI,Malawi,Low income,2004,Lise,-4.087929904460907,-6.925052642822273
+MWI,Malawi,Low income,2010,Lise,-1.8148100376129148,-6.5286216735839915
+MWI,Malawi,Low income,2014,Lise,-2.4699999999999998,-7.82
+MWI,Malawi,Low income,2015,Lise,-1.764819979667664,5.633209228515632
+MWI,Malawi,Low income,2020,Lise,-0.12026000022888206,-0.054412841796867895
+NAM,Namibia,Lower middle income,2007,Lise,1.479619979858398,2.46923828125
+NAM,Namibia,Lower middle income,2013,Lise,-0.8731498718261728,4.609367370605469
+NAM,Namibia,Lower middle income,2015,Lise,1.0700000000000003,9.630000000000003
+NPL,Nepal,Lower middle income,2007,Lise,0.30001997947692854,-7.650051116943356
+NPL,Nepal,Lower middle income,2011,Lise,-2.06,5.669999999999995
+NPL,Nepal,Lower middle income,2014,Lise,-2.9800000000000004,0.020000000000003126
+NPL,Nepal,Lower middle income,2016,Lise,-1.6799999999999997,3.8399999999999963
+NPL,Nepal,Lower middle income,2019,Lise,0.5408096313476598,-0.7917098999023509
+NPL,Nepal,Lower middle income,2021,Lise,-2.8903903961181587,2.462982177734375
+PAK,Pakistan,Lower middle income,2007,Lise,-2.9532600343227386,2.7975807189941335
+PAK,Pakistan,Lower middle income,2012,Lise,-4.754459977149965,4.541667938232415
+PAK,Pakistan,Lower middle income,2018,Lise,-1.9488499462604518,1.0016899108886719
+PER,Peru,Upper middle income,2000,Lise,-10.7,4.700000000000003
+PER,Peru,Upper middle income,2001,Lise,-8.7,-6.0
+PER,Peru,Upper middle income,2002,Lise,-7.400000000000002,-8.59999999999998
+PER,Peru,Upper middle income,2003,Lise,3.8000000000000007,-2.09999999999998
+PER,Peru,Upper middle income,2004,Lise,-10.400000000000002,-3.90000000000002
+PER,Peru,Upper middle income,2005,Lise,-10.000000000000004,-8.0
+PER,Peru,Upper middle income,2006,Lise,-4.5,-6.3999999999999915
+PER,Peru,Upper middle income,2007,Lise,-9.700000000000003,-3.3999999999999915
+PER,Peru,Upper middle income,2008,Lise,-7.0,-3.799999999999997
+PER,Peru,Upper middle income,2009,Lise,-9.400000000000006,0.6999999999999886
+PER,Peru,Upper middle income,2010,Lise,-11.800000000000004,-3.5999999999999943
+PER,Peru,Upper middle income,2011,Lise,-5.600000000000001,-1.9000000000000057
+PER,Peru,Upper middle income,2012,Lise,-1.8999999999999986,-0.7999999999999972
+PER,Peru,Upper middle income,2013,Lise,-5.200000000000003,2.799999999999997
+PER,Peru,Upper middle income,2014,Lise,-2.700000000000003,1.2999999999999972
+PER,Peru,Upper middle income,2015,Lise,1.8999999999999986,1.1000000000000085
+PER,Peru,Upper middle income,2016,Lise,-9.800000000000004,3.0
+PER,Peru,Upper middle income,2017,Lise,-6.800000000000011,-0.19999999999998863
+PER,Peru,Upper middle income,2018,Lise,-2.0999999999999943,0.4000000000000057
+PER,Peru,Upper middle income,2019,Lise,-11.59999999999998,3.0
+PER,Peru,Upper middle income,2020,Lise,-0.10000000000002274,2.9000000000000057
+PER,Peru,Upper middle income,2021,Lise,1.2000000000000028,0.5999999999999943
+PER,Peru,Upper middle income,2022,Lise,3.8999999999999773,3.1000000000000085
+PER,Peru,Upper middle income,2023,Lise,-1.1000000000000227,-0.5999999999999943
+PNG,Papua New Guinea,Lower middle income,2018,Lise,-3.0205699354410167,-1.558441162109375
+PSE,West Bank and Gaza,Lower middle income,2010,Lise,13.560000000000002,12.430000000000021
+PSE,West Bank and Gaza,Lower middle income,2014,Lise,25.0859603881836,13.055931091308594
+PSE,West Bank and Gaza,Lower middle income,2017,Lise,29.649999999999984,36.45
+PSE,West Bank and Gaza,Lower middle income,2019,Lise,21.685588836669922,22.282066345214844
+RWA,Rwanda,Low income,2010,Lise,-1.3209800720214848,3.1789112091064524
+RWA,Rwanda,Low income,2015,Lise,1.9950499534606925,-2.2777900695800852
+RWA,Rwanda,Low income,2020,Lise,-0.6797699928283691,4.930870056152344
+SLE,Sierra Leone,Low income,2008,Lise,0.0,-13.190980911254886
+SLE,Sierra Leone,Low income,2010,Lise,0.020000000000000018,4.810000000000002
+SLE,Sierra Leone,Low income,2013,Lise,-1.073359847068787,-8.7929916381836
+SLE,Sierra Leone,Low income,2017,Lise,-1.586870014667511,-9.32571792602539
+SLE,Sierra Leone,Low income,2019,Lise,-4.603030204772949,3.6376304626464986
+SOM,"Somalia, Fed. Rep.",Low income,2011,Lise,-0.6799999999999999,-18.39
+SRB,Serbia,Upper middle income,2011,Lise,4.644309997558608,-1.434516906738267
+SRB,Serbia,Upper middle income,2014,Lise,2.6114501953125,3.5438766479492188
+SRB,Serbia,Upper middle income,2019,Lise,-4.3205413818359375,-3.0660629272460795
+SSD,South Sudan,Low income,2010,Lise,-3.09672999382019,-11.062689781188961
+STP,São Tomé and Principe,Lower middle income,2009,Lise,-4.059989929199219,-15.86669063568116
+STP,São Tomé and Principe,Lower middle income,2014,Lise,4.691359996795654,14.530611038208011
+SWZ,Eswatini,Lower middle income,2006,Lise,8.747689723968502,-12.255241394042976
+SWZ,Eswatini,Lower middle income,2010,Lise,3.25080966949463,1.775512695312507
+SWZ,Eswatini,Lower middle income,2014,Lise,1.4942302703857404,1.8954811096191406
+SWZ,Eswatini,Lower middle income,2022,Lise,-2.899959564208981,2.76483154296875
+TCD,Chad,Low income,2004,Lise,0.0,-9.827260971069336
+TCD,Chad,Low income,2010,Lise,-1.27,-12.659999999999998
+TCD,Chad,Low income,2014,Lise,-1.536980032920837,-14.343097686767582
+TCD,Chad,Low income,2019,Lise,-2.303020105361938,-5.193000793457031
+TUN,Tunisia,Lower middle income,2012,Lise,8.331769943237296,11.368667602539077
+TUN,Tunisia,Lower middle income,2018,Lise,15.355581283569332,9.261734008789048
+TUN,Tunisia,Lower middle income,2021,Lise,15.64694023132325,25.39824676513672
+TUN,Tunisia,Lower middle income,2023,Lise,8.81001091003418,21.17373275756836
+TUR,Türkiye,Upper middle income,2004,Lise,-10.246870040893546,-0.04689788818357954
+TUR,Türkiye,Upper middle income,2008,Lise,-18.810000000000002,-6.1200000000000045
+TUR,Türkiye,Upper middle income,2014,Lise,-5.951231002807621,5.991302490234375
+TUR,Türkiye,Upper middle income,2018,Lise,-3.1300000000000026,2.2099999999999937
+TUR,Türkiye,Upper middle income,2022,Lise,-10.100000000000001,3.969999999999999
+TZA,Tanzania,Lower middle income,2004,Lise,0.0,0.04621982574462713
+TZA,Tanzania,Lower middle income,2010,Lise,0.0698999986052513,-0.5421600341796822
+TZA,Tanzania,Lower middle income,2015,Lise,-0.4237799942493439,-5.241109848022468
+TZA,Tanzania,Lower middle income,2022,Lise,-0.1621800065040589,-7.81124114990234
+USA,United States,High income,2013,Lise,3.09999999999998,1.2800000000000011
+USA,United States,High income,2016,Lise,2.6499999999999773,1.1200000000000045
+USA,United States,High income,2017,Lise,3.6200000000000045,-0.8999999999999915
+USA,United States,High income,2018,Lise,1.9000000000000057,2.760000000000005
+USA,United States,High income,2019,Lise,3.569999999999993,-0.5999999999999943
+USA,United States,High income,2020,Lise,3.269999999999996,-2.75
+VEN,"Venezuela, RB",Lower middle income,2000,Lise,12.0,13.899999999999999
+VEN,"Venezuela, RB",Lower middle income,2001,Lise,10.0,12.700000000000003
+VEN,"Venezuela, RB",Lower middle income,2002,Lise,6.5,10.59999999999998
+VEN,"Venezuela, RB",Lower middle income,2003,Lise,9.8,16.900000000000006
+VEN,"Venezuela, RB",Lower middle income,2004,Lise,9.299999999999997,14.59999999999998
+VEN,"Venezuela, RB",Lower middle income,2005,Lise,7.0,16.899999999999977
+VEN,"Venezuela, RB",Lower middle income,2006,Lise,6.0,11.999999999999986
+VEN,"Venezuela, RB",Lower middle income,2007,Lise,10.799999999999997,11.799999999999997
+VEN,"Venezuela, RB",Lower middle income,2008,Lise,7.300000000000004,9.799999999999997
+VEN,"Venezuela, RB",Lower middle income,2009,Lise,14.700000000000003,11.59999999999998
+VEN,"Venezuela, RB",Lower middle income,2010,Lise,13.700000000000003,12.199999999999989
+VEN,"Venezuela, RB",Lower middle income,2011,Lise,8.899999999999999,10.600000000000023
+VEN,"Venezuela, RB",Lower middle income,2012,Lise,11.599999999999994,10.299999999999997
+VEN,"Venezuela, RB",Lower middle income,2013,Lise,9.599999999999994,15.5
+VEN,"Venezuela, RB",Lower middle income,2014,Lise,12.799999999999997,11.200000000000003
+VNM,Viet Nam,Upper middle income,2011,Lise,2.2854099273681676,3.417350769042983
+VNM,Viet Nam,Upper middle income,2014,Lise,8.380800247192383,2.1371994018554688
+VNM,Viet Nam,Upper middle income,2021,Lise,-5.262872695922852,7.470802307128892
+VUT,Vanuatu,Lower middle income,2007,Lise,0.0,-8.93964958190918
+VUT,Vanuatu,Lower middle income,2023,Lise,-1.9940199851989755,18.656143188476562
+WSM,Samoa,Upper middle income,2019,Lise,23.90305137634277,11.836364746093764
+YEM,"Yemen, Rep.",Low income,2006,Lise,-21.458490371704105,-3.2301902770996094
+YEM,"Yemen, Rep.",Low income,2013,Lise,-12.98482084274292,-6.189338684082031
+YEM,"Yemen, Rep.",Low income,2023,Lise,-10.896140098571783,-2.619152069091804
+ZAF,South Africa,Upper middle income,2016,Lise,7.36746978759766,9.052047729492202
+ZMB,Zambia,Lower middle income,2001,Lise,-1.723580002784729,-13.875869750976562
+ZMB,Zambia,Lower middle income,2007,Lise,-5.782830119132997,-3.079719543457024
+ZMB,Zambia,Lower middle income,2013,Lise,-2.728780001401901,-16.495231628417947
+ZMB,Zambia,Lower middle income,2018,Lise,-3.2749801874160767,-6.275108337402351
+ZMB,Zambia,Lower middle income,2024,Lise,-1.253040313720704,-10.227424621582031

@@ -1,0 +1,218 @@
+country_id,income_group,split
+ABW,High income,test
+AFG,Low income,test
+AGO,Lower middle income,exploration
+ALB,Upper middle income,exploration
+AND,High income,test
+ARE,High income,exploration
+ARG,Upper middle income,exploration
+ARM,Upper middle income,exploration
+ASM,High income,exploration
+ATG,High income,test
+AUS,High income,exploration
+AUT,High income,test
+AZE,Upper middle income,test
+BDI,Low income,test
+BEL,High income,exploration
+BEN,Lower middle income,test
+BFA,Low income,test
+BGD,Lower middle income,exploration
+BGR,High income,exploration
+BHR,High income,exploration
+BHS,High income,exploration
+BIH,Upper middle income,exploration
+BLR,Upper middle income,test
+BLZ,Upper middle income,exploration
+BMU,High income,test
+BOL,Lower middle income,test
+BRA,Upper middle income,exploration
+BRB,High income,exploration
+BRN,High income,test
+BTN,Lower middle income,exploration
+BWA,Upper middle income,test
+CAF,Low income,test
+CAN,High income,exploration
+CHE,High income,exploration
+CHI,High income,exploration
+CHL,High income,exploration
+CHN,Upper middle income,exploration
+CIV,Lower middle income,test
+CMR,Lower middle income,test
+COD,Low income,exploration
+COG,Lower middle income,test
+COL,Upper middle income,exploration
+COM,Lower middle income,exploration
+CPV,Upper middle income,test
+CRI,High income,exploration
+CUB,Upper middle income,test
+CUW,High income,exploration
+CYM,High income,test
+CYP,High income,test
+CZE,High income,exploration
+DEU,High income,test
+DJI,Lower middle income,exploration
+DMA,Upper middle income,test
+DNK,High income,test
+DOM,Upper middle income,test
+DZA,Upper middle income,exploration
+ECU,Upper middle income,exploration
+EGY,Lower middle income,exploration
+ERI,Low income,exploration
+ESP,High income,exploration
+EST,High income,test
+ETH,Low income,exploration
+FIN,High income,test
+FJI,Upper middle income,test
+FRA,High income,test
+FRO,High income,exploration
+FSM,Upper middle income,test
+GAB,Upper middle income,exploration
+GBR,High income,exploration
+GEO,Upper middle income,test
+GHA,Lower middle income,exploration
+GIB,High income,exploration
+GIN,Lower middle income,test
+GMB,Low income,test
+GNB,Low income,test
+GNQ,Upper middle income,test
+GRC,High income,exploration
+GRD,Upper middle income,exploration
+GRL,High income,exploration
+GTM,Upper middle income,exploration
+GUM,High income,test
+GUY,High income,exploration
+HKG,High income,test
+HND,Lower middle income,exploration
+HRV,High income,exploration
+HTI,Lower middle income,test
+HUN,High income,exploration
+IDN,Upper middle income,exploration
+IMN,High income,exploration
+IND,Lower middle income,test
+IRL,High income,test
+IRN,Upper middle income,test
+IRQ,Upper middle income,test
+ISL,High income,test
+ISR,High income,test
+ITA,High income,exploration
+JAM,Upper middle income,test
+JOR,Upper middle income,exploration
+JPN,High income,exploration
+KAZ,Upper middle income,test
+KEN,Lower middle income,test
+KGZ,Lower middle income,test
+KHM,Lower middle income,exploration
+KIR,Lower middle income,test
+KNA,High income,test
+KOR,High income,exploration
+KWT,High income,exploration
+LAO,Lower middle income,exploration
+LBN,Lower middle income,test
+LBR,Low income,exploration
+LBY,Upper middle income,exploration
+LCA,Upper middle income,exploration
+LIE,High income,exploration
+LKA,Upper middle income,test
+LSO,Lower middle income,exploration
+LTU,High income,test
+LUX,High income,test
+LVA,High income,test
+MAC,High income,test
+MAF,High income,test
+MAR,Lower middle income,test
+MCO,High income,test
+MDA,Upper middle income,exploration
+MDG,Low income,exploration
+MDV,Upper middle income,exploration
+MEX,Upper middle income,exploration
+MHL,Upper middle income,exploration
+MKD,Upper middle income,exploration
+MLI,Low income,test
+MLT,High income,exploration
+MMR,Lower middle income,test
+MNE,Upper middle income,test
+MNG,Upper middle income,test
+MNP,High income,test
+MOZ,Low income,exploration
+MRT,Lower middle income,test
+MUS,Upper middle income,exploration
+MWI,Low income,exploration
+MYS,Upper middle income,test
+NAM,Lower middle income,exploration
+NCL,High income,exploration
+NER,Low income,test
+NGA,Lower middle income,test
+NIC,Lower middle income,test
+NLD,High income,exploration
+NOR,High income,exploration
+NPL,Lower middle income,exploration
+NRU,High income,test
+NZL,High income,test
+OMN,High income,exploration
+PAK,Lower middle income,exploration
+PAN,High income,test
+PER,Upper middle income,exploration
+PHL,Upper middle income,test
+PLW,High income,exploration
+PNG,Lower middle income,exploration
+POL,High income,exploration
+PRI,High income,test
+PRK,Low income,test
+PRT,High income,test
+PRY,Upper middle income,test
+PSE,Lower middle income,exploration
+PYF,High income,test
+QAT,High income,exploration
+ROU,High income,exploration
+RUS,High income,test
+RWA,Low income,exploration
+SAU,High income,exploration
+SDN,Low income,test
+SEN,Lower middle income,test
+SGP,High income,test
+SLB,Lower middle income,exploration
+SLE,Low income,exploration
+SLV,Upper middle income,test
+SMR,High income,test
+SOM,Low income,exploration
+SRB,Upper middle income,exploration
+SSD,Low income,exploration
+STP,Lower middle income,exploration
+SUR,Upper middle income,test
+SVK,High income,exploration
+SVN,High income,test
+SWE,High income,test
+SWZ,Lower middle income,exploration
+SXM,High income,test
+SYC,High income,exploration
+SYR,Low income,test
+TCA,High income,test
+TCD,Low income,exploration
+TGO,Lower middle income,test
+THA,Upper middle income,test
+TJK,Lower middle income,test
+TKM,Upper middle income,test
+TLS,Lower middle income,test
+TON,Upper middle income,exploration
+TTO,High income,test
+TUN,Lower middle income,exploration
+TUR,Upper middle income,exploration
+TUV,Upper middle income,test
+TZA,Lower middle income,exploration
+UGA,Low income,test
+UKR,Upper middle income,test
+URY,High income,test
+USA,High income,exploration
+UZB,Lower middle income,test
+VCT,Upper middle income,test
+VEN,Lower middle income,exploration
+VGB,High income,test
+VIR,High income,test
+VNM,Upper middle income,exploration
+VUT,Lower middle income,exploration
+WSM,Upper middle income,exploration
+XKX,Upper middle income,test
+YEM,Low income,exploration
+ZAF,Upper middle income,exploration
+ZMB,Lower middle income,exploration
+ZWE,Lower middle income,test
