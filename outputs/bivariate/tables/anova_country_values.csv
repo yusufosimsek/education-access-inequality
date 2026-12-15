@@ -1,0 +1,471 @@
+test,country_id,value,income_group,income_tr,level
+A1,AGO,48.736169785261154,Lower middle income,Alt-orta,
+A1,ALB,51.9089012145996,Upper middle income,Üst-orta,
+A1,ARM,7.549999999999997,Upper middle income,Üst-orta,
+A1,AUS,13.02000000000001,High income,Yüksek,
+A1,BGD,42.94543504714965,Lower middle income,Alt-orta,
+A1,BLZ,47.12173271179199,Upper middle income,Üst-orta,
+A1,BRA,49.1,Upper middle income,Üst-orta,
+A1,CAN,9.039999999999992,High income,Yüksek,
+A1,CHL,16.599999999999994,High income,Yüksek,
+A1,CHN,8.325000000000003,Upper middle income,Üst-orta,
+A1,COD,58.192403316497796,Low income,Düşük,
+A1,COL,40.9,Upper middle income,Üst-orta,
+A1,COM,26.085437774658203,Lower middle income,Alt-orta,
+A1,CRI,52.3,High income,Yüksek,
+A1,DZA,46.95433616638184,Upper middle income,Üst-orta,
+A1,ECU,36.4,Upper middle income,Üst-orta,
+A1,EGY,25.51236724853516,Lower middle income,Alt-orta,
+A1,ETH,23.4736202955246,Low income,Düşük,
+A1,GAB,23.209999999999987,Upper middle income,Üst-orta,
+A1,GHA,65.46002006530762,Lower middle income,Alt-orta,
+A1,GTM,57.04853987693787,Upper middle income,Üst-orta,
+A1,GUY,48.85619354248048,High income,Yüksek,
+A1,HND,55.5,Lower middle income,Alt-orta,
+A1,IDN,59.667583465576165,Upper middle income,Üst-orta,
+A1,JOR,56.572190284729004,Upper middle income,Üst-orta,
+A1,KHM,46.671380996704094,Lower middle income,Alt-orta,
+A1,KOR,6.579999999999998,High income,Yüksek,
+A1,LAO,67.82244634628296,Lower middle income,Alt-orta,
+A1,LBR,46.95632123947144,Low income,Düşük,
+A1,LSO,61.56978905200958,Lower middle income,Alt-orta,
+A1,MDG,42.19724462926388,Low income,Düşük,
+A1,MDV,39.40801811218262,Upper middle income,Üst-orta,
+A1,MEX,43.3,Upper middle income,Üst-orta,
+A1,MKD,43.86764144897461,Upper middle income,Üst-orta,
+A1,MOZ,37.31655507564545,Low income,Düşük,
+A1,MWI,38.2871550321579,Low income,Düşük,
+A1,NAM,27.69,Lower middle income,Alt-orta,
+A1,NPL,52.41,Lower middle income,Alt-orta,
+A1,PAK,53.68947160243988,Lower middle income,Alt-orta,
+A1,PER,23.5,Upper middle income,Üst-orta,
+A1,PNG,38.22362971305847,Lower middle income,Alt-orta,
+A1,PSE,21.285060729980465,Lower middle income,Alt-orta,
+A1,RWA,42.328334987163544,Low income,Düşük,
+A1,SLE,33.238765001297,Low income,Düşük,
+A1,SRB,34.25632095336914,Upper middle income,Üst-orta,
+A1,SWZ,32.15567970275879,Lower middle income,Alt-orta,
+A1,TCD,13.975560069084164,Low income,Düşük,
+A1,TUN,46.792341232299805,Lower middle income,Alt-orta,
+A1,TUR,34.04,Upper middle income,Üst-orta,
+A1,TZA,22.52461974322796,Lower middle income,Alt-orta,
+A1,USA,8.39999999999999,High income,Yüksek,
+A1,VNM,61.30718803405762,Upper middle income,Üst-orta,
+A1,VUT,49.01232957839967,Lower middle income,Alt-orta,
+A1,WSM,39.492542266845696,Upper middle income,Üst-orta,
+A1,YEM,39.88715171813965,Low income,Düşük,
+A1,ZAF,59.56507110595703,Upper middle income,Üst-orta,
+A1,ZMB,61.31903111934662,Lower middle income,Alt-orta,
+A2,AGO,0.0207000002264976,Lower middle income,Alt-orta,
+A2,ALB,0.3966999948024749,Upper middle income,Üst-orta,
+A2,ARM,0.7741606831550598,Upper middle income,Üst-orta,
+A2,AUS,0.8600120544433594,High income,Yüksek,
+A2,BGD,0.22156500071287155,Lower middle income,Alt-orta,
+A2,BLZ,0.2778100073337554,Upper middle income,Üst-orta,
+A2,BRA,0.4748999999999999,Upper middle income,Üst-orta,
+A2,CAN,0.9045608043670654,High income,Yüksek,
+A2,CHL,0.8264,High income,Yüksek,
+A2,CHN,0.8769829869270322,Upper middle income,Üst-orta,
+A2,COD,0.139734998345375,Low income,Düşük,
+A2,COL,0.56,Upper middle income,Üst-orta,
+A2,COM,0.4569999873638153,Lower middle income,Alt-orta,
+A2,CRI,0.42089999999999994,High income,Yüksek,
+A2,DZA,0.3477599918842316,Upper middle income,Üst-orta,
+A2,ECU,0.5947,Upper middle income,Üst-orta,
+A2,EGY,0.7115253210067749,Lower middle income,Alt-orta,
+A2,ETH,0.0725600011646747,Low income,Düşük,
+A2,GAB,0.24439995735883716,Upper middle income,Üst-orta,
+A2,GHA,0.17725499719381335,Lower middle income,Alt-orta,
+A2,GTM,0.0438599996268748,Upper middle income,Üst-orta,
+A2,GUY,0.4228700101375579,High income,Yüksek,
+A2,HND,0.2119,Lower middle income,Alt-orta,
+A2,IDN,0.3443900048732758,Upper middle income,Üst-orta,
+A2,JOR,0.33697500824928284,Upper middle income,Üst-orta,
+A2,KHM,0.1153500005602837,Lower middle income,Alt-orta,
+A2,LAO,0.09387000277638435,Lower middle income,Alt-orta,
+A2,LBR,0.0441399998962879,Low income,Düşük,
+A2,LSO,0.0723549984395504,Lower middle income,Alt-orta,
+A2,MDG,0.01853000000119205,Low income,Düşük,
+A2,MDV,0.3171299993991851,Upper middle income,Üst-orta,
+A2,MEX,0.4641,Upper middle income,Üst-orta,
+A2,MKD,0.5613200068473815,Upper middle income,Üst-orta,
+A2,MOZ,0.0377999991178513,Low income,Düşük,
+A2,MWI,0.050760000944137545,Low income,Düşük,
+A2,NAM,0.4100979864597321,Lower middle income,Alt-orta,
+A2,NPL,0.1768493801355361,Lower middle income,Alt-orta,
+A2,PAK,0.0249899998307228,Lower middle income,Alt-orta,
+A2,PER,0.7562,Upper middle income,Üst-orta,
+A2,PNG,0.0419100001454353,Lower middle income,Alt-orta,
+A2,PSE,0.6981288194656372,Lower middle income,Alt-orta,
+A2,RWA,0.061785001307725906,Low income,Düşük,
+A2,SLE,0.0642650006338954,Low income,Düşük,
+A2,SRB,0.6429600119590759,Upper middle income,Üst-orta,
+A2,STP,0.3281853199005127,Lower middle income,Alt-orta,
+A2,SWZ,0.3641700148582457,Lower middle income,Alt-orta,
+A2,TCD,0.061710000038147,Low income,Düşük,
+A2,TON,0.7091194987297058,Upper middle income,Üst-orta,
+A2,TUN,0.3032099902629851,Lower middle income,Alt-orta,
+A2,TUR,0.6002958565950394,Upper middle income,Üst-orta,
+A2,TZA,0.01310499943792815,Lower middle income,Alt-orta,
+A2,USA,0.91276353597641,High income,Yüksek,
+A2,VNM,0.3306800127029418,Upper middle income,Üst-orta,
+A2,VUT,0.0478900000452995,Lower middle income,Alt-orta,
+A2,WSM,0.4956600069999694,Upper middle income,Üst-orta,
+A2,YEM,0.2966000139713286,Low income,Düşük,
+A2,ZAF,0.2590999901294708,Upper middle income,Üst-orta,
+A2,ZMB,0.0582899991422891,Lower middle income,Alt-orta,
+B1,ALB,0.0568094114386235,Upper middle income,Üst-orta,
+B1,ARE,-0.1040404356681207,High income,Yüksek,
+B1,ARG,0.0121713802839445,Upper middle income,Üst-orta,
+B1,ARM,-0.0366887428973407,Upper middle income,Üst-orta,
+B1,BGD,0.0046597124754726,Lower middle income,Alt-orta,
+B1,BHR,-0.2737325272610124,High income,Yüksek,
+B1,BHS,0.8647158812046605,High income,Yüksek,
+B1,BIH,-0.9027557230782232,Upper middle income,Üst-orta,
+B1,BLZ,0.3105344015579152,Upper middle income,Üst-orta,
+B1,BRB,0.5367999678664201,High income,Yüksek,
+B1,BTN,-1.0495486079548326,Lower middle income,Alt-orta,
+B1,COM,0.2498599105239447,Lower middle income,Alt-orta,
+B1,DZA,-0.0440752772750523,Upper middle income,Üst-orta,
+B1,ECU,0.1267834515894545,Upper middle income,Üst-orta,
+B1,EGY,-1.110594428260811,Lower middle income,Alt-orta,
+B1,ERI,0.5771682816882466,Low income,Düşük,
+B1,ETH,-1.3390806756982927,Low income,Düşük,
+B1,GHA,-0.3673355963367802,Lower middle income,Alt-orta,
+B1,GRD,0.0480322134007036,Upper middle income,Üst-orta,
+B1,GTM,-0.0380070257811581,Upper middle income,Üst-orta,
+B1,GUY,0.8826758733935947,High income,Yüksek,
+B1,HND,0.5964971137903669,Lower middle income,Alt-orta,
+B1,IDN,-0.0914933778894989,Upper middle income,Üst-orta,
+B1,JOR,-0.4518898027494219,Upper middle income,Üst-orta,
+B1,KHM,0.1852972007412772,Lower middle income,Alt-orta,
+B1,KWT,0.0253239690665645,High income,Yüksek,
+B1,LAO,-0.7392508929571103,Lower middle income,Alt-orta,
+B1,LBR,3.214633267983445,Low income,Düşük,
+B1,LCA,-0.0327459254036203,Upper middle income,Üst-orta,
+B1,LIE,-0.0471897322961739,High income,Yüksek,
+B1,LSO,0.3805904951277833,Lower middle income,Alt-orta,
+B1,MDA,-0.5883978576817926,Upper middle income,Üst-orta,
+B1,MDG,-1.5049548855232322,Low income,Düşük,
+B1,MDV,0.0114677753349132,Upper middle income,Üst-orta,
+B1,MHL,-0.1738735405651071,Upper middle income,Üst-orta,
+B1,MKD,0.2242011830109747,Upper middle income,Üst-orta,
+B1,MOZ,-2.0009300599042708,Low income,Düşük,
+B1,MUS,0.12610972654162,Upper middle income,Üst-orta,
+B1,MWI,0.0539879375399875,Low income,Düşük,
+B1,NAM,-0.5068808782509888,Lower middle income,Alt-orta,
+B1,NPL,-0.0002760498196089,Lower middle income,Alt-orta,
+B1,OMN,0.6306067747193465,High income,Yüksek,
+B1,PER,-0.0457062402906979,Upper middle income,Üst-orta,
+B1,PLW,0.4816605390023046,High income,Yüksek,
+B1,PNG,-3.853800534899959,Lower middle income,Alt-orta,
+B1,PSE,-0.086492869288551,Lower middle income,Alt-orta,
+B1,QAT,-0.1366724845772465,High income,Yüksek,
+B1,RWA,-0.5737674877923206,Low income,Düşük,
+B1,SAU,-0.496858085992663,High income,Yüksek,
+B1,SLB,0.584859207559503,Lower middle income,Alt-orta,
+B1,SRB,0.0591684214657603,Upper middle income,Üst-orta,
+B1,STP,0.2543119204888822,Lower middle income,Alt-orta,
+B1,SWZ,-0.774086847429471,Lower middle income,Alt-orta,
+B1,SYC,0.1630074079642646,High income,Yüksek,
+B1,TCD,-0.9596466134391528,Low income,Düşük,
+B1,TON,0.0303392595652247,Upper middle income,Üst-orta,
+B1,TUN,-0.1317608288535864,Lower middle income,Alt-orta,
+B1,TUR,-0.0375831805508245,Upper middle income,Üst-orta,
+B1,TZA,0.1088356222005056,Lower middle income,Alt-orta,
+B1,USA,0.1347002412973742,High income,Yüksek,
+B1,VEN,-0.2892587636516632,Lower middle income,Alt-orta,
+B1,VNM,0.0256331582983011,Upper middle income,Üst-orta,
+B1,VUT,0.084013696726703,Lower middle income,Alt-orta,
+B1,WSM,-0.0623200947293993,Upper middle income,Üst-orta,
+B1,YEM,-0.2806942019842367,Low income,Düşük,
+B1,ZAF,-0.8028492601322275,Upper middle income,Üst-orta,
+B1,ZMB,-0.0983541290161878,Lower middle income,Alt-orta,
+B2,ALB,-0.0621596193995141,Upper middle income,Üst-orta,
+B2,ARE,-0.0581035706789555,High income,Yüksek,
+B2,ARG,-0.1086772515131936,Upper middle income,Üst-orta,
+B2,ARM,0.0958725057323864,Upper middle income,Üst-orta,
+B2,BGD,-0.3836326794995116,Lower middle income,Alt-orta,
+B2,BHR,-0.4693256986031871,High income,Yüksek,
+B2,BIH,-1.454652511080106,Upper middle income,Üst-orta,
+B2,BLZ,-0.187503691238175,Upper middle income,Üst-orta,
+B2,BRB,0.0013510251557325,High income,Yüksek,
+B2,BTN,-1.499091186440203,Lower middle income,Alt-orta,
+B2,COM,0.6005504392309826,Lower middle income,Alt-orta,
+B2,DZA,1.427846550469814,Upper middle income,Üst-orta,
+B2,ECU,-0.1845101585683341,Upper middle income,Üst-orta,
+B2,EGY,-1.4531393542596875,Lower middle income,Alt-orta,
+B2,ERI,0.5812665584475494,Low income,Düşük,
+B2,ETH,0.0778419285431779,Low income,Düşük,
+B2,GHA,-0.784696416118371,Lower middle income,Alt-orta,
+B2,GRD,-0.1995047880296068,Upper middle income,Üst-orta,
+B2,GTM,0.0315720216286672,Upper middle income,Üst-orta,
+B2,HND,0.942299188636718,Lower middle income,Alt-orta,
+B2,IDN,-0.9863284656490348,Upper middle income,Üst-orta,
+B2,JOR,-0.5003398606807044,Upper middle income,Üst-orta,
+B2,KHM,-2.85682188618849,Lower middle income,Alt-orta,
+B2,KWT,1.3741098544051322,High income,Yüksek,
+B2,LAO,0.184566882638962,Lower middle income,Alt-orta,
+B2,LBR,2.628450882495255,Low income,Düşük,
+B2,LCA,-0.1005760877411367,Upper middle income,Üst-orta,
+B2,LIE,-0.2113329850934696,High income,Yüksek,
+B2,LSO,1.216477451550028,Lower middle income,Alt-orta,
+B2,MDA,-0.9776656739990824,Upper middle income,Üst-orta,
+B2,MDG,0.9181775966526142,Low income,Düşük,
+B2,MDV,-0.2937022282891279,Upper middle income,Üst-orta,
+B2,MHL,0.2427739661373683,Upper middle income,Üst-orta,
+B2,MOZ,-0.7246730498555412,Low income,Düşük,
+B2,MUS,0.2623355278235025,Upper middle income,Üst-orta,
+B2,MWI,0.2486990672914083,Low income,Düşük,
+B2,NAM,-0.4431165412570104,Lower middle income,Alt-orta,
+B2,NPL,-0.3913313613328124,Lower middle income,Alt-orta,
+B2,OMN,-0.3822478419596436,High income,Yüksek,
+B2,PER,-0.3003321400768048,Upper middle income,Üst-orta,
+B2,PLW,-2.6027256289182694,High income,Yüksek,
+B2,PNG,0.3598623487286621,Lower middle income,Alt-orta,
+B2,PSE,-0.4946042577744615,Lower middle income,Alt-orta,
+B2,QAT,-0.2028850065251216,High income,Yüksek,
+B2,RWA,-1.9855895702407,Low income,Düşük,
+B2,SAU,-0.6948107070806665,High income,Yüksek,
+B2,SLB,-0.3146691732136799,Lower middle income,Alt-orta,
+B2,SLE,-4.116114093005461,Low income,Düşük,
+B2,SRB,0.1005535051632178,Upper middle income,Üst-orta,
+B2,STP,-1.4579323814028786,Lower middle income,Alt-orta,
+B2,SWZ,-0.2909197596508549,Lower middle income,Alt-orta,
+B2,TCD,-0.4966328065344654,Low income,Düşük,
+B2,TON,0.0104809826830069,Upper middle income,Üst-orta,
+B2,TUR,-0.0765225583319075,Upper middle income,Üst-orta,
+B2,TZA,-0.9406552947316124,Lower middle income,Alt-orta,
+B2,VEN,-0.5843850369669785,Lower middle income,Alt-orta,
+B2,VNM,-0.6997642087093978,Upper middle income,Üst-orta,
+B2,VUT,0.2583640060574579,Lower middle income,Alt-orta,
+B2,WSM,-0.5474532572116696,Upper middle income,Üst-orta,
+B2,ZAF,-0.1301366640797543,Upper middle income,Üst-orta,
+B3,ALB,-1.902464435241157,Upper middle income,Üst-orta,
+B3,ARE,-0.3471358551329586,High income,Yüksek,
+B3,ARG,-0.72102326697211,Upper middle income,Üst-orta,
+B3,ARM,-0.7786403939976168,Upper middle income,Üst-orta,
+B3,BGD,-2.389718739010099,Lower middle income,Alt-orta,
+B3,BHR,-1.5132613309514176,High income,Yüksek,
+B3,BHS,0.7751457418911553,High income,Yüksek,
+B3,BIH,0.7654534339904784,Upper middle income,Üst-orta,
+B3,BLZ,-0.7773255916339195,Upper middle income,Üst-orta,
+B3,BRB,0.0079366875524941,High income,Yüksek,
+B3,BTN,-2.017511558494462,Lower middle income,Alt-orta,
+B3,COM,-0.1560542886537824,Lower middle income,Alt-orta,
+B3,DZA,-0.601358515736373,Upper middle income,Üst-orta,
+B3,ECU,-0.5650432552357583,Upper middle income,Üst-orta,
+B3,EGY,-0.4646927888300367,Lower middle income,Alt-orta,
+B3,ERI,0.4994442680355848,Low income,Düşük,
+B3,GHA,0.5834709461366867,Lower middle income,Alt-orta,
+B3,GIB,0.1701529182244225,High income,Yüksek,
+B3,GRD,-1.5904742711104571,Upper middle income,Üst-orta,
+B3,GTM,0.0350435029452896,Upper middle income,Üst-orta,
+B3,HND,0.7467590265308216,Lower middle income,Alt-orta,
+B3,IDN,-1.5207130219225076,Upper middle income,Üst-orta,
+B3,JOR,-0.8343549546943996,Upper middle income,Üst-orta,
+B3,KHM,-1.2254193548352508,Lower middle income,Alt-orta,
+B3,KWT,0.4762613465498676,High income,Yüksek,
+B3,LAO,0.0160425529520965,Lower middle income,Alt-orta,
+B3,LBR,1.960230425030081,Low income,Düşük,
+B3,LCA,-0.3974570047092304,Upper middle income,Üst-orta,
+B3,LIE,0.0463063992300183,High income,Yüksek,
+B3,LSO,1.2270780910770045,Lower middle income,Alt-orta,
+B3,MDA,-1.7181233369647746,Upper middle income,Üst-orta,
+B3,MDG,0.075960459859066,Low income,Düşük,
+B3,MDV,-1.4624927467818412,Upper middle income,Üst-orta,
+B3,MHL,-0.56619461993615,Upper middle income,Üst-orta,
+B3,MOZ,-0.5760480658239718,Low income,Düşük,
+B3,MUS,-0.1820528436294521,Upper middle income,Üst-orta,
+B3,MWI,-0.3200093165342287,Low income,Düşük,
+B3,NAM,-0.8896548111274406,Lower middle income,Alt-orta,
+B3,NPL,-0.9930950571086272,Lower middle income,Alt-orta,
+B3,OMN,-0.2500208524452144,High income,Yüksek,
+B3,PER,-0.4918189918672716,Upper middle income,Üst-orta,
+B3,PLW,0.6984211535375257,High income,Yüksek,
+B3,PNG,0.9817356673081884,Lower middle income,Alt-orta,
+B3,PSE,-0.8805246451545238,Lower middle income,Alt-orta,
+B3,QAT,-0.4632544564067023,High income,Yüksek,
+B3,RWA,-0.0016418195804836,Low income,Düşük,
+B3,SAU,-1.264560087370773,High income,Yüksek,
+B3,SLB,-1.3662103282599012,Lower middle income,Alt-orta,
+B3,SLE,-4.22578982680588,Low income,Düşük,
+B3,SRB,0.2184955029240608,Upper middle income,Üst-orta,
+B3,STP,-2.0078714118813568,Lower middle income,Alt-orta,
+B3,SWZ,-0.4009716153879294,Lower middle income,Alt-orta,
+B3,SYC,2.6140060595619694,High income,Yüksek,
+B3,TCD,-0.5841020118204018,Low income,Düşük,
+B3,TON,-1.7421121069011969,Upper middle income,Üst-orta,
+B3,TUR,-2.0809999571009734,Upper middle income,Üst-orta,
+B3,TZA,0.2734365690091123,Lower middle income,Alt-orta,
+B3,USA,-0.3846107713124047,High income,Yüksek,
+B3,VEN,-1.0400203702457227,Lower middle income,Alt-orta,
+B3,VNM,-0.8291804681274308,Upper middle income,Üst-orta,
+B3,VUT,-3.657564132895748,Lower middle income,Alt-orta,
+B3,WSM,-0.5831919271092985,Upper middle income,Üst-orta,
+B3,ZAF,-2.2367469289349584,Upper middle income,Üst-orta,
+C1,AGO,72.68072700500488,Lower middle income,Alt-orta,1
+C1,ALB,4.263404846191406,Upper middle income,Üst-orta,1
+C1,ARM,1.3539109802246116,Upper middle income,Üst-orta,1
+C1,AUS,0.8350000000000078,High income,Yüksek,1
+C1,BGD,16.45545196533203,Lower middle income,Alt-orta,1
+C1,BLZ,7.815589904785155,Upper middle income,Üst-orta,1
+C1,BRA,6.400000000000006,Upper middle income,Üst-orta,1
+C1,CHL,2.1999999999999957,High income,Yüksek,1
+C1,CHN,3.045000000000009,Upper middle income,Üst-orta,1
+C1,COD,48.22552680969239,Low income,Düşük,1
+C1,COL,10.099999999999994,Upper middle income,Üst-orta,1
+C1,COM,19.866180419921875,Lower middle income,Alt-orta,1
+C1,CRI,4.95819091796875,High income,Yüksek,1
+C1,DZA,13.000511169433594,Upper middle income,Üst-orta,1
+C1,ECU,1.8000000000000114,Upper middle income,Üst-orta,1
+C1,EGY,7.459999999999994,Lower middle income,Alt-orta,1
+C1,ETH,48.91755294799805,Low income,Düşük,1
+C1,GAB,32.43,Upper middle income,Üst-orta,1
+C1,GHA,39.3521785736084,Lower middle income,Alt-orta,1
+C1,GTM,40.09661865234375,Upper middle income,Üst-orta,1
+C1,GUY,4.602569580078125,High income,Yüksek,1
+C1,HND,18.700000000000003,Lower middle income,Alt-orta,1
+C1,IDN,8.673027038574217,Upper middle income,Üst-orta,1
+C1,JOR,8.299430847167969,Upper middle income,Üst-orta,1
+C1,KHM,28.978530883789062,Lower middle income,Alt-orta,1
+C1,LAO,34.9204044342041,Lower middle income,Alt-orta,1
+C1,LBR,45.49781799316407,Low income,Düşük,1
+C1,LSO,33.469566345214844,Lower middle income,Alt-orta,1
+C1,MDG,71.42612648010254,Low income,Düşük,1
+C1,MDV,3.452796936035156,Upper middle income,Üst-orta,1
+C1,MEX,3.3999999999999915,Upper middle income,Üst-orta,1
+C1,MKD,2.610267639160156,Upper middle income,Üst-orta,1
+C1,MOZ,69.3724536895752,Low income,Düşük,1
+C1,MWI,49.58875274658203,Low income,Düşük,1
+C1,NAM,12.78,Lower middle income,Alt-orta,1
+C1,NPL,13.347625732421877,Lower middle income,Alt-orta,1
+C1,PAK,63.1882266998291,Lower middle income,Alt-orta,1
+C1,PER,3.8000000000000114,Upper middle income,Üst-orta,1
+C1,PNG,46.507827758789055,Lower middle income,Alt-orta,1
+C1,PSE,-1.0770829772949213,Lower middle income,Alt-orta,1
+C1,RWA,40.85013389587402,Low income,Düşük,1
+C1,SLE,47.8401107788086,Low income,Düşük,1
+C1,SRB,3.114143371582032,Upper middle income,Üst-orta,1
+C1,SWZ,18.167266845703125,Lower middle income,Alt-orta,1
+C1,TCD,47.996620178222656,Low income,Düşük,1
+C1,TUN,11.315826416015623,Lower middle income,Alt-orta,1
+C1,TUR,4.20999999999998,Upper middle income,Üst-orta,1
+C1,TZA,40.77604675292969,Lower middle income,Alt-orta,1
+C1,USA,0.6099999999999994,High income,Yüksek,1
+C1,VNM,5.307220458984375,Upper middle income,Üst-orta,1
+C1,VUT,36.12738800048828,Lower middle income,Alt-orta,1
+C1,WSM,0.6119537353515625,Upper middle income,Üst-orta,1
+C1,YEM,49.94029235839843,Low income,Düşük,1
+C1,ZAF,6.433189392089844,Upper middle income,Üst-orta,1
+C1,ZMB,52.27666664123535,Lower middle income,Alt-orta,1
+C1,AGO,68.27851748466492,Lower middle income,Alt-orta,2
+C1,ALB,12.97955322265625,Upper middle income,Üst-orta,2
+C1,ARM,4.783391418457029,Upper middle income,Üst-orta,2
+C1,AUS,3.440000000000005,High income,Yüksek,2
+C1,BGD,37.71603775024414,Lower middle income,Alt-orta,2
+C1,BLZ,55.224369049072266,Upper middle income,Üst-orta,2
+C1,BRA,23.10000000000001,Upper middle income,Üst-orta,2
+C1,CHL,4.299999999999997,High income,Yüksek,2
+C1,CHN,10.165,Upper middle income,Üst-orta,2
+C1,COD,51.57614517211914,Low income,Düşük,2
+C1,COL,28.5,Upper middle income,Üst-orta,2
+C1,COM,31.65829086303711,Lower middle income,Alt-orta,2
+C1,CRI,29.800000000000004,High income,Yüksek,2
+C1,DZA,35.43917846679687,Upper middle income,Üst-orta,2
+C1,ECU,11.400000000000006,Upper middle income,Üst-orta,2
+C1,EGY,20.89,Lower middle income,Alt-orta,2
+C1,ETH,41.933614015579224,Low income,Düşük,2
+C1,GAB,39.7,Upper middle income,Üst-orta,2
+C1,GHA,55.73596668243408,Lower middle income,Alt-orta,2
+C1,GTM,70.39160251617432,Upper middle income,Üst-orta,2
+C1,GUY,32.21483612060547,High income,Yüksek,2
+C1,HND,57.00000000000001,Lower middle income,Alt-orta,2
+C1,IDN,30.672821044921875,Upper middle income,Üst-orta,2
+C1,JOR,32.7420654296875,Upper middle income,Üst-orta,2
+C1,KHM,49.86066246032714,Lower middle income,Alt-orta,2
+C1,LAO,66.92069053649902,Lower middle income,Alt-orta,2
+C1,LBR,52.34346866607667,Low income,Düşük,2
+C1,LSO,61.95517158508301,Lower middle income,Alt-orta,2
+C1,MDG,62.51230025291443,Low income,Düşük,2
+C1,MDV,13.379638671875,Upper middle income,Üst-orta,2
+C1,MEX,17.0,Upper middle income,Üst-orta,2
+C1,MKD,16.35875701904297,Upper middle income,Üst-orta,2
+C1,MOZ,51.528343434333806,Low income,Düşük,2
+C1,MWI,52.06731390953064,Low income,Düşük,2
+C1,NAM,24.919999999999995,Lower middle income,Alt-orta,2
+C1,NPL,29.34999084472656,Lower middle income,Alt-orta,2
+C1,PAK,72.8211679458618,Lower middle income,Alt-orta,2
+C1,PER,11.900000000000006,Upper middle income,Üst-orta,2
+C1,PNG,51.18148040771485,Lower middle income,Alt-orta,2
+C1,PSE,8.688859405517576,Lower middle income,Alt-orta,2
+C1,RWA,40.35079050064087,Low income,Düşük,2
+C1,SLE,63.393001079559326,Low income,Düşük,2
+C1,SRB,6.694969177246094,Upper middle income,Üst-orta,2
+C1,SWZ,31.56053161621093,Lower middle income,Alt-orta,2
+C1,TCD,31.99924182891845,Low income,Düşük,2
+C1,TUN,42.17419052124024,Lower middle income,Alt-orta,2
+C1,TUR,13.054999999999993,Upper middle income,Üst-orta,2
+C1,TZA,49.3213336467743,Lower middle income,Alt-orta,2
+C1,USA,1.3300000000000125,High income,Yüksek,2
+C1,VNM,30.90453338623047,Upper middle income,Üst-orta,2
+C1,VUT,56.42868995666504,Lower middle income,Alt-orta,2
+C1,WSM,3.12359619140625,Upper middle income,Üst-orta,2
+C1,YEM,47.68540000915527,Low income,Düşük,2
+C1,ZAF,24.7258529663086,Upper middle income,Üst-orta,2
+C1,ZMB,69.48043918609619,Lower middle income,Alt-orta,2
+C1,AGO,48.736169785261154,Lower middle income,Alt-orta,3
+C1,ALB,51.9089012145996,Upper middle income,Üst-orta,3
+C1,ARM,7.549999999999997,Upper middle income,Üst-orta,3
+C1,AUS,13.02000000000001,High income,Yüksek,3
+C1,BGD,42.94543504714965,Lower middle income,Alt-orta,3
+C1,BLZ,47.12173271179199,Upper middle income,Üst-orta,3
+C1,BRA,49.1,Upper middle income,Üst-orta,3
+C1,CHL,16.599999999999994,High income,Yüksek,3
+C1,CHN,8.325000000000003,Upper middle income,Üst-orta,3
+C1,COD,58.192403316497796,Low income,Düşük,3
+C1,COL,40.9,Upper middle income,Üst-orta,3
+C1,COM,26.085437774658203,Lower middle income,Alt-orta,3
+C1,CRI,52.3,High income,Yüksek,3
+C1,DZA,46.95433616638184,Upper middle income,Üst-orta,3
+C1,ECU,36.4,Upper middle income,Üst-orta,3
+C1,EGY,25.51236724853516,Lower middle income,Alt-orta,3
+C1,ETH,23.4736202955246,Low income,Düşük,3
+C1,GAB,23.209999999999987,Upper middle income,Üst-orta,3
+C1,GHA,65.46002006530762,Lower middle income,Alt-orta,3
+C1,GTM,57.04853987693787,Upper middle income,Üst-orta,3
+C1,GUY,48.85619354248048,High income,Yüksek,3
+C1,HND,55.5,Lower middle income,Alt-orta,3
+C1,IDN,59.667583465576165,Upper middle income,Üst-orta,3
+C1,JOR,56.572190284729004,Upper middle income,Üst-orta,3
+C1,KHM,46.671380996704094,Lower middle income,Alt-orta,3
+C1,LAO,67.82244634628296,Lower middle income,Alt-orta,3
+C1,LBR,46.95632123947144,Low income,Düşük,3
+C1,LSO,61.56978905200958,Lower middle income,Alt-orta,3
+C1,MDG,42.19724462926388,Low income,Düşük,3
+C1,MDV,39.40801811218262,Upper middle income,Üst-orta,3
+C1,MEX,43.3,Upper middle income,Üst-orta,3
+C1,MKD,43.86764144897461,Upper middle income,Üst-orta,3
+C1,MOZ,37.31655507564545,Low income,Düşük,3
+C1,MWI,38.2871550321579,Low income,Düşük,3
+C1,NAM,27.69,Lower middle income,Alt-orta,3
+C1,NPL,52.41,Lower middle income,Alt-orta,3
+C1,PAK,53.68947160243988,Lower middle income,Alt-orta,3
+C1,PER,23.5,Upper middle income,Üst-orta,3
+C1,PNG,38.22362971305847,Lower middle income,Alt-orta,3
+C1,PSE,21.285060729980465,Lower middle income,Alt-orta,3
+C1,RWA,42.328334987163544,Low income,Düşük,3
+C1,SLE,33.238765001297,Low income,Düşük,3
+C1,SRB,34.25632095336914,Upper middle income,Üst-orta,3
+C1,SWZ,32.15567970275879,Lower middle income,Alt-orta,3
+C1,TCD,13.975560069084164,Low income,Düşük,3
+C1,TUN,46.792341232299805,Lower middle income,Alt-orta,3
+C1,TUR,34.04,Upper middle income,Üst-orta,3
+C1,TZA,22.52461974322796,Lower middle income,Alt-orta,3
+C1,USA,8.39999999999999,High income,Yüksek,3
+C1,VNM,61.30718803405762,Upper middle income,Üst-orta,3
+C1,VUT,49.01232957839967,Lower middle income,Alt-orta,3
+C1,WSM,39.492542266845696,Upper middle income,Üst-orta,3
+C1,YEM,39.88715171813965,Low income,Düşük,3
+C1,ZAF,59.56507110595703,Upper middle income,Üst-orta,3
+C1,ZMB,61.31903111934662,Lower middle income,Alt-orta,3

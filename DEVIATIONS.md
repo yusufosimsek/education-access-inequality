@@ -13,6 +13,7 @@ what changed, why, and whether results had been seen at that point.
 | D6 | 2026-12-11 | Normality and Levene homogeneity tests were added to the descriptive stage (not in the plan). Rules used are documented inside the normality notebook by the author. | Author's request. | — |
 | D7 | 2026-12-11 | A piecewise (segmented) model with a break in 2015 was added to the linear trend models as a sensitivity analysis. | Descriptive trends showed that progress has slowed. | Descriptives only. |
 | D8 | 2026-12-11 | The World Bank variable "Refugee population by country of asylum" (SM.POP.REFG) was added to H1 as a sensitivity analysis. | Abductive hypothesis on Türkiye (Tümen, 2018). | Descriptives only. |
+| D9 | 2026-12-15 | [`docs/stage2_plan.md`](docs/stage2_plan.md) added for stage 2 (unit definition, normality rule applied to the quantity each test uses, Holm correction). Written before the tests. | Fixing the stage 2 rules before any bivariate test. | Descriptives only. |
 
 ## Exploratory hypotheses
 

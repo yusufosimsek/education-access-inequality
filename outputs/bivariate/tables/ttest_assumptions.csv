@@ -1,0 +1,14 @@
+test,quantity,n,skewness,kurtosis_excess,ks_p_lilliefors,rule_verdict,user_label,final,path,reason
+TA1,fark,26,0.17553366435515802,-0.5516713798271273,0.9183252562909999,normal (KS),,normal,t testi (+ Wilcoxon duyarlılık),fark: normal (KS)
+TA2,fark,27,0.5337996457000076,-0.27043266513879294,0.19040996127775223,normal (KS),,normal,t testi (+ Wilcoxon duyarlılık),fark: normal (KS)
+TA3,fark,27,0.0021584053772134605,-1.1135884711424338,0.723426478940375,normal (KS),,normal,t testi (+ Wilcoxon duyarlılık),fark: normal (KS)
+TB1,değişken,57,-0.30774460339005455,-1.0880962484201884,0.03515823049473928,normal kabul (±3),,normal,t testi (+ Wilcoxon duyarlılık),değişken: normal kabul (±3)
+TC1,fark,73,0.8703596995798163,2.529084602688817,0.0009999999999998899,normal kabul (±3),,normal,t testi (+ Wilcoxon duyarlılık),fark: normal kabul (±3)
+TC2,fark,75,0.17217993901485462,0.16776570208158903,0.12512197258676072,normal (KS),,normal,t testi (+ Wilcoxon duyarlılık),fark: normal (KS)
+TC3,fark,77,0.6781897384925347,0.7527293192851867,0.19056218601327246,normal (KS),,normal,t testi (+ Wilcoxon duyarlılık),fark: normal (KS)
+V1,Q1 cinsiyet farkı,56,1.2363415900933026,5.743389629808963,0.034531267643466514,normal değil,,normal değil,,
+V1,Q5 cinsiyet farkı,56,0.4027189737802808,2.8473474613767937,0.0009999999999998899,normal kabul (±3),,normal,,
+V2,Q1 cinsiyet farkı,56,0.12129807609608581,-0.2737958626728991,0.04260968517658395,normal kabul (±3),,normal,,
+V2,Q5 cinsiyet farkı,56,0.7302655907495745,3.538003359076927,0.2800973505681216,normal (KS),,normal,,
+V3,Q1 cinsiyet farkı,55,1.2016023931664677,1.5135187390934366,0.0009999999999998899,normal kabul (±3),,normal,,
+V3,Q5 cinsiyet farkı,55,1.0990929123619981,1.9135485854273337,0.003425493570148344,normal kabul (±3),,normal,,

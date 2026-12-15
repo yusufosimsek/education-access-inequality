@@ -1,0 +1,172 @@
+country_id,income_group,level,n_years_observed,last_year,main,sensitivity
+AGO,Lower middle income,1,2,2023,0,0
+ALB,Upper middle income,1,1,2017,1,1
+ARM,Upper middle income,1,2,2018,1,1
+AUS,High income,1,2,2018,1,1
+BGD,Lower middle income,1,2,2022,0,0
+BLZ,Upper middle income,1,1,2015,1,1
+BRA,Upper middle income,1,9,2023,1,1
+CHL,High income,1,4,2022,1,1
+CHN,Upper middle income,1,2,2020,1,1
+COD,Low income,1,2,2023,0,0
+COL,Upper middle income,1,9,2023,1,1
+COM,Lower middle income,1,1,2022,0,0
+CRI,High income,1,10,2024,1,1
+DZA,Upper middle income,1,1,2019,1,1
+ECU,Upper middle income,1,9,2023,1,1
+EGY,Lower middle income,1,3,2021,1,1
+ETH,Low income,1,2,2019,0,0
+GAB,Upper middle income,1,1,2017,0,0
+GHA,Lower middle income,1,2,2022,0,0
+GTM,Upper middle income,1,1,2015,1,1
+GUY,High income,1,1,2019,1,1
+HND,Lower middle income,1,5,2023,0,1
+IDN,Upper middle income,1,1,2017,1,1
+JOR,Upper middle income,1,2,2023,1,1
+KHM,Lower middle income,1,1,2021,0,0
+LAO,Lower middle income,1,2,2023,1,1
+LBR,Low income,1,1,2019,0,0
+LSO,Lower middle income,1,2,2024,1,1
+MDG,Low income,1,2,2021,0,0
+MDV,Upper middle income,1,1,2017,1,1
+MEX,Upper middle income,1,5,2022,1,1
+MKD,Upper middle income,1,1,2018,1,1
+MOZ,Low income,1,1,2022,0,0
+MWI,Low income,1,2,2020,0,0
+NAM,Lower middle income,1,1,2015,0,0
+NPL,Lower middle income,1,3,2021,1,1
+PAK,Lower middle income,1,1,2018,0,0
+PER,Upper middle income,1,9,2023,1,1
+PNG,Lower middle income,1,1,2018,0,0
+PSE,Lower middle income,1,2,2019,1,1
+RWA,Low income,1,2,2020,0,0
+SLE,Low income,1,2,2019,0,0
+SRB,Upper middle income,1,1,2019,1,1
+STP,Lower middle income,1,1,2019,1,1
+SWZ,Lower middle income,1,1,2022,0,0
+TCD,Low income,1,1,2019,0,0
+TON,Upper middle income,1,1,2019,1,1
+TUN,Lower middle income,1,3,2023,1,1
+TUR,Upper middle income,1,2,2022,1,1
+TZA,Lower middle income,1,2,2022,0,0
+USA,High income,1,5,2020,1,1
+VNM,Upper middle income,1,1,2021,1,1
+VUT,Lower middle income,1,1,2023,0,0
+WSM,Upper middle income,1,1,2019,1,1
+YEM,Low income,1,1,2023,0,0
+ZAF,Upper middle income,1,1,2016,1,1
+ZMB,Lower middle income,1,2,2024,1,1
+AGO,Lower middle income,2,2,2023,0,0
+ALB,Upper middle income,2,1,2017,1,1
+ARM,Upper middle income,2,2,2018,1,1
+AUS,High income,2,2,2018,1,1
+BGD,Lower middle income,2,2,2022,0,0
+BLZ,Upper middle income,2,1,2015,0,0
+BRA,Upper middle income,2,9,2023,1,1
+CHL,High income,2,4,2022,1,1
+CHN,Upper middle income,2,2,2020,1,1
+COD,Low income,2,2,2023,0,0
+COL,Upper middle income,2,9,2023,1,1
+COM,Lower middle income,2,1,2022,0,0
+CRI,High income,2,10,2024,1,1
+DZA,Upper middle income,2,1,2019,0,0
+ECU,Upper middle income,2,9,2023,1,1
+EGY,Lower middle income,2,3,2021,1,1
+ETH,Low income,2,2,2019,0,0
+GAB,Upper middle income,2,1,2017,0,0
+GHA,Lower middle income,2,2,2022,0,0
+GTM,Upper middle income,2,1,2015,0,0
+GUY,High income,2,1,2019,1,1
+HND,Lower middle income,2,5,2023,0,0
+IDN,Upper middle income,2,1,2017,1,1
+JOR,Upper middle income,2,2,2023,1,1
+KHM,Lower middle income,2,1,2021,0,0
+LAO,Lower middle income,2,2,2023,0,0
+LBR,Low income,2,1,2019,0,0
+LSO,Lower middle income,2,2,2024,0,0
+MDG,Low income,2,2,2021,0,0
+MDV,Upper middle income,2,1,2017,1,1
+MEX,Upper middle income,2,5,2022,1,1
+MKD,Upper middle income,2,1,2018,1,1
+MOZ,Low income,2,2,2022,0,0
+MWI,Low income,2,2,2020,0,0
+NAM,Lower middle income,2,1,2015,0,0
+NPL,Lower middle income,2,3,2021,0,0
+PAK,Lower middle income,2,1,2018,0,0
+PER,Upper middle income,2,9,2023,1,1
+PNG,Lower middle income,2,1,2018,0,0
+PSE,Lower middle income,2,2,2019,1,1
+RWA,Low income,2,2,2020,0,0
+SLE,Low income,2,2,2019,0,0
+SRB,Upper middle income,2,1,2019,1,1
+STP,Lower middle income,2,1,2019,0,0
+SWZ,Lower middle income,2,1,2022,0,0
+TCD,Low income,2,1,2019,0,0
+TON,Upper middle income,2,1,2019,1,1
+TUN,Lower middle income,2,3,2023,0,0
+TUR,Upper middle income,2,2,2022,1,1
+TZA,Lower middle income,2,2,2022,0,0
+USA,High income,2,5,2020,1,1
+VNM,Upper middle income,2,1,2021,1,1
+VUT,Lower middle income,2,1,2023,0,0
+WSM,Upper middle income,2,1,2019,1,1
+YEM,Low income,2,1,2023,0,0
+ZAF,Upper middle income,2,1,2016,1,1
+ZMB,Lower middle income,2,2,2024,0,0
+AGO,Lower middle income,3,2,2023,0,0
+ALB,Upper middle income,3,1,2017,0,0
+ARM,Upper middle income,3,1,2018,0,0
+AUS,High income,3,2,2018,0,0
+BGD,Lower middle income,3,2,2022,0,0
+BLZ,Upper middle income,3,1,2015,0,0
+BRA,Upper middle income,3,9,2023,0,0
+CAN,High income,3,3,2017,1,1
+CHL,High income,3,4,2022,1,1
+CHN,Upper middle income,3,2,2020,0,0
+COD,Low income,3,2,2023,0,0
+COL,Upper middle income,3,9,2023,0,0
+COM,Lower middle income,3,1,2022,0,0
+CRI,High income,3,10,2024,0,1
+DZA,Upper middle income,3,1,2019,0,0
+ECU,Upper middle income,3,9,2023,0,0
+EGY,Lower middle income,3,3,2021,0,0
+ETH,Low income,3,2,2019,0,0
+GAB,Upper middle income,3,1,2017,0,0
+GHA,Lower middle income,3,2,2022,0,0
+GTM,Upper middle income,3,1,2015,0,0
+GUY,High income,3,1,2019,0,0
+HND,Lower middle income,3,5,2023,0,0
+IDN,Upper middle income,3,1,2017,0,0
+JOR,Upper middle income,3,2,2023,0,0
+KHM,Lower middle income,3,1,2021,0,0
+KOR,High income,3,1,2016,1,1
+LAO,Lower middle income,3,2,2023,0,0
+LBR,Low income,3,1,2019,0,0
+LSO,Lower middle income,3,2,2024,0,0
+MDG,Low income,3,2,2021,0,0
+MDV,Upper middle income,3,1,2017,0,0
+MEX,Upper middle income,3,5,2022,0,0
+MKD,Upper middle income,3,1,2018,1,1
+MOZ,Low income,3,2,2022,0,0
+MWI,Low income,3,2,2020,0,0
+NAM,Lower middle income,3,1,2015,0,0
+NPL,Lower middle income,3,3,2021,0,0
+PAK,Lower middle income,3,1,2018,0,0
+PER,Upper middle income,3,9,2023,0,1
+PNG,Lower middle income,3,1,2018,0,0
+PSE,Lower middle income,3,2,2019,0,0
+RWA,Low income,3,2,2020,0,0
+SLE,Low income,3,2,2019,0,0
+SRB,Upper middle income,3,1,2019,1,1
+SWZ,Lower middle income,3,1,2022,0,0
+TCD,Low income,3,1,2019,0,0
+TUN,Lower middle income,3,3,2023,0,0
+TUR,Upper middle income,3,2,2022,0,0
+TZA,Lower middle income,3,2,2022,0,0
+USA,High income,3,5,2020,1,1
+VNM,Upper middle income,3,1,2021,0,0
+VUT,Lower middle income,3,1,2023,0,0
+WSM,Upper middle income,3,1,2019,0,0
+YEM,Low income,3,1,2023,0,0
+ZAF,Upper middle income,3,1,2016,0,0
+ZMB,Lower middle income,3,2,2024,0,0
