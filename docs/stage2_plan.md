@@ -134,3 +134,48 @@ Veri seti: yalnızca keşif seti (`data/processed/country_split.csv`, `split = e
 | Duyarlılık | Her ailede parametrik yoldaki testlerin Wilcoxon (V'de MAD bootstrap) sonuçları ayrı bir Holm ailesidir |
 
 "Uyuşma": ana ve duyarlılık testinin Holm düzeltilmiş p değerleri α = 0,05'in aynı tarafında mı ve fark aynı yönde mi.
+
+## 06d: Korelasyonlar
+
+**Eklenme tarihi:** 2026-12-15, testler çalıştırılmadan önce. Genel kurallar bu aile için de geçerlidir. Bütün testler iki yönlüdür.
+
+### Testler
+
+| Aile | Test | x | y | Ülke değeri |
+|---|---|---|---|---|
+| R-G | RG1 | `log_gdp_pc_ppp` | `rofst_3` | 2015–2025 medyanları (`panel_derived`; `log_gdp_pc_ppp` = ln(`gdp_pc_ppp`), yıllık değerlerin medyanı) |
+| R-G | RG2 | `log_gdp_pc_ppp` | `cr_3` | aynı |
+| R-G | RG3 | `log_gdp_pc_ppp` | `cr_3_wpia` | aynı |
+| R-G | RG4 | `log_gdp_pc_ppp` | `gap_abs_3` | aynı |
+| R-H | RH1 | `expansion_rate[rofst_2]` | `expansion_rate[prof_read_lowsec]` | `country_var_stats`, her iki eğimde `n_obs_real >= 5` |
+| R-H | RH2 | `expansion_rate[rofst_2]` | `expansion_rate[prof_math_lowsec]` | aynı |
+
+Her testte yalnızca iki değeri de olan ülkeler kullanılır. `rofst_2` eğimi negatifse erişim genişliyor demektir; bu yüzden R-H'de negatif korelasyon "erişim daha hızlı genişleyen ülkelerde yeterlilik daha hızlı artıyor" anlamına gelir.
+
+### Karar akışı
+
+1. **Normallik:** x ve y'nin her biri için 06b/06c ile aynı uygulama (Lilliefors düzeltmeli KS p ≥ 0,05 → normal; değilse çarpıklık ve fazla basıklık ±3 içinde → normal kabul; değilse normal değil). Q-Q grafikleri notebook'ta; yazar `USER_LABELS` ile geçersiz kılabilir (DEVIATIONS kaydıyla).
+2. **İkisi de normal kabul edilirse:** Pearson r ana sonuç, Spearman ρ duyarlılık. **Biri bile normal değilse:** yalnızca Spearman ρ.
+3. **Güven aralıkları:** Pearson için Fisher z; Spearman için ülkeler (çiftler) iadeli yeniden örneklenerek bootstrap yüzdelik aralığı (2.000 tekrar, seed 2026). Spearman p değeri `scipy.stats.spearmanr` (t yaklaşımı).
+4. **Etki büyüklüğü:** r ya da ρ ve karesi. Eşikler |katsayı|: < 0,1 önemsiz, 0,1 küçük, 0,3 orta, 0,5 büyük.
+
+### Ek kontroller (sonucu değiştirmez, yalnızca raporlanır)
+
+- **Doğrusal olmama:** Her RG testi için y ~ x ve y ~ x + x² (x ortalamadan arındırılmış) OLS uyumları; R², R² farkı ve kuadratik terimin t testi p değeri. Betimsel kontroldür, Holm uygulanmaz.
+- **Etkili gözlemler:** y ~ x doğrusal OLS uyumunda Cook's distance > 4/n olan ülkeler listelenir; ana yolun katsayısı bu ülkeler çıkarılarak yeniden hesaplanır. Bu duyarlılık sonuçları her ailede ayrı bir Holm ailesidir; "uyuşma" = aynı işaret ve Holm kararının aynı olması.
+- **Kısmi korelasyon (R-H):** `log_gdp_pc_ppp` (2015–2025 medyanı) kontrol edilerek; ilgili RH testinin yolu normal ise kısmi Pearson (Fisher z GA, sd düzeltmeli; `pingouin.partial_corr`), değilse kısmi Spearman (bootstrap GA). Üç değişkeni de olan ülkeler. Holm ailesi: "R-H kısmi" (RH1, RH2).
+
+### Holm aileleri
+
+| Aile | İçerik |
+|---|---|
+| R-G | RG1–RG4'ün ana yol testi |
+| R-H | RH1–RH2'nin ana yol testi |
+| R-H kısmi | RH1–RH2'nin kısmi korelasyonu |
+| Duyarlılık | Her ailede Spearman duyarlılık testleri ayrı bir aile; etkili gözlemler çıkarılmış sonuçlar ayrı bir aile |
+
+"Uyuşma": ana ve duyarlılık sonucunun aynı işarette olması ve Holm kararlarının α = 0,05'in aynı tarafında kalması.
+
+### Betimsel ısı haritası (Fig O)
+
+Ülke düzeyinde 2015–2025 medyanlarıyla `rofst_1–3`, `cr_1–3`, `ger_tertiary`, `cr_3_wpia`, `gap_abs_3`, `prof_read_lowsec`, `prof_math_lowsec`, `log_gdp_pc_ppp` arasında ikili Spearman korelasyonları (çift bazında eksik değer atılır). Test yok, p değeri gösterilmez; hücrelerde ρ ve n. n < 10 olan çiftlerde katsayı gösterilmez.
