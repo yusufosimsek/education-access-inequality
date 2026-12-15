@@ -1,11 +1,18 @@
 # Education Access & Inequality Analytics: SDG 4, 2000–2025
 
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
+![Data](https://img.shields.io/badge/data-UNESCO%20UIS%20%7C%20World%20Bank%20%7C%20OECD%20PISA-0072BC)
+![Stage](https://img.shields.io/badge/stage-2%20of%204-yellow)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 *[Türkçe sürüm: README.tr.md](README.tr.md)*
 
 An end-to-end analysis of how access to education, inequality and learning have changed across 217 countries since 2000, with a dedicated module on Türkiye. Built on UNESCO's official SDG 4 data, World Bank indicators and OECD PISA.
 
-> **Status:** Descriptive stage complete. Hypothesis tests are in progress (see [Roadmap](#roadmap)).
-> All insights below are **descriptive**; they will be confirmed or revised after testing.
+> **Status:** Stages 1–2 of 4 complete (descriptive analysis; bivariate exploratory tests). Time-series inference and hypothesis tests are next (see [Roadmap](#roadmap)).
+> The insights below are **descriptive** or **exploratory**; the pre-registered hypotheses will be tested on a held-out set of countries.
 
 ---
 
@@ -59,6 +66,14 @@ While access expanded, the share of lower-secondary students reaching minimum re
 
 > **Weighting matters.** Unweighted means describe the *typical country*; population-weighted UIS aggregates describe the *typical child*. They can diverge sharply (e.g. China drives the upper-middle-income tertiary series). Both are reported.
 
+### What the exploratory tests added (stage 2)
+
+- **Inequality grows at every step up the ladder.** In all 57 countries with data, proportional inequality is larger at upper secondary than at primary.
+- **The poor catch up at primary, not at upper secondary.** At primary, the poorest 20% gained faster than the richest; at upper secondary there is no sign of convergence.
+- **Middle-income countries carry the widest gap.** The rich–poor gap at upper secondary peaks at around $5,500 GDP per capita (PPP), a lower-middle-income level.
+
+Full results: [stage 2 report](reports/02_bivariate_report.en.md).
+
 ## Implications (preliminary)
 
 - **The frontier has moved to upper secondary.** Equity efforts targeting only primary education are addressing a largely closed gap.
@@ -75,7 +90,9 @@ While access expanded, the share of lower-secondary students reaching minimum re
 | Clean country-year panel (2000–2025) and PISA cohort linkage table | Done |
 | SQL data pipeline (load, map, derive, link, check) | Done |
 | Descriptive notebooks and figures | Done |
-| Inferential tests and models (H1–H3) | In progress |
+| Bivariate exploratory tests and report | Done |
+| Time-series inference | In progress |
+| Hypothesis tests and models (H1–H3) | Planned |
 | Final report, English and Turkish (PDF) | After testing |
 
 ## Data
@@ -98,9 +115,22 @@ Raw data is **not** included in this repository. See [Reproduce](#reproduce) for
 - **Cohort linking:** Each PISA cohort is linked to the education conditions it actually experienced (school entry, end of primary, lower secondary), using country-specific entry ages and durations.
 - **Models:** Fractional logit (GEE) for bounded rates, mixed models for continuous outcomes, survey-correct PISA estimation (10 plausible values, 80 replicate weights).
 
+## Statistical methods
+
+| Purpose | Methods |
+|---|---|
+| Assumption checks | Kolmogorov–Smirnov, skewness and kurtosis, central limit theorem |
+| Categorical association | Fisher–Freeman–Halton exact test, adjusted standardised residuals, Cramér's V |
+| Group differences | One-way and Welch ANOVA, Tukey and Games–Howell, Kruskal–Wallis and Dunn, polynomial contrasts, Jonckheere–Terpstra |
+| Repeated measures | Repeated-measures ANOVA (Greenhouse–Geisser), Friedman, Page trend test |
+| Paired comparisons | Paired t-test, Wilcoxon signed-rank, Pitman–Morgan test, MAD bootstrap |
+| Relationships | Pearson (Fisher z CI), Spearman, partial correlation, quadratic fit, Cook's distance |
+| Error control and effect sizes | Holm correction, bootstrap confidence intervals, Cohen's d / dz / f, η², ε², rank-biserial |
+| Planned (stages 3–4) | Fractional logit GEE, linear mixed models, piecewise regression, equivalence tests (TOST), RI-CLPM, PISA plausible values with replicate weights |
+
 ## Tools
 
-SQL Server · Python (pandas, statsmodels) · Jupyter
+SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 
 ## Repository structure
 
@@ -109,14 +139,15 @@ SQL Server · Python (pandas, statsmodels) · Jupyter
 ├── python/                 # wb_wide_to_long.py (World Bank wide → long conversion)
 ├── notebooks/              # 00_export_sql, 00_country_split, 01_descriptive_statistics,
 │                           # 02_normality_homogeneity, 03_exploratory_pivot_gender_group,
-│                           # 04_trends, 05_turkiye (.ipynb)
+│                           # 04_trends, 05_turkiye,
+│                           # 06a–06d bivariate tests (.ipynb)
 ├── data/
 │   ├── extract/            # analysis tables exported from SQL Server (CSV)
 │   └── processed/          # country_split.csv, World Bank long-format inputs (raw data not included)
 ├── outputs/                # notebook outputs: descriptives/, assumptions/, exploratory/, trends/, turkiye/
 ├── figures/                # figures used in the README and reports
 ├── docs/                   # analysis_plan.md, plan_update_2026-12-11.md
-├── reports/                # 01_descriptive_report.en.md, 01_descriptive_report.tr.md
+├── reports/                # 01_descriptive_report, 02_bivariate_report (.en.md / .tr.md)
 ├── DEVIATIONS.md
 ├── LICENSE
 ├── README.md
@@ -135,7 +166,7 @@ SQL Server · Python (pandas, statsmodels) · Jupyter
 | Stage | Content | Status |
 |---|---|---|
 | 1 | Data pipeline and descriptive analysis | ✅ |
-| 2 | Bivariate exploratory analysis (exploration set) | ⏳ |
+| 2 | Bivariate exploratory analysis (exploration set) | ✅ |
 | 3 | Time-series inference | ⏳ |
 | 4 | Hypothesis tests and models; final report | ⏳ |
 

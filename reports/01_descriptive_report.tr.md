@@ -126,9 +126,13 @@ Bu örüntü, MMI'nin temel öngörüsüyle uyumludur: bir kademedeki eşitsizli
 
 **Mutlak ve oransal fark ayrışması.** Lisede mutlak fark açılırken WPIA 0,14'ten 0,32'ye yükselmekte, yani oransal fark daralmaktadır. Bu ayrışma, en yoksul dilimin çok düşük bir başlangıç düzeyinden yükselmesinden kaynaklanmaktadır: en yoksulların oranı yaklaşık altı katına çıkarken en zenginlerinki iki katına ulaşmamıştır. Ülke başına yıllık eğimler de aynı tabloyu göstermektedir: lisede en zengin dilim yılda +1,21, en yoksul dilim +0,93 puan ilerlerken WPIA yılda yaklaşık +0,010 iyileşmektedir.
 
+> **Not (ikinci aşama):** Keşif setinde aynı ülkeler içinde yapılan eşleştirilmiş karşılaştırmada lisede en zengin ve en yoksul dilimin eğimleri arasındaki fark +0,16 puan/yıl olup anlamlı değildir (Holm p = 0,602). Lisede zenginlerin daha hızlı ilerlediği değil, yakınsamanın gerçekleşmediği sonucuna ulaşılmıştır. Bkz. [İkinci aşama raporu, Bölüm 4.1](02_bivariate_report.tr.md#41-zengin-ve-yoksulun-ilerleme-hızı).
+
 Analiz planındaki ana ölçüt (WPIA) ve kalıcılık sınırı (yılda ±0,005) göz önüne alındığında, H2'nin "lisede kalıcıdır" bileşeninin ana ölçütle desteklenmeyebileceği, ikincil ölçütle (mutlak fark) ise desteklenebileceği öngörülmektedir. Bu bir test sonucu değildir; karar kuralları değiştirilmeyecek, iki ölçütün ayrışması nihai raporda tartışılacaktır.
 
 **Destekleyici gözlemler.** Ortalama mutlak fark kademe yükseldikçe büyümektedir (ilkokulda 23, ortaokulda 35, lisede 41 puan). Eşitsizlik kayması (`ineq_shift`) neredeyse tüm gözlemlerde pozitiftir (ortalama 0,41); eşitsizlik lisede ilkokula göre hemen her ülkede daha büyüktür. Lisedeki mutlak fark gelir gruplarına göre ters U biçimi çizmektedir: düşük gelirli ülkelerde 28, alt-orta gelirlilerde 39, üst-orta gelirlilerde 46 puan. Farkın, eğitimin yayılmaya başlamasıyla büyüdüğü ve en yüksek düzeye Türkiye'nin de içinde bulunduğu üst-orta gelir grubunda ulaştığı görülmektedir.
+
+> **Not (ikinci aşama):** Keşif setindeki 2015–2025 medyanlarında lisedeki mutlak fark en yüksek düzeye alt-orta gelir grubunda ulaşmaktadır. Kişi başına GSYH ile kurulan ikinci dereceden modelde ters U örüntüsü doğrulanmış, tepe noktası kişi başına yaklaşık 5.500 dolara (SGP), yani alt-orta gelir aralığına düşmüştür. Türkiye eğrinin inen kolunda yer almaktadır. Bkz. [İkinci aşama raporu, Bölüm 5.1](02_bivariate_report.tr.md#51-ekonomik-düzey-ve-lise).
 
 ---
 

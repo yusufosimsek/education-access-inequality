@@ -1,11 +1,18 @@
 # Eğitime Erişim ve Eşitsizlik Analitiği: SDG 4, 2000–2025
 
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
+![Data](https://img.shields.io/badge/veri-UNESCO%20UIS%20%7C%20Dünya%20Bankası%20%7C%20OECD%20PISA-0072BC)
+![Stage](https://img.shields.io/badge/aşama-2%20%2F%204-yellow)
+![License](https://img.shields.io/badge/lisans-MIT-green)
+
 *[English version: README.md](README.md)*
 
 2000'den bu yana 217 ülkede eğitime erişimin, eşitsizliğin ve öğrenmenin nasıl değiştiğini inceleyen uçtan uca bir veri analizi. Türkiye için ayrı bir modül içerir. UNESCO'nun resmî SDG 4 verisine, Dünya Bankası göstergelerine ve OECD PISA verisine dayanır.
 
-> **Durum:** Tanımlayıcı aşama tamamlandı. Hipotez testleri sürüyor (bkz. [Yol haritası](#yol-haritası)).
-> Aşağıdaki bulguların tamamı **betimseldir**; testlerden sonra doğrulanacak ya da güncellenecektir.
+> **Durum:** Dört aşamanın ilk ikisi tamamlandı (tanımlayıcı analiz; iki değişkenli keşifsel testler). Sırada zaman serisi çıkarımları ve hipotez testleri var (bkz. [Yol haritası](#yol-haritası)).
+> Aşağıdaki bulgular **betimsel** ya da **keşifseldir**; önceden kaydedilen hipotezler ayrılmış bir ülke kümesinde test edilecektir.
 
 ---
 
@@ -59,6 +66,14 @@ Erişim genişlerken ortaokul düzeyinde asgari okuma yeterliliğine ulaşan ö�
 
 > **Ağırlıklandırmanın önemi.** Ağırlıksız ortalama *tipik bir ülkeyi*, UIS'in nüfus ağırlıklı ortalamaları ise *tipik bir çocuğu* betimler. İkisi belirgin biçimde ayrışabilir (örneğin üst-orta gelir grubunun yükseköğretim serisini büyük ölçüde Çin belirliyor). İki bakış da raporlanmaktadır.
 
+### Keşifsel testlerin kattıkları (2. aşama)
+
+- **Eşitsizlik her kademede büyüyor.** Verisi olan 57 ülkenin tamamında oransal eşitsizlik lisede ilkokuldan daha büyük.
+- **Yoksullar ilkokulda yetişiyor, lisede yetişemiyor.** İlkokulda en yoksul %20 en zengin %20'den daha hızlı ilerlemiş; lisede ise yakınsamaya dair bir işaret yok.
+- **En geniş fark orta gelirli ülkelerde.** Lisedeki zengin–yoksul farkı kişi başına yaklaşık 5.500 dolarda (SGP), yani alt-orta gelir düzeyinde en yüksek noktaya ulaşıyor.
+
+Tüm sonuçlar: [2. aşama raporu](reports/02_bivariate_report.tr.md).
+
 ## Çıkarımlar (ön değerlendirme)
 
 - **Sınır liseye taşındı.** Yalnızca ilkokulu hedefleyen eşitlik politikaları büyük ölçüde kapanmış bir farka odaklanıyor.
@@ -75,7 +90,9 @@ Erişim genişlerken ortaokul düzeyinde asgari okuma yeterliliğine ulaşan ö�
 | Temiz ülke-yıl paneli (2000–2025) ve PISA kohort eşleştirme tablosu | Tamamlandı |
 | SQL veri hattı (yükleme, eşleştirme, türetme, bağlama, kontrol) | Tamamlandı |
 | Tanımlayıcı analiz notebook'ları ve grafikler | Tamamlandı |
-| Çıkarımsal testler ve modeller (H1–H3) | Sürüyor |
+| İki değişkenli keşifsel testler ve rapor | Tamamlandı |
+| Zaman serisi çıkarımları | Sürüyor |
+| Hipotez testleri ve modeller (H1–H3) | Planlandı |
 | Nihai rapor, Türkçe ve İngilizce (PDF) | Testlerden sonra |
 
 ## Veri
@@ -98,9 +115,22 @@ Ham veri bu depoda **yer almıyor**. İndirme adımları için bkz. [Yeniden ür
 - **Kohort eşleştirme:** Her PISA kohortu, ülkeye özgü okula başlama yaşı ve ilkokul süresi kullanılarak gerçekte deneyimlediği eğitim koşullarıyla (okula giriş, ilkokul sonu, ortaokul) eşleştiriliyor.
 - **Modeller:** Sınırlı oranlar için kesirli logit (GEE), sürekli sonuçlar için karma modeller, PISA için anket yöntemine uygun tahmin (10 olası değer, 80 replikasyon ağırlığı).
 
+## İstatistiksel yöntemler
+
+| Amaç | Yöntemler |
+|---|---|
+| Varsayım kontrolleri | Kolmogorov–Smirnov, çarpıklık ve basıklık, merkezi limit teoremi |
+| Kategorik ilişki | Fisher–Freeman–Halton kesin testi, düzeltilmiş standartlaştırılmış artıklar, Cramér's V |
+| Grup farkları | Tek yönlü ve Welch ANOVA, Tukey ve Games–Howell, Kruskal–Wallis ve Dunn, polinom karşıtlıklar, Jonckheere–Terpstra |
+| Tekrarlı ölçümler | Tekrarlı ölçümler ANOVA (Greenhouse–Geisser), Friedman, Page eğilim testi |
+| Eşleştirilmiş karşılaştırmalar | Eşleştirilmiş t-testi, Wilcoxon işaretli sıra, Pitman–Morgan testi, MAD bootstrap |
+| İlişkiler | Pearson (Fisher z güven aralığı), Spearman, kısmi korelasyon, ikinci dereceden uyum, Cook uzaklığı |
+| Hata kontrolü ve etki büyüklüğü | Holm düzeltmesi, bootstrap güven aralıkları, Cohen d / dz / f, η², ε², sıra-iki serili korelasyon |
+| Planlanan (3–4. aşamalar) | Kesirli logit GEE, doğrusal karma modeller, parçalı regresyon, eşdeğerlik testleri (TOST), RI-CLPM, replikasyon ağırlıklarıyla PISA olası değerleri |
+
 ## Araçlar
 
-SQL Server · Python (pandas, statsmodels) · Jupyter
+SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 
 ## Depo yapısı
 
@@ -109,14 +139,15 @@ SQL Server · Python (pandas, statsmodels) · Jupyter
 ├── python/                 # wb_wide_to_long.py (Dünya Bankası geniş → uzun format dönüşümü)
 ├── notebooks/              # 00_export_sql, 00_country_split, 01_descriptive_statistics,
 │                           # 02_normality_homogeneity, 03_exploratory_pivot_gender_group,
-│                           # 04_trends, 05_turkiye (.ipynb)
+│                           # 04_trends, 05_turkiye,
+│                           # 06a–06d bivariate tests (.ipynb)
 ├── data/
 │   ├── extract/            # SQL Server'dan dışa aktarılan analiz tabloları (CSV)
 │   └── processed/          # country_split.csv, Dünya Bankası uzun format girdileri (ham veri dahil değil)
 ├── outputs/                # notebook çıktıları: descriptives/, assumptions/, exploratory/, trends/, turkiye/
 ├── figures/                # README'de ve raporlarda kullanılan grafikler
 ├── docs/                   # analysis_plan.md, plan_update_2026-12-11.md
-├── reports/                # 01_descriptive_report.en.md, 01_descriptive_report.tr.md
+├── reports/                # 01_descriptive_report, 02_bivariate_report (.en.md / .tr.md)
 ├── DEVIATIONS.md
 ├── LICENSE
 ├── README.md
@@ -135,7 +166,7 @@ SQL Server · Python (pandas, statsmodels) · Jupyter
 | Aşama | İçerik | Durum |
 |---|---|---|
 | 1 | Veri hattı ve tanımlayıcı analiz | ✅ |
-| 2 | İki değişkenli keşifsel analiz (keşif seti) | ⏳ |
+| 2 | İki değişkenli keşifsel analiz (keşif seti) | ✅ |
 | 3 | Zaman serisi çıkarımları | ⏳ |
 | 4 | Hipotez testleri ve modeller; nihai rapor | ⏳ |
 

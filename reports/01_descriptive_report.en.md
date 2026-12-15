@@ -126,9 +126,13 @@ This is consistent with the core prediction of MMI: inequality at a level declin
 
 **Absolute and relative gaps diverge.** At upper secondary the absolute gap widens while WPIA rises from 0.14 to 0.32, i.e. the relative gap narrows. The divergence arises because the poorest start from a very low level: their rate rose about six-fold, the richest group's less than two-fold. Country-level annual slopes show the same picture: at upper secondary the richest quintile gains +1.21 points a year and the poorest +0.93, while WPIA improves by about +0.010 a year.
 
+> **Note (stage 2):** In the within-country paired comparison on the exploration set, the difference between richest- and poorest-quintile slopes at upper secondary is +0.16 points a year and not significant (Holm p = 0.602). The conclusion is not that the rich progress faster but that there is no convergence at upper secondary. See [Stage 2 report, Section 4.1](02_bivariate_report.en.md#41-pace-of-progress-of-the-rich-and-the-poor).
+
 Given the plan's primary measure (WPIA) and persistence bound (±0.005 per year), the "persists at upper secondary" part of H2 may not be supported on the primary measure but may be supported on the secondary measure (absolute gap). This is not a test result; decision rules will not be changed, and the divergence of the two measures will be discussed in the final report.
 
 **Supporting observations.** The mean absolute gap grows with level (23, 35 and 41 points at primary, lower and upper secondary). The inequality shift (`ineq_shift`) is positive in almost all observations (mean 0.41): inequality is larger at upper secondary than at primary in nearly every country. The upper-secondary absolute gap follows an inverted U across income groups: 28 points in low-income, 39 in lower-middle-income and 46 in upper-middle-income countries. The gap grows once expansion begins and peaks in the upper-middle-income group, to which Türkiye belongs.
+
+> **Note (stage 2):** In the exploration-set 2015–2025 medians, the upper-secondary absolute gap peaks in the lower-middle-income group. The quadratic model with GDP per capita confirms the inverted U, with the peak at about 5,500 dollars per capita (PPP), within the lower-middle-income range. Türkiye sits on the downward arm. See [Stage 2 report, Section 5.1](02_bivariate_report.en.md#51-economic-level-and-upper-secondary).
 
 ---
 
