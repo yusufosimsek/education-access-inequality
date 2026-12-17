@@ -1,0 +1,5 @@
+check,variable,detail
+TS-A-GERCEK,rofst_1,ana: iyileşiyor (AME -0.146); duyarlılık: anlamlı eğilim yok (AME -0.109)
+Tek ülke çıkarma,rofst_1,karar değiştiren ülke(ler): BFA
+Tek ülke çıkarma,rofst_2,"karar değiştiren ülke(ler): BOL, CPV, LBN, MYS, SLV, SYR, UKR, VGB"
+Mann-Kendall / işaret testi,rofst_2,ana: anlamlı eğilim yok; işaret testi: ülkelerin çoğunda iyileşme (iyileşen eğim oranı 0.62)

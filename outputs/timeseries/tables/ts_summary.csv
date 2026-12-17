@@ -1,0 +1,43 @@
+family,variable,label,model,estimate,estimate_unit,ci_low,ci_high,p_raw,p_holm,decision,ame_diff_pp,ame_diff_ci
+TS-A,rofst_1,"Okul dışı, ilkokul",M1 fractional logit GEE (exch),-0.14615120133183235,"AME, puan/yıl",-0.2695590848628774,-0.022743317800787324,0.010431708771569138,0.020863417543138276,iyileşiyor,,
+TS-A,rofst_2,"Okul dışı, ortaokul",M1 fractional logit GEE (exch),-0.12755857929681746,"AME, puan/yıl",-0.2680537119266334,0.012936553332998507,0.06377069579723814,0.06377069579723814,anlamlı eğilim yok,,
+TS-A,rofst_3,"Okul dışı, lise",M1 fractional logit GEE (exch),-0.4813844980137495,"AME, puan/yıl",-0.6260871824664136,-0.3366818135610854,9.909086201229451e-11,2.9727258603688355e-10,iyileşiyor,,
+TS-A,cr_1,"Tamamlama, ilkokul",M1 fractional logit GEE (exch),0.6159767567587705,"AME, puan/yıl",0.480484097255789,0.751469416261752,6.4486201092538245e-25,3.2243100546269123e-24,iyileşiyor,,
+TS-A,cr_2,"Tamamlama, ortaokul",M1 fractional logit GEE (exch),0.8238816552743,"AME, puan/yıl",0.6682951552792291,0.9794681552693709,2.903458943962065e-26,2.0324212607734455e-25,iyileşiyor,,
+TS-A,cr_3,"Tamamlama, lise",M1 fractional logit GEE (exch),0.8879767871906706,"AME, puan/yıl",0.7270291639561429,1.0489244104251985,5.690857324964452e-26,3.4145143949786713e-25,iyileşiyor,,
+TS-A,ger_tertiary,Yükseköğretim brüt okullaşma,"M2 doğrusal karma (ana model, ger istisnası)",0.8823708464254145,"AME, puan/yıl",0.6590715577734305,1.1056701350773985,9.57096421884608e-15,3.828385687538432e-14,iyileşiyor,,
+TS-B,rofst_1,"Okul dışı, ilkokul",M3 parçalı GEE,0.04324336304270101,β_post (logit),0.008849262855638758,0.07763746322976325,0.01373028392352712,0.05492113569410848,2015 sonrası eğim farkı yok,0.3994408341608656,[0.085; 0.714]
+TS-B,rofst_2,"Okul dışı, ortaokul",M3 parçalı GEE,0.040320773913593504,β_post (logit),0.014535487472737446,0.06610606035444956,0.0021780094883897426,0.013068056930338455,iyileşme yavaşladı ya da tersine döndü,0.5244303099627796,[0.171; 0.877]
+TS-B,rofst_3,"Okul dışı, lise",M3 parçalı GEE,0.026495976482615563,β_post (logit),0.006595862325844314,0.04639609063938681,0.009065052097051853,0.04532526048525927,iyileşme yavaşladı ya da tersine döndü,0.6045444192434846,[0.188; 1.021]
+TS-B,cr_1,"Tamamlama, ilkokul",M3 parçalı GEE,-0.03887569822244751,β_post (logit),-0.054710414565128554,-0.02304098187976647,1.4950703350874385e-06,1.046549234561207e-05,iyileşme yavaşladı ya da tersine döndü,-0.6978415502895631,[-0.940; -0.456]
+TS-B,cr_2,"Tamamlama, ortaokul",M3 parçalı GEE,-0.010524951478971409,β_post (logit),-0.030994260184287734,0.009944357226344916,0.3135608890208148,0.6271217780416296,2015 sonrası eğim farkı yok,-0.3422781047321283,[-0.753; 0.069]
+TS-B,cr_3,"Tamamlama, lise",M3 parçalı GEE,-0.0017364044184458097,β_post (logit),-0.019718383036157198,0.01624557419926558,0.8498881353799783,0.8498881353799783,2015 sonrası eğim farkı yok,-0.05484475001733737,[-0.501; 0.392]
+TS-B,ger_tertiary,Yükseköğretim brüt okullaşma,M3 parçalı karma model,-0.27109854609183526,"eğim farkı, puan/yıl",-0.4895594900420087,-0.05263760214166177,0.01500690989017424,0.05492113569410848,2015 sonrası eğim farkı yok,-0.27109854609183526,[-0.490; -0.053]
+TS-C,rofst_1,"Okul dışı, ilkokul","M4 GEE, t × gelir grubu",13.423742205904507,Wald χ² (sd = 3),,,0.003804349243309593,0.022826095459857556,eğilim gelir gruplarına göre farklı,,
+TS-C,rofst_2,"Okul dışı, ortaokul","M4 GEE, t × gelir grubu",10.033735402708865,Wald χ² (sd = 3),,,0.01828153813493053,0.09140769067465264,gelir grupları arasında eğilim farkı yok,,
+TS-C,rofst_3,"Okul dışı, lise","M4 GEE, t × gelir grubu",0.7005995919845881,Wald χ² (sd = 3),,,0.8730629099050419,0.9551705820309924,gelir grupları arasında eğilim farkı yok,,
+TS-C,cr_1,"Tamamlama, ilkokul","M4 GEE, t × gelir grubu",15.35054947199831,Wald χ² (sd = 3),,,0.0015403121508171741,0.01078218505572022,eğilim gelir gruplarına göre farklı,,
+TS-C,cr_2,"Tamamlama, ortaokul","M4 GEE, t × gelir grubu",4.218736931270208,Wald χ² (sd = 3),,,0.2387926455077481,0.9551705820309924,gelir grupları arasında eğilim farkı yok,,
+TS-C,cr_3,"Tamamlama, lise","M4 GEE, t × gelir grubu",3.9347274338263767,Wald χ² (sd = 3),,,0.26859919619430606,0.9551705820309924,gelir grupları arasında eğilim farkı yok,,
+TS-C,ger_tertiary,Yükseköğretim brüt okullaşma,"M4 karma model, t × gelir grubu",3.5971484376705014,Wald χ² (sd = 3),,,0.30837914648914905,0.9551705820309924,gelir grupları arasında eğilim farkı yok,,
+TS-A-AR1,rofst_1,"Okul dışı, ilkokul","M1, AR(1)",-0.21740907203811763,"AME, puan/yıl",-0.37302370462638734,-0.061794439449847915,0.0030744609662679886,0.006148921932535977,iyileşiyor,,
+TS-A-GERCEK,rofst_1,"Okul dışı, ilkokul","M1, yalnızca gerçek gözlem",-0.10870470200862155,"AME, puan/yıl",-0.2874392007279703,0.07002979671072719,0.2109200292996074,0.4218400585992148,anlamlı eğilim yok,,
+TS-A-AR1,rofst_2,"Okul dışı, ortaokul","M1, AR(1)",-0.0907937543638175,"AME, puan/yıl",-0.33216313087852595,0.15057562215089093,0.4591610272562665,0.4591610272562665,anlamlı eğilim yok,,
+TS-A-GERCEK,rofst_2,"Okul dışı, ortaokul","M1, yalnızca gerçek gözlem",-0.030752221891889437,"AME, puan/yıl",-0.2179601615835015,0.15645571779972262,0.7455072573700661,0.7455072573700661,anlamlı eğilim yok,,
+TS-A-AR1,rofst_3,"Okul dışı, lise","M1, AR(1)",-0.5716877769432226,"AME, puan/yıl",-0.8643514706280481,-0.2790240832583971,0.00015059560812110775,0.0004517868243633233,iyileşiyor,,
+TS-A-GERCEK,rofst_3,"Okul dışı, lise","M1, yalnızca gerçek gözlem",-0.4221037975725433,"AME, puan/yıl",-0.601201846571991,-0.24300574857309554,4.187575725764187e-06,1.2562727177292559e-05,iyileşiyor,,
+TS-A-AR1,cr_1,"Tamamlama, ilkokul","M1, AR(1)",0.6063617856386384,"AME, puan/yıl",0.40756833427070344,0.8051552370065733,3.068686271641431e-10,1.5343431358207155e-09,iyileşiyor,,
+TS-A-GERCEK,cr_1,"Tamamlama, ilkokul","M1, yalnızca gerçek gözlem",0.6159767567587705,"AME, puan/yıl",0.480484097255789,0.751469416261752,6.4486201092538245e-25,3.2243100546269123e-24,iyileşiyor,,
+TS-A-AR1,cr_2,"Tamamlama, ortaokul","M1, AR(1)",0.7284143823683787,"AME, puan/yıl",0.5739729389418443,0.8828558257949132,5.421831763044679e-21,3.2530990578268076e-20,iyileşiyor,,
+TS-A-GERCEK,cr_2,"Tamamlama, ortaokul","M1, yalnızca gerçek gözlem",0.8238816552743,"AME, puan/yıl",0.6682951552792291,0.9794681552693709,2.903458943962065e-26,2.0324212607734455e-25,iyileşiyor,,
+TS-A-AR1,cr_3,"Tamamlama, lise","M1, AR(1)",0.853455676074161,"AME, puan/yıl",0.6949028470860952,1.0120085050622267,8.444677552600216e-25,5.911274286820151e-24,iyileşiyor,,
+TS-A-GERCEK,cr_3,"Tamamlama, lise","M1, yalnızca gerçek gözlem",0.8879767871906706,"AME, puan/yıl",0.7270291639561429,1.0489244104251985,5.690857324964452e-26,3.4145143949786713e-25,iyileşiyor,,
+TS-A-AR1,ger_tertiary,Yükseköğretim brüt okullaşma,"M1, AR(1)",0.9097470744615471,"AME, puan/yıl",0.537356324608312,1.2821378243147823,1.6830615548227209e-06,6.7322462192908836e-06,iyileşiyor,,
+TS-A-GERCEK,ger_tertiary,Yükseköğretim brüt okullaşma,"M1, yalnızca gerçek gözlem",0.8493373680519828,"AME, puan/yıl",0.6162688479396755,1.0824058881642902,9.1709355815153e-13,3.66837423260612e-12,iyileşiyor,,
+TS-A-ISARET,rofst_1,"Okul dışı, ilkokul",İşaret testi (Theil-Sen eğimleri),0.6373626373626373,iyileşen ülke oranı,,,0.011456340539425666,0.022912681078851332,ülkelerin çoğunda iyileşme,,
+TS-A-ISARET,rofst_2,"Okul dışı, ortaokul",İşaret testi (Theil-Sen eğimleri),0.6190476190476191,iyileşen ülke oranı,,,0.03752953363441315,0.03752953363441315,ülkelerin çoğunda iyileşme,,
+TS-A-ISARET,rofst_3,"Okul dışı, lise",İşaret testi (Theil-Sen eğimleri),0.735632183908046,iyileşen ülke oranı,,,1.2653512115621955e-05,6.326756057810977e-05,ülkelerin çoğunda iyileşme,,
+TS-A-ISARET,cr_1,"Tamamlama, ilkokul",İşaret testi (Theil-Sen eğimleri),0.7631578947368421,iyileşen ülke oranı,,,0.0016580525261815637,0.004974157578544691,ülkelerin çoğunda iyileşme,,
+TS-A-ISARET,cr_2,"Tamamlama, ortaokul",İşaret testi (Theil-Sen eğimleri),0.8048780487804879,iyileşen ülke oranı,,,0.00011222142620681552,0.0004488857048272621,ülkelerin çoğunda iyileşme,,
+TS-A-ISARET,cr_3,"Tamamlama, lise",İşaret testi (Theil-Sen eğimleri),0.9534883720930233,iyileşen ülke oranı,,,2.1532287064474076e-10,1.2919372238684446e-09,ülkelerin çoğunda iyileşme,,
+TS-A-ISARET,ger_tertiary,Yükseköğretim brüt okullaşma,İşaret testi (Theil-Sen eğimleri),0.9294117647058824,iyileşen ülke oranı,,,2.441642201786159e-17,1.7091495412503113e-16,ülkelerin çoğunda iyileşme,,

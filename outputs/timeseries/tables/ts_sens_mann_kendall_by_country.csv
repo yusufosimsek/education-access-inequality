@@ -1,0 +1,472 @@
+variable,country_id,income_group,n,mk_s,mk_p,theil_sen_pp_per_year,class
+rofst_1,ABW,High income,15,-9.0,0.6921807727218765,-0.03344618623906912,anlamlı değil
+rofst_1,AND,High income,11,-25.0,0.06170669002831271,-0.4573980331420898,anlamlı değil
+rofst_1,ATG,High income,17,4.0,0.9016495048953725,0.01079009167100615,anlamlı değil
+rofst_1,AUT,High income,24,-110.0,0.006857630965628038,-0.025015515089034823,anlamlı iyileşme
+rofst_1,AZE,Upper middle income,25,-140.0,0.0011689889181426575,-0.38640112525682885,anlamlı iyileşme
+rofst_1,BDI,Low income,26,-15.0,0.757639735211381,-0.42281074084822023,anlamlı değil
+rofst_1,BEN,Lower middle income,20,-74.0,0.01786362770893482,-0.5977523295502913,anlamlı iyileşme
+rofst_1,BFA,Low income,25,-214.0,6.53797204595987e-07,-1.721741881141754,anlamlı iyileşme
+rofst_1,BLR,Upper middle income,24,172.0,2.219785400962501e-05,0.22603005742926088,anlamlı kötüleşme
+rofst_1,BOL,Lower middle income,25,132.0,0.0022170615811703677,0.25580854563735944,anlamlı kötüleşme
+rofst_1,BRN,High income,14,-19.0,0.3244236905215787,-0.06002535674706477,anlamlı değil
+rofst_1,BWA,Upper middle income,16,-66.0,0.003428396252842452,-0.4525227864583349,anlamlı iyileşme
+rofst_1,CAF,Low income,8,-26.0,0.001981789437809924,-3.0295489629109698,anlamlı iyileşme
+rofst_1,CIV,Lower middle income,20,-160.0,2.487484891674787e-07,-1.7753873699884708,anlamlı iyileşme
+rofst_1,CMR,Lower middle income,17,-86.0,0.00046286690086178327,-0.36817177238627374,anlamlı iyileşme
+rofst_1,COG,Lower middle income,6,-7.0,0.2596563563704499,-1.8145978715684679,anlamlı değil
+rofst_1,CPV,Upper middle income,23,17.0,0.6726109872286647,0.0234449649808397,anlamlı değil
+rofst_1,CUB,Upper middle income,25,196.0,5.25806013087764e-06,0.13585709770424653,anlamlı kötüleşme
+rofst_1,CYM,High income,25,74.0,0.08821070970409327,0.10042608533792202,anlamlı değil
+rofst_1,CYP,High income,23,-47.0,0.22441148378657239,-0.03277157796056646,anlamlı değil
+rofst_1,DEU,High income,24,-102.0,0.012236670124007877,-0.05533470526462843,anlamlı iyileşme
+rofst_1,DMA,Upper middle income,24,114.0,0.005064575627610405,0.14443268545535431,anlamlı kötüleşme
+rofst_1,DNK,High income,23,-1.0,1.0,-0.0012278599398476736,anlamlı değil
+rofst_1,DOM,Upper middle income,25,-118.0,0.006284970056271634,-0.21610531468122396,anlamlı iyileşme
+rofst_1,EST,High income,11,-15.0,0.27575784782750934,-0.03792659441630045,anlamlı değil
+rofst_1,FIN,High income,24,196.0,1.3190720149417167e-06,0.037971708509657115,anlamlı kötüleşme
+rofst_1,FJI,Upper middle income,25,-112.0,0.009530847381806366,-0.1954304178216627,anlamlı iyileşme
+rofst_1,FRA,High income,24,-114.0,0.005064575627610405,-0.050013612645367786,anlamlı iyileşme
+rofst_1,FSM,Upper middle income,11,29.0,0.029272509186304533,1.273539495675319,anlamlı kötüleşme
+rofst_1,GEO,Upper middle income,19,-3.0,0.9442166279919116,-0.003865228621679262,anlamlı değil
+rofst_1,GIN,Lower middle income,21,-198.0,2.7012592148213763e-09,-1.7185551339929752,anlamlı iyileşme
+rofst_1,GMB,Low income,26,-287.0,2.902786891957435e-10,-1.1824297053066453,anlamlı iyileşme
+rofst_1,GNQ,Upper middle income,16,102.0,5.434517408972015e-06,1.4027271626434685,anlamlı kötüleşme
+rofst_1,HKG,High income,24,-88.0,0.030929148760580626,-0.05615791243212612,anlamlı iyileşme
+rofst_1,IND,Lower middle income,26,-125.0,0.006273131918895277,-0.2727491503942036,anlamlı iyileşme
+rofst_1,IRL,High income,22,15.0,0.6930118863702326,0.0022000003606081004,anlamlı değil
+rofst_1,IRN,Upper middle income,24,-134.0,0.000970348888189713,-0.3016621596538104,anlamlı iyileşme
+rofst_1,ISL,High income,24,116.0,0.004337594636827784,0.024536122381687182,anlamlı kötüleşme
+rofst_1,ISR,High income,24,-22.0,0.6024416860423838,-0.015946070353190046,anlamlı değil
+rofst_1,JAM,Upper middle income,18,-21.0,0.4487180156191449,-0.046178037346936325,anlamlı değil
+rofst_1,KAZ,Upper middle income,26,163.0,0.0003559860458824123,0.2595682974441669,anlamlı kötüleşme
+rofst_1,KEN,Lower middle income,15,-11.0,0.6206907170753546,-0.2627309390476767,anlamlı değil
+rofst_1,KGZ,Lower middle income,26,-217.0,1.9265995175711464e-06,-0.22338642624541005,anlamlı iyileşme
+rofst_1,KIR,Lower middle income,12,50.0,0.0007792699724176704,0.3003612140396544,anlamlı kötüleşme
+rofst_1,KNA,High income,7,-7.0,0.36752073824214304,-0.09432667493820195,anlamlı değil
+rofst_1,LBN,Lower middle income,25,110.0,0.01090615103336144,0.19936242263525533,anlamlı kötüleşme
+rofst_1,LKA,Upper middle income,23,-57.0,0.139144174822425,-0.13597313563029031,anlamlı değil
+rofst_1,LTU,High income,15,-27.0,0.19821061903884274,-0.005260623991489412,anlamlı değil
+rofst_1,LUX,High income,23,-139.0,0.00026776324288698783,-0.12874250610669458,anlamlı iyileşme
+rofst_1,LVA,High income,17,50.0,0.043545586214321814,0.0723325014114379,anlamlı kötüleşme
+rofst_1,MAC,High income,24,-34.0,0.4130458869045295,-0.1362978369559156,anlamlı değil
+rofst_1,MAR,Lower middle income,22,-189.0,1.1503716631801895e-07,-0.6562138702865359,anlamlı iyileşme
+rofst_1,MLI,Low income,22,-103.0,0.00402508829492601,-0.5785048929850257,anlamlı iyileşme
+rofst_1,MMR,Lower middle income,11,-37.0,0.005069309556701599,-0.6263625025749207,anlamlı iyileşme
+rofst_1,MNE,Upper middle income,21,-32.0,0.3492193427947422,-0.04027071524234045,anlamlı değil
+rofst_1,MNG,Upper middle income,25,44.0,0.3152515554041374,0.08825769288031393,anlamlı değil
+rofst_1,MRT,Lower middle income,25,-166.0,0.00011640806991178375,-0.7258662575141415,anlamlı iyileşme
+rofst_1,MYS,Upper middle income,25,200.0,3.357563338086787e-06,0.34205566839079493,anlamlı kötüleşme
+rofst_1,NER,Low income,25,-204.0,2.1260445515232233e-06,-1.4040622378577887,anlamlı iyileşme
+rofst_1,NGA,Lower middle income,9,-4.0,0.754454177494089,-0.18297945658365827,anlamlı değil
+rofst_1,NIC,Lower middle income,12,2.0,0.9453298708327,0.013116270303726196,anlamlı değil
+rofst_1,NRU,High income,19,-99.0,0.000606734274045089,-0.6813006401062017,anlamlı iyileşme
+rofst_1,NZL,High income,11,47.0,0.0003421570184669144,0.161228895187378,anlamlı kötüleşme
+rofst_1,PAN,High income,25,130.0,0.0025885719761729173,0.41929235082741845,anlamlı kötüleşme
+rofst_1,PHL,Upper middle income,24,-146.0,0.00032235606062095475,-0.2138468850918473,anlamlı iyileşme
+rofst_1,PRI,High income,15,67.0,0.0010901934763789985,0.4610206702819945,anlamlı kötüleşme
+rofst_1,PRT,High income,23,79.0,0.0393970496843573,0.019485455091026685,anlamlı kötüleşme
+rofst_1,PRY,Upper middle income,25,244.0,1.3848034808849445e-08,0.5965422587099445,anlamlı kötüleşme
+rofst_1,RUS,High income,18,-87.0,0.0011240527537039764,-0.36892431122916086,anlamlı iyileşme
+rofst_1,SDN,Low income,9,-22.0,0.028567681801512944,-0.7398505210876376,anlamlı iyileşme
+rofst_1,SEN,Lower middle income,25,-198.0,4.206112753311905e-06,-0.6249536373074647,anlamlı iyileşme
+rofst_1,SGP,High income,8,20.0,0.018741136789596696,0.03352949561934035,anlamlı kötüleşme
+rofst_1,SLV,Upper middle income,15,65.0,0.0015392574185091326,0.45602989196777166,anlamlı kötüleşme
+rofst_1,SMR,High income,20,30.0,0.3467641835161842,0.06602386191183494,anlamlı değil
+rofst_1,SUR,Upper middle income,20,12.0,0.721176307474874,0.04337670562301987,anlamlı değil
+rofst_1,SVN,High income,23,-157.0,3.78821104870566e-05,-0.06364637071436109,anlamlı iyileşme
+rofst_1,SWE,High income,20,60.0,0.05559297481886975,0.011648421224794888,anlamlı değil
+rofst_1,SYR,Low income,19,-7.0,0.8337352412499334,-0.057907491922378485,anlamlı değil
+rofst_1,TCA,High income,25,-86.0,0.0471253041839123,-0.22114907083892427,anlamlı iyileşme
+rofst_1,TGO,Lower middle income,20,-142.0,4.770302451313644e-06,-0.525427575891414,anlamlı iyileşme
+rofst_1,THA,Upper middle income,13,-24.0,0.16055589143580895,-0.2413185241174398,anlamlı değil
+rofst_1,TJK,Lower middle income,18,-13.0,0.6494456692174662,-0.032941659291585434,anlamlı değil
+rofst_1,TLS,Lower middle income,16,-20.0,0.3923143472853552,-0.0550803959668837,anlamlı değil
+rofst_1,TTO,High income,11,1.0,1.0,0.033503121299048824,anlamlı değil
+rofst_1,TUV,Upper middle income,11,-15.0,0.27575784782750934,-0.16718113439359283,anlamlı değil
+rofst_1,UKR,Upper middle income,23,159.0,3.008102090994878e-05,0.47607040405273526,anlamlı kötüleşme
+rofst_1,URY,High income,19,-89.0,0.002078847936935441,-0.13217094284375713,anlamlı iyileşme
+rofst_1,UZB,Lower middle income,19,-77.0,0.007839543040639064,-0.16866668481472918,anlamlı iyileşme
+rofst_1,VCT,Upper middle income,18,-33.0,0.22547929744791595,-0.04220749437808988,anlamlı değil
+rofst_1,VGB,High income,25,118.0,0.006284970056271634,0.5650138349896511,anlamlı kötüleşme
+rofst_1,ZWE,Lower middle income,17,46.0,0.06378663704794149,0.33292386266920215,anlamlı değil
+rofst_2,ABW,High income,10,-19.0,0.10740463633025372,-1.0212349444627762,anlamlı değil
+rofst_2,AND,High income,11,-31.0,0.01951748118217775,-0.6369950294494632,anlamlı iyileşme
+rofst_2,ATG,High income,11,9.0,0.5334165134726944,0.1329036123783252,anlamlı değil
+rofst_2,AUT,High income,23,99.0,0.009647201991964163,0.02103466987609866,anlamlı kötüleşme
+rofst_2,AZE,Upper middle income,19,-15.0,0.6242768461207494,-0.08933496475219993,anlamlı değil
+rofst_2,BDI,Low income,17,88.0,0.0003386851054042897,0.6386010006868574,anlamlı kötüleşme
+rofst_2,BFA,Low income,24,-148.0,0.0002660979627468158,-1.6847168534550363,anlamlı iyileşme
+rofst_2,BLR,Upper middle income,24,32.0,0.44193101201121243,0.02499132017277643,anlamlı değil
+rofst_2,BOL,Lower middle income,25,158.0,0.0002456719267814608,0.4989561709490695,anlamlı kötüleşme
+rofst_2,BRN,High income,20,8.0,0.8203382164336169,0.014369813593454597,anlamlı değil
+rofst_2,BWA,Upper middle income,8,-2.0,0.9015386266571278,-0.008677096487330293,anlamlı değil
+rofst_2,CIV,Lower middle income,12,-38.0,0.011174811327380355,-1.5843611641230346,anlamlı iyileşme
+rofst_2,CMR,Lower middle income,12,46.0,0.0020302944356094072,1.3896005303231886,anlamlı kötüleşme
+rofst_2,CPV,Upper middle income,21,46.0,0.17419048270007742,0.1644617770411047,anlamlı değil
+rofst_2,CUB,Upper middle income,25,198.0,4.206112753311905e-06,0.2560078762944251,anlamlı kötüleşme
+rofst_2,CYM,High income,25,-30.0,0.498219385345291,-0.07276834690384773,anlamlı değil
+rofst_2,CYP,High income,23,-57.0,0.139144174822425,-0.052589997649192796,anlamlı değil
+rofst_2,DEU,High income,23,-73.0,0.057229635732857484,-0.036113535656648536,anlamlı değil
+rofst_2,DMA,Upper middle income,24,38.0,0.35874300337869447,0.02191323834734086,anlamlı değil
+rofst_2,DNK,High income,23,-133.0,0.0004899707526038356,-0.04841499924659733,anlamlı iyileşme
+rofst_2,DOM,Upper middle income,25,12.0,0.7972523796379414,0.03759195515491262,anlamlı değil
+rofst_2,EST,High income,11,-1.0,1.0,-0.006703996658325195,anlamlı değil
+rofst_2,FIN,High income,24,142.0,0.00046978013713470354,0.029571181736313394,anlamlı kötüleşme
+rofst_2,FJI,Upper middle income,24,-172.0,2.219785400962501e-05,-0.3513098699400878,anlamlı iyileşme
+rofst_2,FRA,High income,24,-138.0,0.000678300155617098,-0.14337533103923,anlamlı iyileşme
+rofst_2,FSM,Upper middle income,11,19.0,0.16112494928905186,0.5468714341588216,anlamlı değil
+rofst_2,GEO,Upper middle income,14,-83.0,7.153109903820448e-06,-0.15375611080431284,anlamlı iyileşme
+rofst_2,GIN,Lower middle income,14,-91.0,8.348462070783802e-07,-0.7718005710177951,anlamlı iyileşme
+rofst_2,GMB,Low income,20,-170.0,4.1797434665819426e-08,-1.7683620819509236,anlamlı iyileşme
+rofst_2,HKG,High income,24,-166.0,4.263304740863736e-05,-0.2746627599288245,anlamlı iyileşme
+rofst_2,IND,Lower middle income,7,5.0,0.5480055723613092,0.4406629152854027,anlamlı değil
+rofst_2,IRL,High income,21,-144.0,1.5733546133966972e-05,-0.0845959168907843,anlamlı iyileşme
+rofst_2,IRN,Upper middle income,15,-75.0,0.00025020473635716065,-0.3876748085021955,anlamlı iyileşme
+rofst_2,ISL,High income,24,158.0,9.848625298348744e-05,0.02026438713073734,anlamlı kötüleşme
+rofst_2,ISR,High income,24,-26.0,0.5351853194474852,-0.006656474744280174,anlamlı değil
+rofst_2,JAM,Upper middle income,17,60.0,0.015083622594694812,0.285413698878603,anlamlı kötüleşme
+rofst_2,KAZ,Upper middle income,26,97.0,0.034345754006712845,0.08470090655105637,anlamlı kötüleşme
+rofst_2,KEN,Lower middle income,7,-11.0,0.1331284841960598,-1.4869480609893793,anlamlı değil
+rofst_2,KGZ,Lower middle income,22,-133.0,0.00019755182123078842,-0.20827589147498723,anlamlı iyileşme
+rofst_2,KIR,Lower middle income,11,-19.0,0.16112494928905186,-1.020770201384821,anlamlı değil
+rofst_2,KNA,High income,7,-3.0,0.7638905934705397,-0.20022824123513297,anlamlı değil
+rofst_2,LBN,Lower middle income,19,51.0,0.08024287819033639,0.680762465745066,anlamlı değil
+rofst_2,LKA,Upper middle income,14,-61.0,0.0010209339999705824,-0.4171492689484193,anlamlı iyileşme
+rofst_2,LTU,High income,24,20.0,0.6374381847429542,0.003907166421413426,anlamlı değil
+rofst_2,LUX,High income,23,-141.0,0.00021776418082376404,-0.2762178608349391,anlamlı iyileşme
+rofst_2,LVA,High income,17,78.0,0.0015148043539880496,0.11059691207577474,anlamlı kötüleşme
+rofst_2,MAC,High income,24,-14.0,0.747106327334731,-0.029416043335147152,anlamlı değil
+rofst_2,MAR,Lower middle income,25,-290.0,1.482677638913179e-11,-1.556457684425707,anlamlı iyileşme
+rofst_2,MLI,Low income,10,-11.0,0.37109336952269756,-0.64336417419341,anlamlı değil
+rofst_2,MMR,Lower middle income,13,-76.0,4.747060882293072e-06,-2.11624813079834,anlamlı iyileşme
+rofst_2,MNE,Upper middle income,9,-36.0,0.00026326080270351474,-0.4752039909362792,anlamlı iyileşme
+rofst_2,MNG,Upper middle income,15,-37.0,0.0748246071030847,-0.5063994447436153,anlamlı değil
+rofst_2,MRT,Lower middle income,24,-142.0,0.00046978013713470354,-0.7935062324675739,anlamlı iyileşme
+rofst_2,MYS,Upper middle income,25,166.0,0.00011640806991178375,0.5007968929078845,anlamlı kötüleşme
+rofst_2,NER,Low income,24,-160.0,8.016707191548219e-05,-0.853394314771,anlamlı iyileşme
+rofst_2,NIC,Lower middle income,12,-34.0,0.023642218909198473,-2.3381299343374042,anlamlı iyileşme
+rofst_2,NRU,High income,12,-28.0,0.06410357671243591,-1.1033978299093872,anlamlı değil
+rofst_2,NZL,High income,12,-16.0,0.3036732148994191,-0.058270560370551235,anlamlı değil
+rofst_2,PAN,High income,24,-38.0,0.35874300337869447,-0.18362375042607115,anlamlı değil
+rofst_2,PHL,Upper middle income,24,18.0,0.6732623633112398,0.016196982144809913,anlamlı değil
+rofst_2,PRI,High income,14,61.0,0.0010209339999705824,0.4990027167580346,anlamlı kötüleşme
+rofst_2,PRT,High income,16,34.0,0.1373470969847837,0.01249075612100233,anlamlı değil
+rofst_2,PRY,Upper middle income,24,64.0,0.11812849523841991,0.2105631385682947,anlamlı değil
+rofst_2,RUS,High income,11,-51.0,9.921865932493633e-05,-0.7965065524319263,anlamlı iyileşme
+rofst_2,SEN,Lower middle income,15,-13.0,0.5526151250628484,-0.8460057190339754,anlamlı değil
+rofst_2,SGP,High income,8,2.0,0.9015386266571278,0.030477627590007494,anlamlı değil
+rofst_2,SLV,Upper middle income,20,100.0,0.0013182165315357246,0.5746760527292887,anlamlı kötüleşme
+rofst_2,SMR,High income,13,-16.0,0.36012164775537825,-0.03410698606131547,anlamlı değil
+rofst_2,SUR,Upper middle income,16,6.0,0.8218916912511594,0.07670648927005921,anlamlı değil
+rofst_2,SVN,High income,23,-91.0,0.01745687657638275,-0.05156426770346502,anlamlı iyileşme
+rofst_2,SWE,High income,21,-56.0,0.0967474505928423,-0.029531247913837447,anlamlı değil
+rofst_2,SYR,Low income,19,11.0,0.7264469840368603,0.48026790618896487,anlamlı değil
+rofst_2,TCA,High income,11,-21.0,0.11947098677170075,-1.4314983751294905,anlamlı değil
+rofst_2,TGO,Lower middle income,19,-61.0,0.03580506484519106,-0.6944999694824242,anlamlı iyileşme
+rofst_2,THA,Upper middle income,13,-36.0,0.03273560958832075,-0.35402965598619224,anlamlı iyileşme
+rofst_2,TJK,Lower middle income,12,-58.0,9.281898133684614e-05,-0.7935473124186192,anlamlı iyileşme
+rofst_2,TLS,Lower middle income,13,-52.0,0.001861689378444954,-0.659756471522185,anlamlı iyileşme
+rofst_2,TUV,Upper middle income,11,-21.0,0.11947098677170075,-0.7250843657839864,anlamlı değil
+rofst_2,UKR,Upper middle income,23,89.0,0.020119054734445637,0.4281116078078935,anlamlı kötüleşme
+rofst_2,URY,High income,17,-76.0,0.0020052942771015617,-0.7236823815093378,anlamlı iyileşme
+rofst_2,UZB,Lower middle income,19,-81.0,0.005128563605699572,-0.23225872409434176,anlamlı iyileşme
+rofst_2,VCT,Upper middle income,21,-42.0,0.21568869559132287,-0.09244102174523507,anlamlı değil
+rofst_2,VGB,High income,10,9.0,0.4742743507673295,0.7609120543517598,anlamlı değil
+rofst_2,ZWE,Lower middle income,17,32.0,0.20161232353469571,0.35505614282264897,anlamlı değil
+rofst_3,ABW,High income,10,-3.0,0.8580276569875211,-0.07121601104736311,anlamlı değil
+rofst_3,AFG,Low income,7,1.0,1.0,0.08446502685546697,anlamlı değil
+rofst_3,AND,High income,23,-199.0,1.7018033824822903e-07,-1.1271188735961908,anlamlı iyileşme
+rofst_3,ATG,High income,15,-39.0,0.06003829090957912,-0.23983751978470583,anlamlı değil
+rofst_3,AUT,High income,23,85.0,0.026522235089512375,0.1110450199672154,anlamlı kötüleşme
+rofst_3,AZE,Upper middle income,15,-63.0,0.002153493458012613,-1.2554316106035135,anlamlı iyileşme
+rofst_3,BDI,Low income,17,-2.0,0.9671423309063722,-0.10783062354519105,anlamlı değil
+rofst_3,BEN,Lower middle income,5,6.0,0.22067136191984693,0.782615237765842,anlamlı değil
+rofst_3,BFA,Low income,24,-210.0,2.170368998028144e-07,-1.2990505446958094,anlamlı iyileşme
+rofst_3,BLR,Upper middle income,24,20.0,0.6374381847429542,0.0058043786880942,anlamlı değil
+rofst_3,BOL,Lower middle income,25,8.0,0.8701367570919353,0.028756411870320728,anlamlı değil
+rofst_3,BRN,High income,20,106.0,0.0006576543953178441,0.7395034075025977,anlamlı kötüleşme
+rofst_3,BWA,Upper middle income,8,10.0,0.2655103889538737,0.43056219482996666,anlamlı değil
+rofst_3,CIV,Lower middle income,12,-60.0,5.2149115824402456e-05,-2.407832014365325,anlamlı iyileşme
+rofst_3,CMR,Lower middle income,12,30.0,0.04674494105371118,1.0444416462921913,anlamlı kötüleşme
+rofst_3,CPV,Upper middle income,21,-200.0,1.864553935271804e-09,-1.4525295317215918,anlamlı iyileşme
+rofst_3,CUB,Upper middle income,25,-28.0,0.5283124685330474,-0.07774965709759636,anlamlı değil
+rofst_3,CYM,High income,25,-74.0,0.08821070970409327,-0.3967323257021951,anlamlı değil
+rofst_3,CYP,High income,24,-216.0,9.663171067332565e-08,-0.6122742891311643,anlamlı iyileşme
+rofst_3,DEU,High income,23,119.0,0.0018305274191599448,0.14396858215332006,anlamlı kötüleşme
+rofst_3,DMA,Upper middle income,24,-138.0,0.000678300155617098,-0.46293963704790386,anlamlı iyileşme
+rofst_3,DNK,High income,23,-187.0,8.999357216015819e-07,-0.406671682993571,anlamlı iyileşme
+rofst_3,DOM,Upper middle income,25,-72.0,0.09727654970369656,-0.29686582090754865,anlamlı değil
+rofst_3,EST,High income,11,27.0,0.04296014602842502,0.19333664576212564,anlamlı kötüleşme
+rofst_3,FIN,High income,24,-122.0,0.0026880064370088507,-0.15766574229512897,anlamlı iyileşme
+rofst_3,FJI,Upper middle income,25,-210.0,1.054484505042534e-06,-1.0281925842111252,anlamlı iyileşme
+rofst_3,FRA,High income,24,-212.0,1.6612393344948945e-07,-0.2451065608433315,anlamlı iyileşme
+rofst_3,FSM,Upper middle income,9,6.0,0.6021675277481957,0.22699601109677314,anlamlı değil
+rofst_3,GEO,Upper middle income,25,-168.0,9.608161668703945e-05,-0.36080931100859603,anlamlı iyileşme
+rofst_3,GIN,Lower middle income,14,-61.0,0.0010209339999705824,-0.809431893484933,anlamlı iyileşme
+rofst_3,GMB,Low income,16,-112.0,5.807852704040586e-07,-1.7988736310420466,anlamlı iyileşme
+rofst_3,HKG,High income,24,-204.0,4.771164516269119e-07,-1.7546914303608125,anlamlı iyileşme
+rofst_3,IND,Lower middle income,7,1.0,1.0,0.019469226674142703,anlamlı değil
+rofst_3,IRL,High income,21,-142.0,2.064798948914529e-05,-0.4848306207945853,anlamlı iyileşme
+rofst_3,IRN,Upper middle income,15,-45.0,0.029448104214274153,-0.5497191502497749,anlamlı iyileşme
+rofst_3,ISL,High income,24,-138.0,0.000678300155617098,-0.3740418910980224,anlamlı iyileşme
+rofst_3,ISR,High income,24,-138.0,0.000678300155617098,-0.1343430926402409,anlamlı iyileşme
+rofst_3,JAM,Upper middle income,17,-80.0,0.0011370515147808495,-0.6527878353161907,anlamlı iyileşme
+rofst_3,KAZ,Upper middle income,20,16.0,0.6264962743469109,0.13534125367514116,anlamlı değil
+rofst_3,KEN,Lower middle income,13,-52.0,0.001861689378444954,-0.6622880595901234,anlamlı iyileşme
+rofst_3,KGZ,Lower middle income,22,-1.0,1.0,-0.05389891742369051,anlamlı değil
+rofst_3,KIR,Lower middle income,11,-35.0,0.008123423304273496,-3.753712243393612,anlamlı iyileşme
+rofst_3,KNA,High income,24,-132.0,0.0011565816777279014,-1.3104142345553687,anlamlı iyileşme
+rofst_3,LBN,Lower middle income,19,57.0,0.05009030568337501,0.9788019531944029,anlamlı değil
+rofst_3,LKA,Upper middle income,14,-65.0,0.00045888852872688255,-0.8736419011653336,anlamlı iyileşme
+rofst_3,LTU,High income,24,-46.0,0.2643373325084948,-0.07006554868486183,anlamlı değil
+rofst_3,LUX,High income,23,-201.0,1.2771753483191874e-07,-0.3065447807312003,anlamlı iyileşme
+rofst_3,LVA,High income,17,-14.0,0.5923012814329899,-0.024719369772708846,anlamlı değil
+rofst_3,MAC,High income,24,-74.0,0.07018398549149235,-0.20209195816186942,anlamlı değil
+rofst_3,MAR,Lower middle income,20,-180.0,6.340237659907523e-09,-1.8075208785041452,anlamlı iyileşme
+rofst_3,MLI,Low income,11,-19.0,0.16112494928905186,-0.587335101678147,anlamlı değil
+rofst_3,MMR,Lower middle income,19,-149.0,2.2444005608029137e-07,-0.7994346618652379,anlamlı iyileşme
+rofst_3,MNE,Upper middle income,8,-14.0,0.10776229039192149,-0.2876825332641566,anlamlı değil
+rofst_3,MNG,Upper middle income,13,-64.0,0.00012126237486762811,-1.6057215587337872,anlamlı iyileşme
+rofst_3,MRT,Lower middle income,24,-76.0,0.06283881974106821,-0.5223604155727135,anlamlı değil
+rofst_3,MYS,Upper middle income,25,104.0,0.01614762329981641,0.35004944672909666,anlamlı kötüleşme
+rofst_3,NER,Low income,24,-196.0,1.3190720149417167e-06,-0.4365300124447953,anlamlı iyileşme
+rofst_3,NIC,Lower middle income,12,-56.0,0.00016227556647604302,-1.3430017471313445,anlamlı iyileşme
+rofst_3,NRU,High income,14,-39.0,0.03749749081571984,-2.9810704787572218,anlamlı iyileşme
+rofst_3,NZL,High income,6,7.0,0.2596563563704499,0.23289012908935414,anlamlı değil
+rofst_3,PAN,High income,24,-166.0,4.263304740863736e-05,-0.5355387586187843,anlamlı iyileşme
+rofst_3,PHL,Upper middle income,24,-208.0,2.828779144015751e-07,-0.6672115873679345,anlamlı iyileşme
+rofst_3,PRI,High income,14,17.0,0.38107448160929436,0.383550834655761,anlamlı değil
+rofst_3,PRT,High income,12,-36.0,0.016393316888809052,-0.1471075013279915,anlamlı iyileşme
+rofst_3,PRY,Upper middle income,24,-176.0,1.4198394305830663e-05,-0.5776399863618367,anlamlı iyileşme
+rofst_3,RUS,High income,9,26.0,0.009149147579593753,3.8812788444516473,anlamlı kötüleşme
+rofst_3,SEN,Lower middle income,15,-23.0,0.2762784158080178,-0.6968205414313738,anlamlı değil
+rofst_3,SGP,High income,8,16.0,0.0634865305607675,0.24544841235161874,anlamlı değil
+rofst_3,SLV,Upper middle income,25,-6.0,0.9070384808036948,-0.01045455184637516,anlamlı değil
+rofst_3,SMR,High income,13,22.0,0.2001281176786024,0.1939456686132665,anlamlı değil
+rofst_3,SUR,Upper middle income,16,6.0,0.8218916912511594,0.1517414337364195,anlamlı değil
+rofst_3,SVN,High income,23,-187.0,8.999357216015819e-07,-0.1992557048797606,anlamlı iyileşme
+rofst_3,SWE,High income,21,-94.0,0.004980167993106352,-0.07718725715364724,anlamlı iyileşme
+rofst_3,SYR,Low income,19,-7.0,0.8337352412499334,-0.04792473532936854,anlamlı değil
+rofst_3,TCA,High income,12,-28.0,0.06410357671243591,-1.7102809674732935,anlamlı değil
+rofst_3,TGO,Lower middle income,12,-38.0,0.011174811327380355,-0.8113402352089796,anlamlı iyileşme
+rofst_3,THA,Upper middle income,20,-88.0,0.004762813070926806,-1.4727517170040714,anlamlı iyileşme
+rofst_3,TJK,Lower middle income,12,-44.0,0.0031919663535487732,-1.5693330916147392,anlamlı iyileşme
+rofst_3,TLS,Lower middle income,13,-54.0,0.0012229573327570715,-0.9081629241991939,anlamlı iyileşme
+rofst_3,TTO,High income,6,-7.0,0.2596563563704499,-0.1280418634414675,anlamlı değil
+rofst_3,TUV,Upper middle income,11,-19.0,0.16112494928905186,-1.3591023332932428,anlamlı değil
+rofst_3,UKR,Upper middle income,24,90.0,0.027272736557864382,0.4517257388652799,anlamlı kötüleşme
+rofst_3,URY,High income,17,-100.0,4.541106727400895e-05,-0.8592790080015942,anlamlı iyileşme
+rofst_3,UZB,Lower middle income,16,-88.0,8.96730039833285e-05,-1.3176387287924063,anlamlı iyileşme
+rofst_3,VCT,Upper middle income,25,-192.0,8.165466683142799e-06,-1.2549461139228961,anlamlı iyileşme
+rofst_3,VGB,High income,11,21.0,0.11947098677170075,0.41606401562823025,anlamlı değil
+rofst_3,ZWE,Lower middle income,17,-26.0,0.3030965324675493,-0.31440062723102047,anlamlı değil
+cr_1,AUT,High income,16,-46.0,0.04276342583319385,-0.033727272727273834,anlamlı kötüleşme
+cr_1,BEN,Lower middle income,9,-2.0,0.9169652366288644,-0.2097858428955085,anlamlı değil
+cr_1,BOL,Lower middle income,23,222.0,5.132223902996973e-09,0.6800000000000012,anlamlı iyileşme
+cr_1,CIV,Lower middle income,5,10.0,0.02748633611151033,1.5005505916050503,anlamlı iyileşme
+cr_1,CMR,Lower middle income,7,13.0,0.07150541644487446,0.5673859252929674,anlamlı değil
+cr_1,CYP,High income,14,-6.0,0.7839804537823797,-0.012500000000002842,anlamlı değil
+cr_1,DNK,High income,16,-51.0,0.02384991207235146,-0.0404999999999998,anlamlı kötüleşme
+cr_1,DOM,Upper middle income,25,257.0,2.224494107158879e-09,0.8023809523809653,anlamlı iyileşme
+cr_1,EST,High income,16,72.0,0.0013905824276538184,0.09214015151515234,anlamlı iyileşme
+cr_1,FIN,High income,16,-30.0,0.1907689787239336,-0.007888888888888425,anlamlı değil
+cr_1,FRA,High income,16,-1.0,1.0,-0.0005000000000009664,anlamlı değil
+cr_1,GMB,Low income,7,13.0,0.07150541644487446,0.5277118682861328,anlamlı değil
+cr_1,HTI,Lower middle income,5,10.0,0.02748633611151033,1.199368015577813,anlamlı iyileşme
+cr_1,IND,Lower middle income,5,10.0,0.02748633611151033,1.286361814226423,anlamlı iyileşme
+cr_1,ISR,High income,5,0.0,1.0,0.0,anlamlı değil
+cr_1,JAM,Upper middle income,5,6.0,0.22067136191984693,0.011921471988453317,anlamlı değil
+cr_1,KEN,Lower middle income,10,23.0,0.04909798160926558,1.1527732467651368,anlamlı iyileşme
+cr_1,KGZ,Lower middle income,5,-6.0,0.22067136191984693,-0.012352856722744544,anlamlı değil
+cr_1,LTU,High income,16,26.0,0.259382669297356,0.006750000000000256,anlamlı değil
+cr_1,LVA,High income,16,57.0,0.011608729625600868,0.05693181818181853,anlamlı iyileşme
+cr_1,MLI,Low income,9,30.0,0.0024990288576112567,1.3529859987894697,anlamlı iyileşme
+cr_1,MNG,Upper middle income,6,11.0,0.060289173990602095,0.3156327056884791,anlamlı değil
+cr_1,NER,Low income,5,8.0,0.0864107329737,1.0047463330355555,anlamlı değil
+cr_1,NGA,Lower middle income,10,31.0,0.007290358091535638,0.8003340827094176,anlamlı iyileşme
+cr_1,PAN,High income,22,179.0,4.976091463309561e-07,0.3285714285714282,anlamlı iyileşme
+cr_1,PHL,Upper middle income,7,19.0,0.006863794985449044,0.5439999999999998,anlamlı iyileşme
+cr_1,PRY,Upper middle income,24,263.0,7.991857770906556e-11,0.7267857142857147,anlamlı iyileşme
+cr_1,RUS,High income,6,-6.0,0.33888782585366817,-0.030000000000001137,anlamlı değil
+cr_1,SEN,Lower middle income,11,31.0,0.01951748118217775,0.8647826219641641,anlamlı iyileşme
+cr_1,SLV,Upper middle income,22,209.0,4.486744023251975e-09,0.9250000000000025,anlamlı iyileşme
+cr_1,SUR,Upper middle income,5,10.0,0.02748633611151033,1.1575724241468626,anlamlı iyileşme
+cr_1,SVN,High income,16,16.0,0.49946120310401465,0.008214285714285553,anlamlı değil
+cr_1,SWE,High income,16,-87.0,0.0001062458450555557,-0.10250000000000152,anlamlı kötüleşme
+cr_1,TGO,Lower middle income,6,11.0,0.060289173990602095,1.6407491094415838,anlamlı değil
+cr_1,THA,Upper middle income,6,15.0,0.008534920414227074,0.08310953776041193,anlamlı iyileşme
+cr_1,TJK,Lower middle income,5,10.0,0.02748633611151033,0.10375796231356327,anlamlı iyileşme
+cr_1,UGA,Low income,6,1.0,1.0,0.11436462402343718,anlamlı değil
+cr_1,URY,High income,22,136.0,0.00013600349511994444,0.10000000000000142,anlamlı iyileşme
+cr_1,ZWE,Lower middle income,7,7.0,0.36752073824214304,0.18281936645507812,anlamlı değil
+cr_2,AUT,High income,16,-46.0,0.04276342583319385,-0.06745454545454482,anlamlı kötüleşme
+cr_2,BEN,Lower middle income,9,8.0,0.46551216987418653,0.30172946636493364,anlamlı değil
+cr_2,BOL,Lower middle income,23,228.0,2.006677759376004e-09,0.8999999999999915,anlamlı iyileşme
+cr_2,CIV,Lower middle income,5,10.0,0.02748633611151033,0.8958914756774905,anlamlı iyileşme
+cr_2,CMR,Lower middle income,7,17.0,0.016260936780450295,1.4626525243123367,anlamlı iyileşme
+cr_2,CYP,High income,16,-29.0,0.20698114280288005,-0.08499999999999903,anlamlı değil
+cr_2,DEU,High income,16,-44.0,0.052871592614987556,-0.13395833333333468,anlamlı değil
+cr_2,DNK,High income,16,-51.0,0.02384991207235146,-0.08100000000000031,anlamlı kötüleşme
+cr_2,DOM,Upper middle income,25,242.0,1.8173359982323014e-08,1.0390176391601584,anlamlı iyileşme
+cr_2,EST,High income,16,72.0,0.0013905824276538184,0.1842803030303028,anlamlı iyileşme
+cr_2,FIN,High income,16,-30.0,0.1907689787239336,-0.01577777777777764,anlamlı değil
+cr_2,FRA,High income,16,-1.0,1.0,-0.0010000000000005115,anlamlı değil
+cr_2,GEO,Upper middle income,6,5.0,0.4523703606773608,0.17565786508413558,anlamlı değil
+cr_2,GMB,Low income,7,15.0,0.035498131320662506,0.643852233886717,anlamlı iyileşme
+cr_2,HTI,Lower middle income,5,10.0,0.02748633611151033,0.6383289873210429,anlamlı iyileşme
+cr_2,IND,Lower middle income,5,10.0,0.02748633611151033,2.008357359498411,anlamlı iyileşme
+cr_2,JAM,Upper middle income,5,2.0,0.8064959405073401,0.09248563857305647,anlamlı değil
+cr_2,KAZ,Upper middle income,5,-2.0,0.8064959405073401,-0.017904884794840686,anlamlı değil
+cr_2,KEN,Lower middle income,10,39.0,0.0006767641801210457,1.8643763296944758,anlamlı iyileşme
+cr_2,LTU,High income,16,26.0,0.259382669297356,0.013499999999996248,anlamlı değil
+cr_2,LUX,High income,16,8.0,0.7526419827681854,0.03312500000000007,anlamlı değil
+cr_2,LVA,High income,16,57.0,0.011608729625600868,0.11386363636363706,anlamlı iyileşme
+cr_2,MLI,Low income,8,18.0,0.035447892552460766,0.9288862566514449,anlamlı iyileşme
+cr_2,MNG,Upper middle income,10,39.0,0.0006767641801210457,1.0124117533365886,anlamlı iyileşme
+cr_2,NER,Low income,5,10.0,0.02748633611151033,0.402326063676314,anlamlı iyileşme
+cr_2,NGA,Lower middle income,10,31.0,0.007290358091535638,1.3609369718111468,anlamlı iyileşme
+cr_2,PAN,High income,22,208.0,5.242267736424579e-09,1.130769230769231,anlamlı iyileşme
+cr_2,PHL,Upper middle income,7,21.0,0.0026666817936140935,0.8698789423162286,anlamlı iyileşme
+cr_2,PRT,High income,16,116.0,2.247711926043374e-07,1.1662499999999998,anlamlı iyileşme
+cr_2,PRY,Upper middle income,24,259.0,1.538522008732141e-10,1.3620087178548166,anlamlı iyileşme
+cr_2,RUS,High income,6,5.0,0.36707002409867473,0.0,anlamlı değil
+cr_2,SEN,Lower middle income,11,49.0,0.00018638080576320598,0.9496413639613556,anlamlı iyileşme
+cr_2,SLV,Upper middle income,22,213.0,2.2594764881881266e-09,1.1150000000000002,anlamlı iyileşme
+cr_2,SUR,Upper middle income,5,10.0,0.02748633611151033,1.722890436172485,anlamlı iyileşme
+cr_2,SVN,High income,16,16.0,0.49946120310401465,0.016428571428572524,anlamlı değil
+cr_2,SWE,High income,16,-87.0,0.0001062458450555557,-0.20500000000000462,anlamlı kötüleşme
+cr_2,TGO,Lower middle income,6,9.0,0.13285495573105377,1.6349041054465554,anlamlı değil
+cr_2,THA,Upper middle income,6,11.0,0.060289173990602095,0.5570683479309073,anlamlı değil
+cr_2,TJK,Lower middle income,5,10.0,0.02748633611151033,0.8023780839073478,anlamlı iyileşme
+cr_2,UGA,Low income,6,11.0,0.060289173990602095,0.6250278472900384,anlamlı değil
+cr_2,URY,High income,22,94.0,0.008704405147753905,0.7999999999999972,anlamlı iyileşme
+cr_2,ZWE,Lower middle income,6,8.0,0.1805996164939242,0.7772801717122396,anlamlı değil
+cr_3,AUT,High income,16,50.0,0.027376765789661632,0.20333333333333314,anlamlı iyileşme
+cr_3,BEN,Lower middle income,9,14.0,0.17530808080827354,0.2014840291096615,anlamlı değil
+cr_3,BFA,Low income,5,6.0,0.22067136191984693,0.6382209535629028,anlamlı değil
+cr_3,BOL,Lower middle income,22,208.0,5.242267736424579e-09,1.6400000000000001,anlamlı iyileşme
+cr_3,CIV,Lower middle income,5,10.0,0.02748633611151033,0.6903225612640382,anlamlı iyileşme
+cr_3,CMR,Lower middle income,7,13.0,0.07150541644487446,0.8391019344329831,anlamlı değil
+cr_3,CYP,High income,16,68.0,0.002557039376951661,0.6492727272727278,anlamlı iyileşme
+cr_3,DEU,High income,16,46.0,0.04276342583319385,0.20863636363636767,anlamlı iyileşme
+cr_3,DNK,High income,16,70.0,0.0018928194858824725,0.42333333333333323,anlamlı iyileşme
+cr_3,DOM,Upper middle income,25,259.0,1.667978549534789e-09,1.151315789473685,anlamlı iyileşme
+cr_3,EST,High income,16,7.0,0.7868453832008203,0.008857142857142515,anlamlı değil
+cr_3,FIN,High income,16,38.0,0.0957466564738153,0.1544230769230766,anlamlı değil
+cr_3,FRA,High income,16,92.0,4.184502861568614e-05,0.5508333333333308,anlamlı iyileşme
+cr_3,GEO,Upper middle income,6,3.0,0.7071142312899612,0.28812999725341726,anlamlı değil
+cr_3,GMB,Low income,7,17.0,0.016260936780450295,0.5710305606617647,anlamlı iyileşme
+cr_3,HTI,Lower middle income,5,8.0,0.0864107329737,0.6096381357337248,anlamlı değil
+cr_3,IND,Lower middle income,5,10.0,0.02748633611151033,1.9854987512316025,anlamlı iyileşme
+cr_3,JAM,Upper middle income,5,4.0,0.4624327264504764,0.31207941228693215,anlamlı değil
+cr_3,KAZ,Upper middle income,5,6.0,0.22067136191984693,0.2790971087594317,anlamlı değil
+cr_3,KEN,Lower middle income,10,37.0,0.0012821837418053048,1.6819507217407228,anlamlı iyileşme
+cr_3,KGZ,Lower middle income,5,6.0,0.22067136191984693,0.3679366018257889,anlamlı değil
+cr_3,LTU,High income,16,64.0,0.0045622611532226045,0.36083333333333634,anlamlı iyileşme
+cr_3,LUX,High income,16,26.0,0.26035056965599135,0.20557142857142613,anlamlı değil
+cr_3,LVA,High income,16,82.0,0.00026550178003570374,0.674571428571427,anlamlı iyileşme
+cr_3,MLI,Low income,8,22.0,0.009374768459434876,0.5269489916165662,anlamlı iyileşme
+cr_3,MNG,Upper middle income,10,41.0,0.0003466193511346668,1.8798159484863284,anlamlı iyileşme
+cr_3,NER,Low income,5,8.0,0.0864107329737,0.12095458308855692,anlamlı değil
+cr_3,NGA,Lower middle income,10,33.0,0.004207551285491748,0.8684516906738281,anlamlı iyileşme
+cr_3,PAN,High income,22,220.0,6.499967863843555e-10,1.0722222222222224,anlamlı iyileşme
+cr_3,PHL,Upper middle income,7,17.0,0.016260936780450295,0.598944091796875,anlamlı iyileşme
+cr_3,PRT,High income,16,120.0,8.429759866313639e-08,2.6620779220779234,anlamlı iyileşme
+cr_3,PRY,Upper middle income,24,247.0,1.0360108899156634e-09,1.4946121034168072,anlamlı iyileşme
+cr_3,RUS,High income,6,-4.0,0.5660902618168498,-0.07500000000000284,anlamlı değil
+cr_3,SEN,Lower middle income,11,41.0,0.0018457213176962682,0.5142309665679932,anlamlı iyileşme
+cr_3,SLV,Upper middle income,22,197.0,3.2613507965899835e-08,1.0857142857142854,anlamlı iyileşme
+cr_3,SUR,Upper middle income,5,8.0,0.0864107329737,1.0619032107266508,anlamlı değil
+cr_3,SVN,High income,16,62.0,0.006025811357466711,0.19264285714285764,anlamlı iyileşme
+cr_3,SWE,High income,16,-44.0,0.052871592614987556,-0.20687500000000458,anlamlı değil
+cr_3,TGO,Lower middle income,6,15.0,0.008534920414227074,1.3037035994096235,anlamlı iyileşme
+cr_3,THA,Upper middle income,6,9.0,0.13285495573105377,1.5477142333984375,anlamlı değil
+cr_3,UGA,Low income,6,3.0,0.7071142312899612,0.31346015930175675,anlamlı değil
+cr_3,URY,High income,22,115.0,0.0013064279032353704,0.6124999999999998,anlamlı iyileşme
+cr_3,ZWE,Lower middle income,7,7.0,0.36752073824214304,0.31873250007629483,anlamlı değil
+ger_tertiary,ABW,High income,18,-9.0,0.7618733947779845,-0.27821162682171435,anlamlı değil
+ger_tertiary,AFG,Low income,18,147.0,3.1996740145067576e-08,0.6040822399987115,anlamlı iyileşme
+ger_tertiary,AND,High income,23,227.0,2.3905885135709766e-09,0.5226474328175292,anlamlı iyileşme
+ger_tertiary,AUT,High income,18,145.0,4.9141537256370614e-08,1.5100975036621094,anlamlı iyileşme
+ger_tertiary,AZE,Upper middle income,19,153.0,1.0502546640544624e-07,1.4699583844313266,anlamlı iyileşme
+ger_tertiary,BDI,Low income,26,303.0,2.8033298602900664e-11,0.2131916046142578,anlamlı iyileşme
+ger_tertiary,BEN,Lower middle income,23,115.0,0.0026056725389042995,0.3907069683074954,anlamlı iyileşme
+ger_tertiary,BFA,Low income,24,274.0,1.2736409837404983e-11,0.34782500859739457,anlamlı iyileşme
+ger_tertiary,BLR,Upper middle income,25,118.0,0.006284970056271634,1.227017412813489,anlamlı iyileşme
+ger_tertiary,BMU,High income,18,-105.0,8.172619887116114e-05,-1.1865604400634766,anlamlı kötüleşme
+ger_tertiary,BRN,High income,24,214.0,1.2685114910293045e-07,0.8907079209316259,anlamlı iyileşme
+ger_tertiary,BWA,Upper middle income,25,152.0,0.00042093182771781794,0.6592221059245846,anlamlı iyileşme
+ger_tertiary,CAF,Low income,13,24.0,0.16055589143580895,0.0917816463519226,anlamlı değil
+ger_tertiary,CIV,Lower middle income,18,115.0,1.5740813594791176e-05,0.36041537772036847,anlamlı iyileşme
+ger_tertiary,CMR,Lower middle income,25,244.0,1.3848034808849445e-08,0.5749939110756508,anlamlı iyileşme
+ger_tertiary,COG,Lower middle income,14,75.0,5.097264827169426e-05,0.4699648380279541,anlamlı iyileşme
+ger_tertiary,CPV,Upper middle income,19,165.0,9.600847427373467e-09,1.4478797912597647,anlamlı iyileşme
+ger_tertiary,CUB,Upper middle income,25,16.0,0.7260951618325295,0.33063349286113874,anlamlı değil
+ger_tertiary,CYM,High income,9,4.0,0.754454177494089,0.08916060129801537,anlamlı değil
+ger_tertiary,CYP,High income,24,256.0,2.5303133033490654e-10,4.138240498017501,anlamlı iyileşme
+ger_tertiary,DEU,High income,12,58.0,9.281898133684614e-05,1.4851311577690964,anlamlı iyileşme
+ger_tertiary,DNK,High income,24,166.0,4.263304740863736e-05,0.6162110056195931,anlamlı iyileşme
+ger_tertiary,DOM,Upper middle income,14,43.0,0.02148873911967739,0.9268668571264463,anlamlı iyileşme
+ger_tertiary,EST,High income,24,100.0,0.0140635567083528,0.4028106689453125,anlamlı iyileşme
+ger_tertiary,FIN,High income,24,130.0,0.0013753825612259722,0.6063432693481445,anlamlı iyileşme
+ger_tertiary,FJI,Upper middle income,14,21.0,0.2735614117247491,2.3074714525898727,anlamlı değil
+ger_tertiary,FRA,High income,24,248.0,8.972743100195888e-10,1.0343961715698242,anlamlı iyileşme
+ger_tertiary,GEO,Upper middle income,26,193.0,2.3164533522206276e-05,2.0097051100297403,anlamlı iyileşme
+ger_tertiary,GIN,Lower middle income,11,47.0,0.0003421570184669144,0.7573099136352539,anlamlı iyileşme
+ger_tertiary,GMB,Low income,5,6.0,0.22067136191984693,0.43312977781194173,anlamlı değil
+ger_tertiary,HKG,High income,22,229.0,1.2833803354861365e-10,3.661928532997619,anlamlı iyileşme
+ger_tertiary,IND,Lower middle income,26,321.0,1.7472830264518536e-12,1.111721412668682,anlamlı iyileşme
+ger_tertiary,IRL,High income,22,173.0,1.2343413819168798e-06,1.4197374979654949,anlamlı iyileşme
+ger_tertiary,IRN,Upper middle income,23,183.0,1.5343962648320592e-06,2.523839363685021,anlamlı iyileşme
+ger_tertiary,ISL,High income,24,138.0,0.000678300155617098,1.0211505889892507,anlamlı iyileşme
+ger_tertiary,ISR,High income,24,56.0,0.1724913614849527,0.14891009771523306,anlamlı değil
+ger_tertiary,JAM,Upper middle income,16,100.0,8.30258298026931e-06,0.8460804983793835,anlamlı iyileşme
+ger_tertiary,KAZ,Upper middle income,21,68.0,0.04305317275360802,0.38938287942616195,anlamlı iyileşme
+ger_tertiary,KEN,Lower middle income,20,122.0,8.64569041331047e-05,0.31805340845887153,anlamlı iyileşme
+ger_tertiary,KGZ,Lower middle income,26,189.0,3.41580488454111e-05,0.5933809147086606,anlamlı iyileşme
+ger_tertiary,LBN,Lower middle income,24,230.0,1.3453081237728481e-08,1.1442097852555055,anlamlı iyileşme
+ger_tertiary,LKA,Upper middle income,14,71.0,0.0001270322170988567,0.4591795374539312,anlamlı iyileşme
+ger_tertiary,LTU,High income,24,16.0,0.7098436764690532,0.08056306838989258,anlamlı değil
+ger_tertiary,LUX,High income,17,106.0,1.5237562264529259e-05,0.47645845538691467,anlamlı iyileşme
+ger_tertiary,LVA,High income,24,128.0,0.0016318152580183747,1.0482833862304672,anlamlı iyileşme
+ger_tertiary,MAC,High income,24,176.0,1.4198394305830663e-05,2.6912959726795256,anlamlı iyileşme
+ger_tertiary,MAR,Lower middle income,25,296.0,5.590401626363385e-12,1.8650792854189255,anlamlı iyileşme
+ger_tertiary,MLI,Low income,11,33.0,0.012731364269923499,0.26843777612893893,anlamlı iyileşme
+ger_tertiary,MMR,Lower middle income,8,24.0,0.004434008303100652,0.8184475898742676,anlamlı iyileşme
+ger_tertiary,MNE,Upper middle income,24,148.0,0.0002660979627468158,2.003581318102385,anlamlı iyileşme
+ger_tertiary,MNG,Upper middle income,25,260.0,1.4580484195316395e-09,1.7390264175565,anlamlı iyileşme
+ger_tertiary,MRT,Lower middle income,20,148.0,1.8485820360037952e-06,0.16505382690812712,anlamlı iyileşme
+ger_tertiary,MYS,Upper middle income,25,188.0,1.2574637393023035e-05,0.6643195623322287,anlamlı iyileşme
+ger_tertiary,NER,Low income,17,128.0,1.6817304299410084e-07,0.22501590356687343,anlamlı iyileşme
+ger_tertiary,NGA,Lower middle income,5,2.0,0.8064959405073401,0.0444814870574661,anlamlı değil
+ger_tertiary,NZL,High income,12,-34.0,0.023642218909198473,-0.4658021926879895,anlamlı kötüleşme
+ger_tertiary,PAN,High income,24,192.0,2.1622043797696825e-06,0.34022893819785205,anlamlı iyileşme
+ger_tertiary,PHL,Upper middle income,24,170.0,2.7657414247141838e-05,0.5464420067611933,anlamlı iyileşme
+ger_tertiary,PRI,High income,17,24.0,0.34341948718274173,0.6300019640972482,anlamlı değil
+ger_tertiary,PRT,High income,9,36.0,0.00026326080270351474,1.9786731402079263,anlamlı iyileşme
+ger_tertiary,PRY,Upper middle income,11,47.0,0.0003421570184669144,2.0233567555745435,anlamlı iyileşme
+ger_tertiary,RUS,High income,25,102.0,0.018331574960998975,0.9096647846794629,anlamlı iyileşme
+ger_tertiary,SDN,Low income,16,106.0,2.2745300146260766e-06,0.6070259014765418,anlamlı iyileşme
+ger_tertiary,SEN,Lower middle income,21,200.0,1.864553935271804e-09,0.5477924507368681,anlamlı iyileşme
+ger_tertiary,SGP,High income,14,7.0,0.7425568219265776,0.10890912075128156,anlamlı değil
+ger_tertiary,SLV,Upper middle income,25,268.0,4.4954242764096247e-10,0.5385684755113385,anlamlı iyileşme
+ger_tertiary,SMR,High income,13,-32.0,0.058587575310488894,-0.6359613238899533,anlamlı değil
+ger_tertiary,SUR,Upper middle income,7,-15.0,0.035498131320662506,-0.31177882609253543,anlamlı kötüleşme
+ger_tertiary,SVN,High income,23,7.0,0.8740921801633091,0.06584975298713236,anlamlı değil
+ger_tertiary,SWE,High income,24,26.0,0.5351853194474852,0.16543288457961275,anlamlı değil
+ger_tertiary,SXM,High income,12,8.0,0.6312218204782533,0.03898763045348941,anlamlı değil
+ger_tertiary,SYR,Low income,15,99.0,1.23622000394849e-06,1.977633158365883,anlamlı iyileşme
+ger_tertiary,TCA,High income,16,96.0,1.8931051599046388e-05,1.2415699540533738,anlamlı iyileşme
+ger_tertiary,TGO,Lower middle income,15,99.0,1.23622000394849e-06,0.6311105686590738,anlamlı iyileşme
+ger_tertiary,THA,Upper middle income,26,71.0,0.12285296541157717,0.19650332573664522,anlamlı değil
+ger_tertiary,TJK,Lower middle income,25,268.0,4.4954242764096247e-10,0.8664323418812918,anlamlı iyileşme
+ger_tertiary,TKM,Upper middle income,11,55.0,2.6236149394587054e-05,1.3424098790390793,anlamlı iyileşme
+ger_tertiary,TTO,High income,6,15.0,0.008534920414227074,0.9820566177368164,anlamlı iyileşme
+ger_tertiary,UGA,Low income,15,75.0,0.00025020473635716065,0.09232020378112837,anlamlı iyileşme
+ger_tertiary,UKR,Upper middle income,25,162.0,0.00016981157303570072,1.1263477514893823,anlamlı iyileşme
+ger_tertiary,URY,High income,24,260.0,1.324425525901171e-10,1.5467373059620528,anlamlı iyileşme
+ger_tertiary,UZB,Lower middle income,26,57.0,0.2170811376500349,0.17363254296311537,anlamlı değil
+ger_tertiary,VCT,Upper middle income,13,68.0,4.358673270373748e-05,1.8515518512530929,anlamlı iyileşme
+ger_tertiary,VGB,High income,20,-70.0,0.025178332802859943,-1.2898289734943384,anlamlı kötüleşme
+ger_tertiary,ZWE,Lower middle income,7,17.0,0.016260936780450295,0.16545462942669342,anlamlı iyileşme

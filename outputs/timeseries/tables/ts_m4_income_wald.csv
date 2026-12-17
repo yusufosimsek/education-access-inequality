@@ -1,0 +1,8 @@
+family,variable,label,n_obs,n_countries,wald_chi2,df,p_raw,model,optimizer,converged,p_holm,decision
+TS-C,rofst_1,"Okul dışı, ilkokul",1807,98,13.423742205904507,3,0.003804349243309593,"M4 GEE, t × gelir grubu",,True,0.022826095459857556,eğilim gelir gruplarına göre farklı
+TS-C,rofst_2,"Okul dışı, ortaokul",1510,94,10.033735402708865,3,0.01828153813493053,"M4 GEE, t × gelir grubu",,True,0.09140769067465264,gelir grupları arasında eğilim farkı yok
+TS-C,rofst_3,"Okul dışı, lise",1561,96,0.7005995919845881,3,0.8730629099050419,"M4 GEE, t × gelir grubu",,True,0.9551705820309924,gelir grupları arasında eğilim farkı yok
+TS-C,cr_1,"Tamamlama, ilkokul",557,77,15.35054947199831,3,0.0015403121508171741,"M4 GEE, t × gelir grubu",,True,0.01078218505572022,eğilim gelir gruplarına göre farklı
+TS-C,cr_2,"Tamamlama, ortaokul",600,77,4.218736931270208,3,0.2387926455077481,"M4 GEE, t × gelir grubu",,True,0.9551705820309924,gelir grupları arasında eğilim farkı yok
+TS-C,cr_3,"Tamamlama, lise",601,81,3.9347274338263767,3,0.26859919619430606,"M4 GEE, t × gelir grubu",,True,0.9551705820309924,gelir grupları arasında eğilim farkı yok
+TS-C,ger_tertiary,Yükseköğretim brüt okullaşma,1647,97,3.5971484376705014,3,0.30837914648914905,"M4 karma model, t × gelir grubu",lbfgs,True,0.9551705820309924,gelir grupları arasında eğilim farkı yok
