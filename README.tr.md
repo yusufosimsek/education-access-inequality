@@ -4,15 +4,15 @@
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
 ![Data](https://img.shields.io/badge/veri-UNESCO%20UIS%20%7C%20Dünya%20Bankası%20%7C%20OECD%20PISA-0072BC)
-![Stage](https://img.shields.io/badge/aşama-2%20%2F%204-yellow)
+![Stage](https://img.shields.io/badge/aşama-3%20%2F%204-yellow)
 ![License](https://img.shields.io/badge/lisans-MIT-green)
 
 *[English version: README.md](README.md)*
 
 2000'den bu yana 217 ülkede eğitime erişimin, eşitsizliğin ve öğrenmenin nasıl değiştiğini inceleyen uçtan uca bir veri analizi. Türkiye için ayrı bir modül içerir. UNESCO'nun resmî SDG 4 verisine, Dünya Bankası göstergelerine ve OECD PISA verisine dayanır.
 
-> **Durum:** Dört aşamanın ilk ikisi tamamlandı (tanımlayıcı analiz; iki değişkenli keşifsel testler). Sırada zaman serisi çıkarımları ve hipotez testleri var (bkz. [Yol haritası](#yol-haritası)).
-> Aşağıdaki bulgular **betimsel** ya da **keşifseldir**; önceden kaydedilen hipotezler ayrılmış bir ülke kümesinde test edilecektir.
+> **Durum:** Dört aşamanın ilk üçü tamamlandı (tanımlayıcı analiz; iki değişkenli keşifsel testler; doğrulayıcı zaman serisi testleri). Sırada eşitsizlik ve öğrenmeye ilişkin hipotez testleri var (bkz. [Yol haritası](#yol-haritası)).
+> 3. aşamanın bulguları ayrılmış bir ülke kümesinde **doğrulanmıştır**; diğer bulgular **betimsel** ya da **keşifseldir**.
 
 ---
 
@@ -74,6 +74,14 @@ Erişim genişlerken ortaokul düzeyinde asgari okuma yeterliliğine ulaşan ö�
 
 Tüm sonuçlar: [2. aşama raporu](reports/02_bivariate_report.tr.md).
 
+### Ayrılmış ülkelerde doğrulananlar (3. aşama)
+
+- **Erişim artıyor, ama ilerleme 2015'ten beri yavaşladı.** 2000–2025 döneminde yedi erişim göstergesinin altısı iyileşti (tamamlama oranları yılda +0,6 ile +0,9 puan). 2015 sonrasında ilkokul tamamlamadaki artış ve ortaöğretimde okul dışı kalma oranlarındaki düşüş neredeyse durdu; hızlanan gösterge yok.
+- **Gelir grupları yalnızca ilkokulda farklı hızda ilerliyor;** bu kademede yüksek gelirli ülkeler tavana ulaştı. Üst kademelerde tüm gruplar benzer hızda ilerliyor ve seviye farkları sürüyor.
+- **Türkiye lise ve yükseköğretimde grubunu geride bırakıyor:** lisede okul dışı kalma oranı üst-orta gelir ortalamasının yaklaşık dört katı hızla düştü, yükseköğretim okullaşması yaklaşık beş katı hızla arttı.
+
+Tüm sonuçlar: [3. aşama raporu](reports/03_timeseries_report.tr.md).
+
 ## Çıkarımlar (ön değerlendirme)
 
 - **Sınır liseye taşındı.** Yalnızca ilkokulu hedefleyen eşitlik politikaları büyük ölçüde kapanmış bir farka odaklanıyor.
@@ -91,8 +99,8 @@ Tüm sonuçlar: [2. aşama raporu](reports/02_bivariate_report.tr.md).
 | SQL veri hattı (yükleme, eşleştirme, türetme, bağlama, kontrol) | Tamamlandı |
 | Tanımlayıcı analiz notebook'ları ve grafikler | Tamamlandı |
 | İki değişkenli keşifsel testler ve rapor | Tamamlandı |
-| Zaman serisi çıkarımları | Sürüyor |
-| Hipotez testleri ve modeller (H1–H3) | Planlandı |
+| Zaman serisi çıkarımları ve rapor | Tamamlandı |
+| Hipotez testleri ve modeller (H1–H3) | Sürüyor |
 | Nihai rapor, Türkçe ve İngilizce (PDF) | Testlerden sonra |
 
 ## Veri
@@ -125,8 +133,9 @@ Ham veri bu depoda **yer almıyor**. İndirme adımları için bkz. [Yeniden ür
 | Tekrarlı ölçümler | Tekrarlı ölçümler ANOVA (Greenhouse–Geisser), Friedman, Page eğilim testi |
 | Eşleştirilmiş karşılaştırmalar | Eşleştirilmiş t-testi, Wilcoxon işaretli sıra, Pitman–Morgan testi, MAD bootstrap |
 | İlişkiler | Pearson (Fisher z güven aralığı), Spearman, kısmi korelasyon, ikinci dereceden uyum, Cook uzaklığı |
+| Zaman içindeki eğilimler | Kesirli logit GEE (ortalama marjinal etkiler), doğrusal karma modeller, parçalı regresyon, Mann–Kendall, Theil–Sen, işaret testi, HAC (Newey–West) standart hataları |
 | Hata kontrolü ve etki büyüklüğü | Holm düzeltmesi, bootstrap güven aralıkları, Cohen d / dz / f, η², ε², sıra-iki serili korelasyon |
-| Planlanan (3–4. aşamalar) | Kesirli logit GEE, doğrusal karma modeller, parçalı regresyon, eşdeğerlik testleri (TOST), RI-CLPM, replikasyon ağırlıklarıyla PISA olası değerleri |
+| Planlanan (4. aşama) | Eşdeğerlik testleri (TOST), RI-CLPM, replikasyon ağırlıklarıyla PISA olası değerleri |
 
 ## Araçlar
 
@@ -140,14 +149,14 @@ SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 ├── notebooks/              # 00_export_sql, 00_country_split, 01_descriptive_statistics,
 │                           # 02_normality_homogeneity, 03_exploratory_pivot_gender_group,
 │                           # 04_trends, 05_turkiye,
-│                           # 06a–06d bivariate tests (.ipynb)
+│                           # 06a–06d iki değişkenli testler, 07a–07b zaman serisi (.ipynb)
 ├── data/
 │   ├── extract/            # SQL Server'dan dışa aktarılan analiz tabloları (CSV)
 │   └── processed/          # country_split.csv, Dünya Bankası uzun format girdileri (ham veri dahil değil)
 ├── outputs/                # notebook çıktıları: descriptives/, assumptions/, exploratory/, trends/, turkiye/
 ├── figures/                # README'de ve raporlarda kullanılan grafikler
 ├── docs/                   # analysis_plan.md, plan_update_2026-12-11.md
-├── reports/                # 01_descriptive_report, 02_bivariate_report (.en.md / .tr.md)
+├── reports/                # 01_descriptive, 02_bivariate, 03_timeseries raporları (.en.md / .tr.md)
 ├── DEVIATIONS.md
 ├── LICENSE
 ├── README.md
@@ -167,7 +176,7 @@ SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 |---|---|---|
 | 1 | Veri hattı ve tanımlayıcı analiz | ✅ |
 | 2 | İki değişkenli keşifsel analiz (keşif seti) | ✅ |
-| 3 | Zaman serisi çıkarımları | ⏳ |
+| 3 | Zaman serisi çıkarımları (test seti) | ✅ |
 | 4 | Hipotez testleri ve modeller; nihai rapor | ⏳ |
 
 ## Sınırlılıklar

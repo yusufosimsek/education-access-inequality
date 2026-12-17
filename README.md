@@ -4,15 +4,15 @@
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
 ![Data](https://img.shields.io/badge/data-UNESCO%20UIS%20%7C%20World%20Bank%20%7C%20OECD%20PISA-0072BC)
-![Stage](https://img.shields.io/badge/stage-2%20of%204-yellow)
+![Stage](https://img.shields.io/badge/stage-3%20of%204-yellow)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 *[Türkçe sürüm: README.tr.md](README.tr.md)*
 
 An end-to-end analysis of how access to education, inequality and learning have changed across 217 countries since 2000, with a dedicated module on Türkiye. Built on UNESCO's official SDG 4 data, World Bank indicators and OECD PISA.
 
-> **Status:** Stages 1–2 of 4 complete (descriptive analysis; bivariate exploratory tests). Time-series inference and hypothesis tests are next (see [Roadmap](#roadmap)).
-> The insights below are **descriptive** or **exploratory**; the pre-registered hypotheses will be tested on a held-out set of countries.
+> **Status:** Stages 1–3 of 4 complete (descriptive analysis; bivariate exploratory tests; confirmatory time-series tests). Hypothesis tests on inequality and learning are next (see [Roadmap](#roadmap)).
+> Stage 3 results are **confirmed** on a held-out set of countries; the other insights are **descriptive** or **exploratory**.
 
 ---
 
@@ -74,6 +74,14 @@ While access expanded, the share of lower-secondary students reaching minimum re
 
 Full results: [stage 2 report](reports/02_bivariate_report.en.md).
 
+### Confirmed on held-out countries (stage 3)
+
+- **Access is rising, but progress has slowed since 2015.** Six of seven access indicators improved over 2000–2025 (completion +0.6 to +0.9 points a year). After 2015 the gains in primary completion and the fall in secondary out-of-school rates nearly stopped; no indicator accelerated.
+- **Income groups differ in pace only at primary,** where high-income countries have hit the ceiling. At higher levels all groups move at a similar speed and the level gaps persist.
+- **Türkiye outpaces its peers at upper secondary and tertiary level:** its upper-secondary out-of-school rate fell about four times, and tertiary enrolment rose about five times, as fast as the upper-middle-income average.
+
+Full results: [stage 3 report](reports/03_timeseries_report.en.md).
+
 ## Implications (preliminary)
 
 - **The frontier has moved to upper secondary.** Equity efforts targeting only primary education are addressing a largely closed gap.
@@ -91,8 +99,8 @@ Full results: [stage 2 report](reports/02_bivariate_report.en.md).
 | SQL data pipeline (load, map, derive, link, check) | Done |
 | Descriptive notebooks and figures | Done |
 | Bivariate exploratory tests and report | Done |
-| Time-series inference | In progress |
-| Hypothesis tests and models (H1–H3) | Planned |
+| Time-series inference and report | Done |
+| Hypothesis tests and models (H1–H3) | In progress |
 | Final report, English and Turkish (PDF) | After testing |
 
 ## Data
@@ -125,8 +133,9 @@ Raw data is **not** included in this repository. See [Reproduce](#reproduce) for
 | Repeated measures | Repeated-measures ANOVA (Greenhouse–Geisser), Friedman, Page trend test |
 | Paired comparisons | Paired t-test, Wilcoxon signed-rank, Pitman–Morgan test, MAD bootstrap |
 | Relationships | Pearson (Fisher z CI), Spearman, partial correlation, quadratic fit, Cook's distance |
+| Trends over time | Fractional logit GEE (average marginal effects), linear mixed models, piecewise regression, Mann–Kendall, Theil–Sen, sign test, HAC (Newey–West) standard errors |
 | Error control and effect sizes | Holm correction, bootstrap confidence intervals, Cohen's d / dz / f, η², ε², rank-biserial |
-| Planned (stages 3–4) | Fractional logit GEE, linear mixed models, piecewise regression, equivalence tests (TOST), RI-CLPM, PISA plausible values with replicate weights |
+| Planned (stage 4) | Equivalence tests (TOST), RI-CLPM, PISA plausible values with replicate weights |
 
 ## Tools
 
@@ -140,14 +149,14 @@ SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 ├── notebooks/              # 00_export_sql, 00_country_split, 01_descriptive_statistics,
 │                           # 02_normality_homogeneity, 03_exploratory_pivot_gender_group,
 │                           # 04_trends, 05_turkiye,
-│                           # 06a–06d bivariate tests (.ipynb)
+│                           # 06a–06d bivariate tests, 07a–07b time series (.ipynb)
 ├── data/
 │   ├── extract/            # analysis tables exported from SQL Server (CSV)
 │   └── processed/          # country_split.csv, World Bank long-format inputs (raw data not included)
 ├── outputs/                # notebook outputs: descriptives/, assumptions/, exploratory/, trends/, turkiye/
 ├── figures/                # figures used in the README and reports
 ├── docs/                   # analysis_plan.md, plan_update_2026-12-11.md
-├── reports/                # 01_descriptive_report, 02_bivariate_report (.en.md / .tr.md)
+├── reports/                # 01_descriptive, 02_bivariate, 03_timeseries reports (.en.md / .tr.md)
 ├── DEVIATIONS.md
 ├── LICENSE
 ├── README.md
@@ -167,7 +176,7 @@ SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 |---|---|---|
 | 1 | Data pipeline and descriptive analysis | ✅ |
 | 2 | Bivariate exploratory analysis (exploration set) | ✅ |
-| 3 | Time-series inference | ⏳ |
+| 3 | Time-series inference (test set) | ✅ |
 | 4 | Hypothesis tests and models; final report | ⏳ |
 
 ## Limitations
