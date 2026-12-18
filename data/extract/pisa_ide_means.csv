@@ -1,0 +1,2329 @@
+iso3,jurisdiction,cycle,domain,mean,se,flag,variant_2015,is_subnational
+ALB,Albania,2022,mathematics,368.221719918594,2.08625103125409,,0,0
+ALB,Albania (2015),2022,mathematics,,,—,1,0
+DZA,Algeria,2022,mathematics,,,—,0,0
+ARG,Argentina,2022,mathematics,377.529028541708,2.25165549792218,,0,0
+ARG,Argentina (2015),2022,mathematics,,,—,1,0
+AUS,Australia,2022,mathematics,487.084253547347,1.7796143065995,,0,0
+AUT,Austria,2022,mathematics,487.267499088794,2.33778902325143,,0,0
+,B-S-J-G (China),2022,mathematics,,,—,0,1
+,B-S-J-Z (China),2022,mathematics,,,—,0,1
+,Baku (Azerbaijan),2022,mathematics,396.882292699669,2.38420957184895,,0,1
+BLR,Belarus,2022,mathematics,,,—,0,0
+BEL,Belgium,2022,mathematics,489.486816801849,2.2028740516546,,0,0
+BIH,Bosnia and Herzegovina,2022,mathematics,,,—,0,0
+BRA,Brazil,2022,mathematics,378.691366973065,1.58141887678556,,0,0
+BRN,Brunei Darussalam,2022,mathematics,442.09310447074,0.925990478959069,,0,0
+BGR,Bulgaria,2022,mathematics,417.303900357873,3.30268851473683,,0,0
+KHM,Cambodia,2022,mathematics,336.396041313352,2.69400890607831,,0,0
+CAN,Canada,2022,mathematics,496.947894387322,1.56180422611821,,0,0
+CHL,Chile,2022,mathematics,411.696570730767,2.0779019774682,,0,0
+,Chinese Taipei,2022,mathematics,547.094164199521,3.77762613866287,,0,1
+COL,Colombia,2022,mathematics,382.696835239232,3.0310134942619,,0,0
+CRI,Costa Rica,2022,mathematics,384.576041069508,1.88770757391322,,0,0
+HRV,Croatia,2022,mathematics,463.105189501567,2.37891726481064,,0,0
+CYP,Cyprus,2022,mathematics,418.306679973901,1.1789263602111,,0,0
+CZE,Czech Republic,2022,mathematics,486.999208015076,2.09364471263001,,0,0
+DNK,Denmark,2022,mathematics,489.273876864007,1.94882230384113,,0,0
+DOM,Dominican Republic,2022,mathematics,339.1072467152,1.62335234532201,,0,0
+SLV,El Salvador,2022,mathematics,343.46910113672,2.00241061374766,,0,0
+EST,Estonia,2022,mathematics,509.946953127031,1.98447483357934,,0,0
+FIN,Finland,2022,mathematics,484.139225649731,1.85715598714028,,0,0
+FRA,France,2022,mathematics,473.944418306494,2.48897368108022,,0,0
+GEO,Georgia,2022,mathematics,390.024220314991,2.37357515153774,,0,0
+DEU,Germany,2022,mathematics,474.826453879352,3.06480445753467,,0,0
+GRC,Greece,2022,mathematics,430.14632180949,2.33502341233619,,0,0
+GTM,Guatemala,2022,mathematics,344.199488040334,2.2107655068581,,0,0
+HKG,Hong Kong (China),2022,mathematics,540.351801207006,2.98753897295051,,0,0
+HUN,Hungary,2022,mathematics,472.776122238909,2.51406002668998,,0,0
+ISL,Iceland,2022,mathematics,458.914014443542,1.58097805403511,,0,0
+IDN,Indonesia,2022,mathematics,365.525253871347,2.35114561837608,,0,0
+OECD_AVG,International Average (OECD),2022,mathematics,472.358124631125,0.397750984814845,,0,0
+IRL,Ireland,2022,mathematics,491.648279594074,2.02226634835936,,0,0
+ISR,Israel,2022,mathematics,457.896666613119,3.26914854686387,,0,0
+ITA,Italy,2022,mathematics,471.259475333295,3.09338829035689,,0,0
+JAM,Jamaica,2022,mathematics,377.416939225354,3.13771305327088,,0,0
+JPN,Japan,2022,mathematics,535.579305944532,2.93382781786243,,0,0
+JOR,Jordan,2022,mathematics,361.22802827822,2.0330985047951,,0,0
+KAZ,Kazakhstan,2022,mathematics,425.439128953397,1.68822260507033,,0,0
+KAZ,Kazakhstan (2015),2022,mathematics,,,—,1,0
+KOR,Korea,2022,mathematics,527.302502000278,3.86280929262721,,0,0
+XKX,Kosovo,2022,mathematics,354.962443908173,1.01842955736071,,0,0
+LVA,Latvia,2022,mathematics,483.159455120676,2.03191309348399,,0,0
+LBN,Lebanon,2022,mathematics,,,—,0,0
+LTU,Lithuania,2022,mathematics,475.146762188807,1.84182025708087,,0,0
+LUX,Luxembourg,2022,mathematics,,,—,0,0
+MAC,Macao (China),2022,mathematics,551.923153083681,1.09805729303665,,0,0
+MYS,Malaysia,2022,mathematics,408.687432193243,2.39649143328832,,0,0
+MYS,Malaysia (2015),2022,mathematics,,,—,1,0
+MLT,Malta,2022,mathematics,466.016112916456,1.578962221808,,0,0
+MEX,Mexico,2022,mathematics,395.029919146643,2.27058885168899,,0,0
+MDA,Moldova,2022,mathematics,414.19806326075,2.30739420688071,,0,0
+MNG,Mongolia,2022,mathematics,424.593128428888,2.57361233206967,,0,0
+MNE,Montenegro,2022,mathematics,405.601173232908,1.11595493122528,,0,0
+MAR,Morocco,2022,mathematics,364.766240669848,3.35031070729142,,0,0
+NLD,Netherlands,2022,mathematics,492.675638989423,3.76596123204739,,0,0
+NZL,New Zealand,2022,mathematics,479.074193387797,1.98702484471756,,0,0
+MKD,North Macedonia,2022,mathematics,388.575506585295,0.869006973267947,,0,0
+NOR,Norway,2022,mathematics,468.449949863577,2.06241944820685,,0,0
+PSE,Palestinian Authority,2022,mathematics,365.746676419855,1.83942002873408,,0,0
+PAN,Panama,2022,mathematics,356.573503892736,2.84012987690436,,0,0
+PRY,Paraguay,2022,mathematics,337.539750394324,2.15796867482134,,0,0
+PER,Peru,2022,mathematics,391.235784590188,2.34102767606923,,0,0
+PHL,Philippines,2022,mathematics,354.71971267011,2.57995715191158,,0,0
+POL,Poland,2022,mathematics,488.960053589074,2.27485033176419,,0,0
+PRT,Portugal,2022,mathematics,471.910522132435,2.35057146069546,,0,0
+QAT,Qatar,2022,mathematics,414.106221907139,1.13912899475156,,0,0
+ROU,Romania,2022,mathematics,427.75999659684,3.99841517530504,,0,0
+RUS,Russia,2022,mathematics,,,—,0,0
+SAU,Saudi Arabia,2022,mathematics,388.781607033233,1.75817654397088,,0,0
+SRB,Serbia,2022,mathematics,439.87666671301,2.97411862188154,,0,0
+SGP,Singapore,2022,mathematics,574.663819557029,1.23281925340998,,0,0
+SVK,Slovak Republic,2022,mathematics,463.994618514069,2.89292799821403,,0,0
+SVN,Slovenia,2022,mathematics,484.529008695571,1.24405867606661,,0,0
+ESP,Spain,2022,mathematics,473.140208092945,1.50437605190112,,0,0
+SWE,Sweden,2022,mathematics,481.766065430027,2.0631210124781,,0,0
+CHE,Switzerland,2022,mathematics,507.990586246838,2.1436999886811,,0,0
+THA,Thailand,2022,mathematics,393.945355822758,2.67602452675644,,0,0
+TTO,Trinidad and Tobago,2022,mathematics,,,—,0,0
+TUN,Tunisia,2022,mathematics,,,—,0,0
+TUR,Türkiye,2022,mathematics,453.151767262556,1.58815055415609,,0,0
+UKR,Ukraine,2022,mathematics,,,—,0,0
+,Ukraine (18 of 27 Regions),2022,mathematics,440.845308795775,4.05748504592487,,0,1
+ARE,United Arab Emirates,2022,mathematics,431.110476718945,0.949305372660257,,0,0
+GBR,United Kingdom,2022,mathematics,488.975085044251,2.21795110457269,,0,0
+USA,United States,2022,mathematics,464.888042963177,4.00672311646303,,0,0
+URY,Uruguay,2022,mathematics,408.712066374716,2.02386500684618,,0,0
+UZB,Uzbekistan,2022,mathematics,363.935374726188,2.01895444931513,,0,0
+VNM,Viet Nam,2022,mathematics,469.402427171602,3.92596011404137,,0,0
+ALB,Albania,2018,mathematics,437.221991267959,2.42097701730364,,0,0
+ALB,Albania (2015),2018,mathematics,,,—,1,0
+DZA,Algeria,2018,mathematics,,,—,0,0
+ARG,Argentina,2018,mathematics,379.453816903301,2.77111415120562,,0,0
+ARG,Argentina (2015),2018,mathematics,,,—,1,0
+AUS,Australia,2018,mathematics,491.360025247324,1.93983303054844,,0,0
+AUT,Austria,2018,mathematics,498.942313770185,2.97099869438753,,0,0
+,B-S-J-G (China),2018,mathematics,,,—,0,1
+,B-S-J-Z (China),2018,mathematics,591.393597518059,2.51716710770106,,0,1
+,Baku (Azerbaijan),2018,mathematics,419.643112834151,2.8222659655461,,0,1
+BLR,Belarus,2018,mathematics,471.865144515788,2.67407091700867,,0,0
+BEL,Belgium,2018,mathematics,508.070306302623,2.26266201069488,,0,0
+BIH,Bosnia and Herzegovina,2018,mathematics,406.384407904905,3.05586751820565,,0,0
+BRA,Brazil,2018,mathematics,383.569124060271,2.03236888846181,,0,0
+BRN,Brunei Darussalam,2018,mathematics,430.11296217016,1.15896952831233,,0,0
+BGR,Bulgaria,2018,mathematics,436.040571074175,3.81724455818319,,0,0
+KHM,Cambodia,2018,mathematics,,,—,0,0
+CAN,Canada,2018,mathematics,512.016942926845,2.35747574948677,,0,0
+CHL,Chile,2018,mathematics,417.406556308579,2.41588757014362,,0,0
+,Chinese Taipei,2018,mathematics,531.14353664218,2.89143943448584,,0,1
+COL,Colombia,2018,mathematics,390.932273204875,2.98955927360051,,0,0
+CRI,Costa Rica,2018,mathematics,402.330558536023,3.28879935285979,,0,0
+HRV,Croatia,2018,mathematics,464.204272838865,2.54856537025124,,0,0
+CYP,Cyprus,2018,mathematics,450.68299409244,1.41020920712798,,0,0
+CZE,Czech Republic,2018,mathematics,499.467650822959,2.46066153133753,,0,0
+DNK,Denmark,2018,mathematics,509.398374584275,1.73500233666916,,0,0
+DOM,Dominican Republic,2018,mathematics,325.100546551296,2.61877958302888,,0,0
+SLV,El Salvador,2018,mathematics,,,—,0,0
+EST,Estonia,2018,mathematics,523.414580186709,1.74360222360239,,0,0
+FIN,Finland,2018,mathematics,507.301361844418,1.96792041132459,,0,0
+FRA,France,2018,mathematics,495.407579391347,2.32021448743737,,0,0
+GEO,Georgia,2018,mathematics,397.586355308025,2.60272292181963,,0,0
+DEU,Germany,2018,mathematics,500.043780511653,2.64708309608199,,0,0
+GRC,Greece,2018,mathematics,451.370343807911,3.09122819676638,,0,0
+GTM,Guatemala,2018,mathematics,,,—,0,0
+HKG,Hong Kong (China),2018,mathematics,551.154274244197,2.99513682294045,,0,0
+HUN,Hungary,2018,mathematics,481.082636358975,2.31959674106808,,0,0
+ISL,Iceland,2018,mathematics,495.18737622182,1.9530826031084,,0,0
+IDN,Indonesia,2018,mathematics,378.668131296323,3.11958856068008,,0,0
+OECD_AVG,International Average (OECD),2018,mathematics,486.998322037646,0.397921638547727,,0,0
+IRL,Ireland,2018,mathematics,499.632893967787,2.19862112816692,,0,0
+ISR,Israel,2018,mathematics,463.034548798405,3.49856322771396,,0,0
+ITA,Italy,2018,mathematics,486.589857259292,2.78004586694628,,0,0
+JAM,Jamaica,2018,mathematics,,,—,0,0
+JPN,Japan,2018,mathematics,526.97325016916,2.47147531798407,,0,0
+JOR,Jordan,2018,mathematics,399.76190931094,3.31223753978306,,0,0
+KAZ,Kazakhstan,2018,mathematics,423.146133040179,1.91283720997539,,0,0
+KAZ,Kazakhstan (2015),2018,mathematics,,,—,1,0
+KOR,Korea,2018,mathematics,525.933002039616,3.1213943150455,,0,0
+XKX,Kosovo,2018,mathematics,365.884946534458,1.49138920873158,,0,0
+LVA,Latvia,2018,mathematics,496.126330622544,1.96276678902041,,0,0
+LBN,Lebanon,2018,mathematics,393.450054472395,4.04938890281153,,0,0
+LTU,Lithuania,2018,mathematics,481.191188395501,1.95328203881691,,0,0
+LUX,Luxembourg,2018,mathematics,483.421485007866,1.09763240879476,,0,0
+MAC,Macao (China),2018,mathematics,557.670230253825,1.53493306594046,,0,0
+MYS,Malaysia,2018,mathematics,440.20753655557,2.87701188638148,,0,0
+MYS,Malaysia (2015),2018,mathematics,,,—,1,0
+MLT,Malta,2018,mathematics,471.724415054469,1.90212910119472,,0,0
+MEX,Mexico,2018,mathematics,408.801473375315,2.49322554413996,,0,0
+MDA,Moldova,2018,mathematics,420.603998904327,2.43498545344074,,0,0
+MNG,Mongolia,2018,mathematics,,,—,0,0
+MNE,Montenegro,2018,mathematics,429.611542751891,1.24328173703171,,0,0
+MAR,Morocco,2018,mathematics,367.727352585382,3.33158390484928,,0,0
+NLD,Netherlands,2018,mathematics,519.230982393017,2.63227788534219,,0,0
+NZL,New Zealand,2018,mathematics,494.48967597553,1.70594285645041,,0,0
+MKD,North Macedonia,2018,mathematics,394.446829937044,1.56077713256994,,0,0
+NOR,Norway,2018,mathematics,500.963788462762,2.2190448783333,,0,0
+PSE,Palestinian Authority,2018,mathematics,,,—,0,0
+PAN,Panama,2018,mathematics,352.846255666292,2.72350673037191,,0,0
+PRY,Paraguay,2018,mathematics,,,—,0,0
+PER,Peru,2018,mathematics,399.837674532082,2.60669343553251,,0,0
+PHL,Philippines,2018,mathematics,352.567067742318,3.46559848750303,,0,0
+POL,Poland,2018,mathematics,515.647874653798,2.60208517571739,,0,0
+PRT,Portugal,2018,mathematics,492.487406151968,2.68457008117133,,0,0
+QAT,Qatar,2018,mathematics,414.228717904732,1.23232136951892,,0,0
+ROU,Romania,2018,mathematics,429.916827024108,4.90383598081461,,0,0
+RUS,Russia,2018,mathematics,487.786539122024,2.95842403223388,,0,0
+SAU,Saudi Arabia,2018,mathematics,373.238805633343,2.98928933467792,,0,0
+SRB,Serbia,2018,mathematics,448.283056328601,3.15785496531206,,0,0
+SGP,Singapore,2018,mathematics,569.007779891067,1.60296418450327,,0,0
+SVK,Slovak Republic,2018,mathematics,486.164854221208,2.55559570662059,,0,0
+SVN,Slovenia,2018,mathematics,508.8975440691,1.36387759638452,,0,0
+ESP,Spain,2018,mathematics,481.392612584418,1.46241776318192,,0,0
+SWE,Sweden,2018,mathematics,502.387702154542,2.65425093473024,,0,0
+CHE,Switzerland,2018,mathematics,515.314713109516,2.9080038976471,,0,0
+THA,Thailand,2018,mathematics,418.555501483126,3.44567244084841,,0,0
+TTO,Trinidad and Tobago,2018,mathematics,,,—,0,0
+TUN,Tunisia,2018,mathematics,,,—,0,0
+TUR,Türkiye,2018,mathematics,453.507777434992,2.26040678896131,,0,0
+UKR,Ukraine,2018,mathematics,453.117498815689,3.64545901348139,,0,0
+,Ukraine (18 of 27 Regions),2018,mathematics,,,—,0,1
+ARE,United Arab Emirates,2018,mathematics,434.94725191298,2.14437512588223,,0,0
+GBR,United Kingdom,2018,mathematics,501.769899185046,2.56442811097548,,0,0
+USA,United States,2018,mathematics,478.244717372643,3.23544409909485,,0,0
+URY,Uruguay,2018,mathematics,417.661617254228,2.63238766835843,,0,0
+UZB,Uzbekistan,2018,mathematics,,,—,0,0
+VNM,Viet Nam,2018,mathematics,,,—,0,0
+ALB,Albania,2015,mathematics,,,—,0,0
+ALB,Albania (2015),2015,mathematics,413.157021070361,3.44786695196752,,1,0
+DZA,Algeria,2015,mathematics,359.606217049405,2.95186406015678,,0,0
+ARG,Argentina,2015,mathematics,,,—,0,0
+ARG,Argentina (2015),2015,mathematics,409.033327758346,3.05386645944269,,1,0
+AUS,Australia,2015,mathematics,493.896231275835,1.60535220434388,,0,0
+AUT,Austria,2015,mathematics,496.742273947571,2.86086146953861,,0,0
+,B-S-J-G (China),2015,mathematics,531.296133018898,4.88730365717704,,0,1
+,B-S-J-Z (China),2015,mathematics,,,—,0,1
+,Baku (Azerbaijan),2015,mathematics,,,—,0,1
+BLR,Belarus,2015,mathematics,,,—,0,0
+BEL,Belgium,2015,mathematics,506.984362377966,2.35034299675555,,0,0
+BIH,Bosnia and Herzegovina,2015,mathematics,,,—,0,0
+BRA,Brazil,2015,mathematics,377.069523421222,2.86335996015785,,0,0
+BRN,Brunei Darussalam,2015,mathematics,,,—,0,0
+BGR,Bulgaria,2015,mathematics,441.189919352615,3.95489292847173,,0,0
+KHM,Cambodia,2015,mathematics,,,—,0,0
+CAN,Canada,2015,mathematics,515.647427968622,2.31308499922595,,0,0
+CHL,Chile,2015,mathematics,422.671357892647,2.53946282331913,,0,0
+,Chinese Taipei,2015,mathematics,542.321466737274,3.03044116367329,,0,1
+COL,Colombia,2015,mathematics,389.643827849568,2.28612740823188,,0,0
+CRI,Costa Rica,2015,mathematics,400.25337289934,2.46525475908237,,0,0
+HRV,Croatia,2015,mathematics,464.040099247348,2.77109761129081,,0,0
+CYP,Cyprus,2015,mathematics,437.128523551686,1.71824969075732,,0,0
+CZE,Czech Republic,2015,mathematics,492.325438023637,2.39605522377985,,0,0
+DNK,Denmark,2015,mathematics,511.087631834791,2.17417838619887,,0,0
+DOM,Dominican Republic,2015,mathematics,327.702025194469,2.68594340017844,,0,0
+SLV,El Salvador,2015,mathematics,,,—,0,0
+EST,Estonia,2015,mathematics,519.52913230814,2.04255438822587,,0,0
+FIN,Finland,2015,mathematics,511.076852960152,2.30925182922752,,0,0
+FRA,France,2015,mathematics,492.92040179419,2.09885809402811,,0,0
+GEO,Georgia,2015,mathematics,403.833229454303,2.78193856271606,,0,0
+DEU,Germany,2015,mathematics,505.971282413447,2.88788667496524,,0,0
+GRC,Greece,2015,mathematics,453.629850695741,3.75358550374701,,0,0
+GTM,Guatemala,2015,mathematics,,,—,0,0
+HKG,Hong Kong (China),2015,mathematics,547.931049423792,2.9800119666307,,0,0
+HUN,Hungary,2015,mathematics,476.830880844202,2.52696143293921,,0,0
+ISL,Iceland,2015,mathematics,488.033184375679,1.98867925384991,,0,0
+IDN,Indonesia,2015,mathematics,386.10959153229,3.08446283872473,,0,0
+OECD_AVG,International Average (OECD),2015,mathematics,484.879396687145,0.4181131806154,,0,0
+IRL,Ireland,2015,mathematics,503.721997416289,2.05313705955134,,0,0
+ISR,Israel,2015,mathematics,469.66945406512,3.62920115712097,,0,0
+ITA,Italy,2015,mathematics,489.728730841121,2.84541511580767,,0,0
+JAM,Jamaica,2015,mathematics,,,—,0,0
+JPN,Japan,2015,mathematics,532.439872216395,3.00001482276265,,0,0
+JOR,Jordan,2015,mathematics,380.259010417183,2.65181237905169,,0,0
+KAZ,Kazakhstan,2015,mathematics,,,—,0,0
+KAZ,Kazakhstan (2015),2015,mathematics,459.815994394847,4.27720313598033,,1,0
+KOR,Korea,2015,mathematics,524.106216349152,3.71233371273554,,0,0
+XKX,Kosovo,2015,mathematics,361.53398062755,1.62528789519768,,0,0
+LVA,Latvia,2015,mathematics,482.305071700274,1.86874298694206,,0,0
+LBN,Lebanon,2015,mathematics,396.249652539543,3.69198121250967,,0,0
+LTU,Lithuania,2015,mathematics,478.383381816247,2.3292901299746,,0,0
+LUX,Luxembourg,2015,mathematics,485.770628161505,1.26780925491072,,0,0
+MAC,Macao (China),2015,mathematics,543.807775689021,1.10769710762913,,0,0
+MYS,Malaysia,2015,mathematics,,,—,0,0
+MYS,Malaysia (2015),2015,mathematics,446.109777218572,3.25002120434991,,1,0
+MLT,Malta,2015,mathematics,478.644793714906,1.71583646147635,,0,0
+MEX,Mexico,2015,mathematics,408.023477641997,2.24085939159581,,0,0
+MDA,Moldova,2015,mathematics,419.663521460392,2.46552140537036,,0,0
+MNG,Mongolia,2015,mathematics,,,—,0,0
+MNE,Montenegro,2015,mathematics,417.934124683488,1.46238609017793,,0,0
+MAR,Morocco,2015,mathematics,,,—,0,0
+NLD,Netherlands,2015,mathematics,512.252789849464,2.21158670891856,,0,0
+NZL,New Zealand,2015,mathematics,495.22325640525,2.26537894047897,,0,0
+MKD,North Macedonia,2015,mathematics,371.311428690251,1.28307669527747,,0,0
+NOR,Norway,2015,mathematics,501.729814944197,2.23163653758683,,0,0
+PSE,Palestinian Authority,2015,mathematics,,,—,0,0
+PAN,Panama,2015,mathematics,,,—,0,0
+PRY,Paraguay,2015,mathematics,,,—,0,0
+PER,Peru,2015,mathematics,386.560588036269,2.71419525500618,,0,0
+PHL,Philippines,2015,mathematics,,,—,0,0
+POL,Poland,2015,mathematics,504.469251373938,2.38982371161689,,0,0
+PRT,Portugal,2015,mathematics,491.626967860438,2.49085673797089,,0,0
+QAT,Qatar,2015,mathematics,402.400635014115,1.27354230433653,,0,0
+ROU,Romania,2015,mathematics,443.954315286879,3.7850009372358002,,0,0
+RUS,Russia,2015,mathematics,494.060030279362,3.10877026096044,,0,0
+SAU,Saudi Arabia,2015,mathematics,,,—,0,0
+SRB,Serbia,2015,mathematics,,,—,0,0
+SGP,Singapore,2015,mathematics,564.189678152976,1.46626847606386,,0,0
+SVK,Slovak Republic,2015,mathematics,475.230105289991,2.65840194717855,,0,0
+SVN,Slovenia,2015,mathematics,509.919632114553,1.25633731229954,,0,0
+ESP,Spain,2015,mathematics,485.843217330057,2.15122795045907,,0,0
+SWE,Sweden,2015,mathematics,493.91812212913,3.17234032382168,,0,0
+CHE,Switzerland,2015,mathematics,521.2505751832,2.92032875692363,,0,0
+THA,Thailand,2015,mathematics,415.463799897801,3.03424788652283,,0,0
+TTO,Trinidad and Tobago,2015,mathematics,417.243395883193,1.40662679641925,,0,0
+TUN,Tunisia,2015,mathematics,366.817985469443,2.95156557766939,,0,0
+TUR,Türkiye,2015,mathematics,420.453979471543,4.12888281473638,,0,0
+UKR,Ukraine,2015,mathematics,,,—,0,0
+,Ukraine (18 of 27 Regions),2015,mathematics,,,—,0,1
+ARE,United Arab Emirates,2015,mathematics,427.482739051995,2.40767113584378,,0,0
+GBR,United Kingdom,2015,mathematics,492.478530672512,2.49652442408093,,0,0
+USA,United States,2015,mathematics,469.628491817614,3.16639494560538,,0,0
+URY,Uruguay,2015,mathematics,417.99188294929,2.49596797225647,,0,0
+UZB,Uzbekistan,2015,mathematics,,,—,0,0
+VNM,Viet Nam,2015,mathematics,494.518311405921,4.45771323912758,,0,0
+ALB,Albania,2012,mathematics,394.329333184424,2.0016176901231,,0,0
+ALB,Albania (2015),2012,mathematics,,,—,1,0
+DZA,Algeria,2012,mathematics,,,—,0,0
+ARG,Argentina,2012,mathematics,388.431709736779,3.5297165268708,,0,0
+ARG,Argentina (2015),2012,mathematics,,,—,1,0
+AUS,Australia,2012,mathematics,504.150766269474,1.64307849320145,,0,0
+AUT,Austria,2012,mathematics,505.540743040188,2.66806363627362,,0,0
+,B-S-J-G (China),2012,mathematics,,,—,0,1
+,B-S-J-Z (China),2012,mathematics,,,—,0,1
+,Baku (Azerbaijan),2012,mathematics,,,—,0,1
+BLR,Belarus,2012,mathematics,,,—,0,0
+BEL,Belgium,2012,mathematics,514.52924489034,2.14489129833169,,0,0
+BIH,Bosnia and Herzegovina,2012,mathematics,,,—,0,0
+BRA,Brazil,2012,mathematics,388.508963269402,1.9365301934244,,0,0
+BRN,Brunei Darussalam,2012,mathematics,,,—,0,0
+BGR,Bulgaria,2012,mathematics,438.738259668812,3.98841709166825,,0,0
+KHM,Cambodia,2012,mathematics,,,—,0,0
+CAN,Canada,2012,mathematics,518.070399654099,1.84135544848516,,0,0
+CHL,Chile,2012,mathematics,422.632355512398,3.06725755827405,,0,0
+,Chinese Taipei,2012,mathematics,559.824796020719,3.29763185904924,,0,1
+COL,Colombia,2012,mathematics,376.48860104617,2.88674413625806,,0,0
+CRI,Costa Rica,2012,mathematics,406.99986717469,3.04152930678934,,0,0
+HRV,Croatia,2012,mathematics,471.131460624613,3.53930446901319,,0,0
+CYP,Cyprus,2012,mathematics,439.696382648104,1.07487343668949,,0,0
+CZE,Czech Republic,2012,mathematics,498.957882463199,2.85246965949584,,0,0
+DNK,Denmark,2012,mathematics,500.026756674282,2.29464815691566,,0,0
+DOM,Dominican Republic,2012,mathematics,,,—,0,0
+SLV,El Salvador,2012,mathematics,,,—,0,0
+EST,Estonia,2012,mathematics,520.545521584124,2.02116597773357,,0,0
+FIN,Finland,2012,mathematics,518.750335277442,1.94074974947386,,0,0
+FRA,France,2012,mathematics,494.984674325778,2.45480639636596,,0,0
+GEO,Georgia,2012,mathematics,,,—,0,0
+DEU,Germany,2012,mathematics,513.52505569194,2.87652542300928,,0,0
+GRC,Greece,2012,mathematics,452.973426995913,2.5020507292681,,0,0
+GTM,Guatemala,2012,mathematics,,,—,0,0
+HKG,Hong Kong (China),2012,mathematics,561.241096347419,3.21677608450532,,0,0
+HUN,Hungary,2012,mathematics,477.044454869619,3.19285746801096,,0,0
+ISL,Iceland,2012,mathematics,492.795697508307,1.70238250126186,,0,0
+IDN,Indonesia,2012,mathematics,375.114451524122,4.03633386271088,,0,0
+OECD_AVG,International Average (OECD),2012,mathematics,488.164153716781,0.465221716761797,,0,0
+IRL,Ireland,2012,mathematics,501.497460190702,2.24759755807614,,0,0
+ISR,Israel,2012,mathematics,466.48143036732,4.68210799942704,,0,0
+ITA,Italy,2012,mathematics,485.321181214056,2.02522239757753,,0,0
+JAM,Jamaica,2012,mathematics,,,—,0,0
+JPN,Japan,2012,mathematics,536.406918585376,3.58714714962581,,0,0
+JOR,Jordan,2012,mathematics,385.595556370133,3.11620334946012,,0,0
+KAZ,Kazakhstan,2012,mathematics,431.798408525889,3.02560974181153,,0,0
+KAZ,Kazakhstan (2015),2012,mathematics,,,—,1,0
+KOR,Korea,2012,mathematics,553.766658749828,4.5791611274811,,0,0
+XKX,Kosovo,2012,mathematics,,,—,0,0
+LVA,Latvia,2012,mathematics,490.571021834409,2.75223167305089,,0,0
+LBN,Lebanon,2012,mathematics,,,—,0,0
+LTU,Lithuania,2012,mathematics,478.823277473646,2.64095143757102,,0,0
+LUX,Luxembourg,2012,mathematics,489.845097687263,1.09454717174462,,0,0
+MAC,Macao (China),2012,mathematics,538.13449475617,0.964699865037171,,0,0
+MYS,Malaysia,2012,mathematics,420.512967518403,3.17944756201836,,0,0
+MYS,Malaysia (2015),2012,mathematics,,,—,1,0
+MLT,Malta,2012,mathematics,,,—,0,0
+MEX,Mexico,2012,mathematics,413.281466598847,1.35281104238525,,0,0
+MDA,Moldova,2012,mathematics,,,—,0,0
+MNG,Mongolia,2012,mathematics,,,—,0,0
+MNE,Montenegro,2012,mathematics,409.626613200096,1.0541684320925,,0,0
+MAR,Morocco,2012,mathematics,,,—,0,0
+NLD,Netherlands,2012,mathematics,522.971758176618,3.47198271199718,,0,0
+NZL,New Zealand,2012,mathematics,499.749902881932,2.20538180830814,,0,0
+MKD,North Macedonia,2012,mathematics,,,—,0,0
+NOR,Norway,2012,mathematics,489.373070368064,2.73384811750348,,0,0
+PSE,Palestinian Authority,2012,mathematics,,,—,0,0
+PAN,Panama,2012,mathematics,,,—,0,0
+PRY,Paraguay,2012,mathematics,,,—,0,0
+PER,Peru,2012,mathematics,368.102546897398,3.69014920871067,,0,0
+PHL,Philippines,2012,mathematics,,,—,0,0
+POL,Poland,2012,mathematics,517.501096738681,3.61731675861252,,0,0
+PRT,Portugal,2012,mathematics,487.063181119208,3.81248451564888,,0,0
+QAT,Qatar,2012,mathematics,376.448397830979,0.755736135431955,,0,0
+ROU,Romania,2012,mathematics,444.554242644569,3.76057376159315,,0,0
+RUS,Russia,2012,mathematics,482.169415849644,3.03533425690427,,0,0
+SAU,Saudi Arabia,2012,mathematics,,,—,0,0
+SRB,Serbia,2012,mathematics,,,—,0,0
+SGP,Singapore,2012,mathematics,573.468314561447,1.32257238018275,,0,0
+SVK,Slovak Republic,2012,mathematics,481.644743898642,3.42605980651715,,0,0
+SVN,Slovenia,2012,mathematics,501.127422505933,1.23296513480025,,0,0
+ESP,Spain,2012,mathematics,484.319297830375,1.89605467950186,,0,0
+SWE,Sweden,2012,mathematics,478.260635852324,2.25546183579965,,0,0
+CHE,Switzerland,2012,mathematics,530.931003856151,3.04055875391079,,0,0
+THA,Thailand,2012,mathematics,426.737491174573,3.4481131431053,,0,0
+TTO,Trinidad and Tobago,2012,mathematics,,,—,0,0
+TUN,Tunisia,2012,mathematics,387.824629540816,3.91450441186055,,0,0
+TUR,Türkiye,2012,mathematics,447.984415052099,4.82965735511103,,0,0
+UKR,Ukraine,2012,mathematics,,,—,0,0
+,Ukraine (18 of 27 Regions),2012,mathematics,,,—,0,1
+ARE,United Arab Emirates,2012,mathematics,434.007164664006,2.42559853050491,,0,0
+GBR,United Kingdom,2012,mathematics,493.934230967956,3.29648492962048,,0,0
+USA,United States,2012,mathematics,481.366786310301,3.5970929878602,,0,0
+URY,Uruguay,2012,mathematics,409.291567890237,2.76375589517607,,0,0
+UZB,Uzbekistan,2012,mathematics,,,—,0,0
+VNM,Viet Nam,2012,mathematics,511.338207374629,4.84018040223922,,0,0
+ALB,Albania,2009,mathematics,377.461056419574,3.97975483091402,,0,0
+ALB,Albania (2015),2009,mathematics,,,—,1,0
+DZA,Algeria,2009,mathematics,,,—,0,0
+ARG,Argentina,2009,mathematics,388.068128331989,4.09092410260541,,0,0
+ARG,Argentina (2015),2009,mathematics,,,—,1,0
+AUS,Australia,2009,mathematics,514.340462493315,2.52826160544101,,0,0
+AUT,Austria,2009,mathematics,495.908655251925,2.65769296104842,,0,0
+,B-S-J-G (China),2009,mathematics,,,—,0,1
+,B-S-J-Z (China),2009,mathematics,,,—,0,1
+,Baku (Azerbaijan),2009,mathematics,,,—,0,1
+BLR,Belarus,2009,mathematics,,,—,0,0
+BEL,Belgium,2009,mathematics,515.272276921134,2.25431603242459,,0,0
+BIH,Bosnia and Herzegovina,2009,mathematics,,,—,0,0
+BRA,Brazil,2009,mathematics,385.814111796073,2.38856604104753,,0,0
+BRN,Brunei Darussalam,2009,mathematics,,,—,0,0
+BGR,Bulgaria,2009,mathematics,428.06614290384,5.85966040353738,,0,0
+KHM,Cambodia,2009,mathematics,,,—,0,0
+CAN,Canada,2009,mathematics,526.80515277157,1.61356980824652,,0,0
+CHL,Chile,2009,mathematics,421.060473175213,3.05939218816211,,0,0
+,Chinese Taipei,2009,mathematics,543.182422746028,3.39539435823906,,0,1
+COL,Colombia,2009,mathematics,380.848214879185,3.24089255887279,,0,0
+CRI,Costa Rica,2009,mathematics,,,—,0,0
+HRV,Croatia,2009,mathematics,459.93891768794,3.09089420007096,,0,0
+CYP,Cyprus,2009,mathematics,,,—,0,0
+CZE,Czech Republic,2009,mathematics,492.814094080371,2.83012626323063,,0,0
+DNK,Denmark,2009,mathematics,503.278147362278,2.60271975388022,,0,0
+DOM,Dominican Republic,2009,mathematics,,,—,0,0
+SLV,El Salvador,2009,mathematics,,,—,0,0
+EST,Estonia,2009,mathematics,512.104197393106,2.56560078470681,,0,0
+FIN,Finland,2009,mathematics,540.504348172301,2.16653931889958,,0,0
+FRA,France,2009,mathematics,496.782310316207,3.09357124269068,,0,0
+GEO,Georgia,2009,mathematics,,,—,0,0
+DEU,Germany,2009,mathematics,512.777642537515,2.86306411741483,,0,0
+GRC,Greece,2009,mathematics,466.096372661163,3.87969757832265,,0,0
+GTM,Guatemala,2009,mathematics,,,—,0,0
+HKG,Hong Kong (China),2009,mathematics,554.527506247141,2.72816440961447,,0,0
+HUN,Hungary,2009,mathematics,490.170027503728,3.45104197309262,,0,0
+ISL,Iceland,2009,mathematics,506.669163687622,1.38978949236046,,0,0
+IDN,Indonesia,2009,mathematics,371.300931004917,3.72079003349511,,0,0
+OECD_AVG,International Average (OECD),2009,mathematics,491.718579863153,0.472635844715144,,0,0
+IRL,Ireland,2009,mathematics,487.136375135939,2.54406551763359,,0,0
+ISR,Israel,2009,mathematics,446.863763939656,3.27821581231283,,0,0
+ITA,Italy,2009,mathematics,482.908480395348,1.85585807117272,,0,0
+JAM,Jamaica,2009,mathematics,,,—,0,0
+JPN,Japan,2009,mathematics,528.993092875153,3.3282053565498,,0,0
+JOR,Jordan,2009,mathematics,386.663813753871,3.71189863975867,,0,0
+KAZ,Kazakhstan,2009,mathematics,404.884691917085,3.03791647029772,,0,0
+KAZ,Kazakhstan (2015),2009,mathematics,,,—,1,0
+KOR,Korea,2009,mathematics,546.228534209753,4.01535980989984,,0,0
+XKX,Kosovo,2009,mathematics,,,—,0,0
+LVA,Latvia,2009,mathematics,481.953822121265,3.06714939169767,,0,0
+LBN,Lebanon,2009,mathematics,,,—,0,0
+LTU,Lithuania,2009,mathematics,476.602303064381,2.61665344749833,,0,0
+LUX,Luxembourg,2009,mathematics,489.067263289906,1.1793513093796,,0,0
+MAC,Macao (China),2009,mathematics,525.283022896302,0.915104570487645,,0,0
+MYS,Malaysia,2009,mathematics,,,—,0,0
+MYS,Malaysia (2015),2009,mathematics,,,—,1,0
+MLT,Malta,2009,mathematics,,,—,0,0
+MEX,Mexico,2009,mathematics,418.509094568344,1.82590852362604,,0,0
+MDA,Moldova,2009,mathematics,,,—,0,0
+MNG,Mongolia,2009,mathematics,,,—,0,0
+MNE,Montenegro,2009,mathematics,402.515364134253,2.03159097433974,,0,0
+MAR,Morocco,2009,mathematics,,,—,0,0
+NLD,Netherlands,2009,mathematics,525.83568837596,4.74535754750567,,0,0
+NZL,New Zealand,2009,mathematics,519.300872255267,2.31198698008833,,0,0
+MKD,North Macedonia,2009,mathematics,,,—,0,0
+NOR,Norway,2009,mathematics,497.955692982933,2.39725172078679,,0,0
+PSE,Palestinian Authority,2009,mathematics,,,—,0,0
+PAN,Panama,2009,mathematics,,,‡,0,0
+PRY,Paraguay,2009,mathematics,,,—,0,0
+PER,Peru,2009,mathematics,365.107272348555,3.99817806814576,,0,0
+PHL,Philippines,2009,mathematics,,,—,0,0
+POL,Poland,2009,mathematics,494.802918331843,2.83824036578722,,0,0
+PRT,Portugal,2009,mathematics,486.888305911757,2.9149030630196,,0,0
+QAT,Qatar,2009,mathematics,368.112487761863,0.703884480208435,,0,0
+ROU,Romania,2009,mathematics,427.07917579221,3.40561728062996,,0,0
+RUS,Russia,2009,mathematics,467.812209268743,3.29363096218528,,0,0
+SAU,Saudi Arabia,2009,mathematics,,,—,0,0
+SRB,Serbia,2009,mathematics,,,‡,0,0
+SGP,Singapore,2009,mathematics,562.018741039035,1.43992640689472,,0,0
+SVK,Slovak Republic,2009,mathematics,496.683420001406,3.08246207388127,,0,0
+SVN,Slovenia,2009,mathematics,501.472389333819,1.22506724302918,,0,0
+ESP,Spain,2009,mathematics,483.493140177442,2.10851152228074,,0,0
+SWE,Sweden,2009,mathematics,494.238175178004,2.89887370099428,,0,0
+CHE,Switzerland,2009,mathematics,533.960644751785,3.29768169068506,,0,0
+THA,Thailand,2009,mathematics,418.583935015112,3.22831816088485,,0,0
+TTO,Trinidad and Tobago,2009,mathematics,414.044966353499,1.27986144171148,,0,0
+TUN,Tunisia,2009,mathematics,371.483502869281,2.9837520811882,,0,0
+TUR,Türkiye,2009,mathematics,445.451340058823,4.44125528135055,,0,0
+UKR,Ukraine,2009,mathematics,,,—,0,0
+,Ukraine (18 of 27 Regions),2009,mathematics,,,—,0,1
+ARE,United Arab Emirates,2009,mathematics,,,—,0,0
+GBR,United Kingdom,2009,mathematics,492.414078264908,2.42044333352675,,0,0
+USA,United States,2009,mathematics,487.396520506318,3.57407442428332,,0,0
+URY,Uruguay,2009,mathematics,426.723772720805,2.58752543291997,,0,0
+UZB,Uzbekistan,2009,mathematics,,,—,0,0
+VNM,Viet Nam,2009,mathematics,,,—,0,0
+ALB,Albania,2006,mathematics,,,—,0,0
+ALB,Albania (2015),2006,mathematics,,,—,1,0
+DZA,Algeria,2006,mathematics,,,—,0,0
+ARG,Argentina,2006,mathematics,381.253911148702,6.24363242089948,,0,0
+ARG,Argentina (2015),2006,mathematics,,,—,1,0
+AUS,Australia,2006,mathematics,519.907748551867,2.24061776118935,,0,0
+AUT,Austria,2006,mathematics,505.483598477487,3.73776450618754,,0,0
+,B-S-J-G (China),2006,mathematics,,,—,0,1
+,B-S-J-Z (China),2006,mathematics,,,—,0,1
+,Baku (Azerbaijan),2006,mathematics,,,—,0,1
+BLR,Belarus,2006,mathematics,,,—,0,0
+BEL,Belgium,2006,mathematics,520.348972896002,2.95463310714782,,0,0
+BIH,Bosnia and Herzegovina,2006,mathematics,,,—,0,0
+BRA,Brazil,2006,mathematics,369.515046477085,2.93340686481526,,0,0
+BRN,Brunei Darussalam,2006,mathematics,,,—,0,0
+BGR,Bulgaria,2006,mathematics,413.449171394559,6.13322693711315,,0,0
+KHM,Cambodia,2006,mathematics,,,—,0,0
+CAN,Canada,2006,mathematics,527.00717882472,1.9668960823842,,0,0
+CHL,Chile,2006,mathematics,411.350338565367,4.58135983953385,,0,0
+,Chinese Taipei,2006,mathematics,549.357265489055,4.1027356278844,,0,1
+COL,Colombia,2006,mathematics,369.978513519926,3.78336897750728,,0,0
+CRI,Costa Rica,2006,mathematics,,,—,0,0
+HRV,Croatia,2006,mathematics,467.246714016149,2.36580129501972,,0,0
+CYP,Cyprus,2006,mathematics,,,—,0,0
+CZE,Czech Republic,2006,mathematics,509.859358944553,3.55109386799638,,0,0
+DNK,Denmark,2006,mathematics,513.025950193346,2.61695870771119,,0,0
+DOM,Dominican Republic,2006,mathematics,,,—,0,0
+SLV,El Salvador,2006,mathematics,,,—,0,0
+EST,Estonia,2006,mathematics,514.575461702332,2.74522637567606,,0,0
+FIN,Finland,2006,mathematics,548.358395122749,2.29555510586448,,0,0
+FRA,France,2006,mathematics,495.538332864436,3.17083437965822,,0,0
+GEO,Georgia,2006,mathematics,,,—,0,0
+DEU,Germany,2006,mathematics,503.790858306251,3.86824396697935,,0,0
+GRC,Greece,2006,mathematics,459.201986715969,2.96819596832049,,0,0
+GTM,Guatemala,2006,mathematics,,,—,0,0
+HKG,Hong Kong (China),2006,mathematics,547.460679574837,2.6696151668165,,0,0
+HUN,Hungary,2006,mathematics,490.937383003134,2.88521488438186,,0,0
+ISL,Iceland,2006,mathematics,505.544828285265,1.80665641823945,,0,0
+IDN,Indonesia,2006,mathematics,391.006808080867,5.62605482034383,,0,0
+OECD_AVG,International Average (OECD),2006,mathematics,490.407608360231,0.497568266259149,,0,0
+IRL,Ireland,2006,mathematics,501.471771117311,2.78522078898182,,0,0
+ISR,Israel,2006,mathematics,441.858727752461,4.34573205426067,,0,0
+ITA,Italy,2006,mathematics,461.688720801908,2.28245840503388,,0,0
+JAM,Jamaica,2006,mathematics,,,—,0,0
+JPN,Japan,2006,mathematics,523.10251518708,3.34150898024551,,0,0
+JOR,Jordan,2006,mathematics,384.036052036306,3.30432383033048,,0,0
+KAZ,Kazakhstan,2006,mathematics,,,—,0,0
+KAZ,Kazakhstan (2015),2006,mathematics,,,—,1,0
+KOR,Korea,2006,mathematics,547.458478815152,3.761153912349,,0,0
+XKX,Kosovo,2006,mathematics,,,—,0,0
+LVA,Latvia,2006,mathematics,486.166083464506,3.02710766510528,,0,0
+LBN,Lebanon,2006,mathematics,,,—,0,0
+LTU,Lithuania,2006,mathematics,486.421334787376,2.92527045631218,,0,0
+LUX,Luxembourg,2006,mathematics,490.001840360493,1.06557361644296,,0,0
+MAC,Macao (China),2006,mathematics,525.002509286714,1.30363246049842,,0,0
+MYS,Malaysia,2006,mathematics,,,—,0,0
+MYS,Malaysia (2015),2006,mathematics,,,—,1,0
+MLT,Malta,2006,mathematics,,,—,0,0
+MEX,Mexico,2006,mathematics,405.654639766968,2.92604138079864,,0,0
+MDA,Moldova,2006,mathematics,,,—,0,0
+MNG,Mongolia,2006,mathematics,,,—,0,0
+MNE,Montenegro,2006,mathematics,399.307688537886,1.36622702447183,,0,0
+MAR,Morocco,2006,mathematics,,,—,0,0
+NLD,Netherlands,2006,mathematics,530.654046403508,2.5856695160066,,0,0
+NZL,New Zealand,2006,mathematics,521.988848532372,2.38955916038541,,0,0
+MKD,North Macedonia,2006,mathematics,,,—,0,0
+NOR,Norway,2006,mathematics,489.846353153488,2.64075638943263,,0,0
+PSE,Palestinian Authority,2006,mathematics,,,—,0,0
+PAN,Panama,2006,mathematics,,,—,0,0
+PRY,Paraguay,2006,mathematics,,,—,0,0
+PER,Peru,2006,mathematics,,,—,0,0
+PHL,Philippines,2006,mathematics,,,—,0,0
+POL,Poland,2006,mathematics,495.428496857271,2.44173167496546,,0,0
+PRT,Portugal,2006,mathematics,466.160985698929,3.06853641208035,,0,0
+QAT,Qatar,2006,mathematics,317.955652286622,1.0229062805277,,0,0
+ROU,Romania,2006,mathematics,414.7959504538,4.2088117603701,,0,0
+RUS,Russia,2006,mathematics,475.679075148295,3.86795327349965,,0,0
+SAU,Saudi Arabia,2006,mathematics,,,—,0,0
+SRB,Serbia,2006,mathematics,,,‡,0,0
+SGP,Singapore,2006,mathematics,,,—,0,0
+SVK,Slovak Republic,2006,mathematics,492.106237906583,2.82350722177112,,0,0
+SVN,Slovenia,2006,mathematics,504.455963817407,1.04279354212546,,0,0
+ESP,Spain,2006,mathematics,479.957506997495,2.33443294608162,,0,0
+SWE,Sweden,2006,mathematics,502.356398206747,2.40767140498977,,0,0
+CHE,Switzerland,2006,mathematics,529.656147274817,3.15344481561472,,0,0
+THA,Thailand,2006,mathematics,417.072614011731,2.33580897328473,,0,0
+TTO,Trinidad and Tobago,2006,mathematics,,,—,0,0
+TUN,Tunisia,2006,mathematics,365.479374822148,3.95857874452949,,0,0
+TUR,Türkiye,2006,mathematics,423.941190323101,4.9010463157632,,0,0
+UKR,Ukraine,2006,mathematics,,,—,0,0
+,Ukraine (18 of 27 Regions),2006,mathematics,,,—,0,1
+ARE,United Arab Emirates,2006,mathematics,,,—,0,0
+GBR,United Kingdom,2006,mathematics,495.444158476338,2.14273432429267,,0,0
+USA,United States,2006,mathematics,474.35215765384,4.02051183576552,,0,0
+URY,Uruguay,2006,mathematics,426.799040792705,2.60509758963448,,0,0
+UZB,Uzbekistan,2006,mathematics,,,—,0,0
+VNM,Viet Nam,2006,mathematics,,,—,0,0
+ALB,Albania,2003,mathematics,,,—,0,0
+ALB,Albania (2015),2003,mathematics,,,—,1,0
+DZA,Algeria,2003,mathematics,,,—,0,0
+ARG,Argentina,2003,mathematics,,,—,0,0
+ARG,Argentina (2015),2003,mathematics,,,—,1,0
+AUS,Australia,2003,mathematics,524.266004324964,2.1484469634070402,,0,0
+AUT,Austria,2003,mathematics,505.610983619778,3.26619090470203,,0,0
+,B-S-J-G (China),2003,mathematics,,,—,0,1
+,B-S-J-Z (China),2003,mathematics,,,—,0,1
+,Baku (Azerbaijan),2003,mathematics,,,—,0,1
+BLR,Belarus,2003,mathematics,,,—,0,0
+BEL,Belgium,2003,mathematics,529.286414629863,2.28606060652353,,0,0
+BIH,Bosnia and Herzegovina,2003,mathematics,,,—,0,0
+BRA,Brazil,2003,mathematics,356.015791087644,4.83229580665795,,0,0
+BRN,Brunei Darussalam,2003,mathematics,,,—,0,0
+BGR,Bulgaria,2003,mathematics,,,—,0,0
+KHM,Cambodia,2003,mathematics,,,—,0,0
+CAN,Canada,2003,mathematics,532.486736197024,1.81791685147512,,0,0
+CHL,Chile,2003,mathematics,,,—,0,0
+,Chinese Taipei,2003,mathematics,,,—,0,1
+COL,Colombia,2003,mathematics,,,—,0,0
+CRI,Costa Rica,2003,mathematics,,,—,0,0
+HRV,Croatia,2003,mathematics,,,—,0,0
+CYP,Cyprus,2003,mathematics,,,—,0,0
+CZE,Czech Republic,2003,mathematics,516.455000745028,3.54558815279837,,0,0
+DNK,Denmark,2003,mathematics,514.287675108569,2.74372842307767,,0,0
+DOM,Dominican Republic,2003,mathematics,,,—,0,0
+SLV,El Salvador,2003,mathematics,,,—,0,0
+EST,Estonia,2003,mathematics,,,—,0,0
+FIN,Finland,2003,mathematics,544.289187006198,1.86627259684861,,0,0
+FRA,France,2003,mathematics,510.799473485927,2.50349621123665,,0,0
+GEO,Georgia,2003,mathematics,,,—,0,0
+DEU,Germany,2003,mathematics,502.985532699418,3.31720892330903,,0,0
+GRC,Greece,2003,mathematics,444.911862704937,3.90077544301445,,0,0
+GTM,Guatemala,2003,mathematics,,,—,0,0
+HKG,Hong Kong (China),2003,mathematics,550.383240588331,4.53532379364688,,0,0
+HUN,Hungary,2003,mathematics,490.012392234689,2.83759131061331,,0,0
+ISL,Iceland,2003,mathematics,515.108650286554,1.42342075078638,,0,0
+IDN,Indonesia,2003,mathematics,360.158832165328,3.90856289539323,,0,0
+OECD_AVG,International Average (OECD),2003,mathematics,499.463524900473,0.552361593458666,,0,0
+IRL,Ireland,2003,mathematics,502.837319707831,2.4481210099026,,0,0
+ISR,Israel,2003,mathematics,,,—,0,0
+ITA,Italy,2003,mathematics,465.66421007198,3.07503142503432,,0,0
+JAM,Jamaica,2003,mathematics,,,—,0,0
+JPN,Japan,2003,mathematics,534.136501636472,4.01572357659476,,0,0
+JOR,Jordan,2003,mathematics,,,—,0,0
+KAZ,Kazakhstan,2003,mathematics,,,—,0,0
+KAZ,Kazakhstan (2015),2003,mathematics,,,—,1,0
+KOR,Korea,2003,mathematics,542.227369643416,3.23824597495037,,0,0
+XKX,Kosovo,2003,mathematics,,,—,0,0
+LVA,Latvia,2003,mathematics,483.374948830849,3.68735333455203,,0,0
+LBN,Lebanon,2003,mathematics,,,—,0,0
+LTU,Lithuania,2003,mathematics,,,—,0,0
+LUX,Luxembourg,2003,mathematics,493.208556588694,0.971640970175409,,0,0
+MAC,Macao (China),2003,mathematics,527.270281499519,2.88514567805087,,0,0
+MYS,Malaysia,2003,mathematics,,,—,0,0
+MYS,Malaysia (2015),2003,mathematics,,,—,1,0
+MLT,Malta,2003,mathematics,,,—,0,0
+MEX,Mexico,2003,mathematics,385.218339344223,3.64332608862298,,0,0
+MDA,Moldova,2003,mathematics,,,—,0,0
+MNG,Mongolia,2003,mathematics,,,—,0,0
+MNE,Montenegro,2003,mathematics,,,—,0,0
+MAR,Morocco,2003,mathematics,,,—,0,0
+NLD,Netherlands,2003,mathematics,537.82327629883,3.13017409142245,,0,0
+NZL,New Zealand,2003,mathematics,523.486584874737,2.2568834728543,,0,0
+MKD,North Macedonia,2003,mathematics,,,—,0,0
+NOR,Norway,2003,mathematics,495.185390278491,2.37644123995107,,0,0
+PSE,Palestinian Authority,2003,mathematics,,,—,0,0
+PAN,Panama,2003,mathematics,,,—,0,0
+PRY,Paraguay,2003,mathematics,,,—,0,0
+PER,Peru,2003,mathematics,,,—,0,0
+PHL,Philippines,2003,mathematics,,,—,0,0
+POL,Poland,2003,mathematics,490.238776169126,2.50411433385661,,0,0
+PRT,Portugal,2003,mathematics,466.016694548823,3.40463644358823,,0,0
+QAT,Qatar,2003,mathematics,,,—,0,0
+ROU,Romania,2003,mathematics,,,—,0,0
+RUS,Russia,2003,mathematics,468.406654023418,4.19803260733208,,0,0
+SAU,Saudi Arabia,2003,mathematics,,,—,0,0
+SRB,Serbia,2003,mathematics,,,—,0,0
+SGP,Singapore,2003,mathematics,,,—,0,0
+SVK,Slovak Republic,2003,mathematics,498.183456013749,3.34752713345704,,0,0
+SVN,Slovenia,2003,mathematics,,,—,0,0
+ESP,Spain,2003,mathematics,485.108056486922,2.40929665671555,,0,0
+SWE,Sweden,2003,mathematics,509.046449064095,2.55878646636801,,0,0
+CHE,Switzerland,2003,mathematics,526.55314814434,3.38303687701158,,0,0
+THA,Thailand,2003,mathematics,416.977960429349,2.99826014262177,,0,0
+TTO,Trinidad and Tobago,2003,mathematics,,,—,0,0
+TUN,Tunisia,2003,mathematics,358.73322220757,2.53595490368093,,0,0
+TUR,Türkiye,2003,mathematics,423.41941009499,6.73623054936339,,0,0
+UKR,Ukraine,2003,mathematics,,,—,0,0
+,Ukraine (18 of 27 Regions),2003,mathematics,,,—,0,1
+ARE,United Arab Emirates,2003,mathematics,,,—,0,0
+GBR,United Kingdom,2003,mathematics,508.258081598303,2.42668614235673,,0,0
+USA,United States,2003,mathematics,482.882789475851,2.94895156216363,,0,0
+URY,Uruguay,2003,mathematics,422.199879534705,3.28542381829288,,0,0
+UZB,Uzbekistan,2003,mathematics,,,—,0,0
+VNM,Viet Nam,2003,mathematics,,,—,0,0
+ALB,Albania,2000,mathematics,,,—,0,0
+ALB,Albania (2015),2000,mathematics,,,—,1,0
+DZA,Algeria,2000,mathematics,,,—,0,0
+ARG,Argentina,2000,mathematics,,,—,0,0
+ARG,Argentina (2015),2000,mathematics,,,—,1,0
+AUS,Australia,2000,mathematics,,,—,0,0
+AUT,Austria,2000,mathematics,,,—,0,0
+,B-S-J-G (China),2000,mathematics,,,—,0,1
+,B-S-J-Z (China),2000,mathematics,,,—,0,1
+,Baku (Azerbaijan),2000,mathematics,,,—,0,1
+BLR,Belarus,2000,mathematics,,,—,0,0
+BEL,Belgium,2000,mathematics,,,—,0,0
+BIH,Bosnia and Herzegovina,2000,mathematics,,,—,0,0
+BRA,Brazil,2000,mathematics,,,—,0,0
+BRN,Brunei Darussalam,2000,mathematics,,,—,0,0
+BGR,Bulgaria,2000,mathematics,,,—,0,0
+KHM,Cambodia,2000,mathematics,,,—,0,0
+CAN,Canada,2000,mathematics,,,—,0,0
+CHL,Chile,2000,mathematics,,,—,0,0
+,Chinese Taipei,2000,mathematics,,,—,0,1
+COL,Colombia,2000,mathematics,,,—,0,0
+CRI,Costa Rica,2000,mathematics,,,—,0,0
+HRV,Croatia,2000,mathematics,,,—,0,0
+CYP,Cyprus,2000,mathematics,,,—,0,0
+CZE,Czech Republic,2000,mathematics,,,—,0,0
+DNK,Denmark,2000,mathematics,,,—,0,0
+DOM,Dominican Republic,2000,mathematics,,,—,0,0
+SLV,El Salvador,2000,mathematics,,,—,0,0
+EST,Estonia,2000,mathematics,,,—,0,0
+FIN,Finland,2000,mathematics,,,—,0,0
+FRA,France,2000,mathematics,,,—,0,0
+GEO,Georgia,2000,mathematics,,,—,0,0
+DEU,Germany,2000,mathematics,,,—,0,0
+GRC,Greece,2000,mathematics,,,—,0,0
+GTM,Guatemala,2000,mathematics,,,—,0,0
+HKG,Hong Kong (China),2000,mathematics,,,—,0,0
+HUN,Hungary,2000,mathematics,,,—,0,0
+ISL,Iceland,2000,mathematics,,,—,0,0
+IDN,Indonesia,2000,mathematics,,,—,0,0
+OECD_AVG,International Average (OECD),2000,mathematics,,,—,0,0
+IRL,Ireland,2000,mathematics,,,—,0,0
+ISR,Israel,2000,mathematics,,,—,0,0
+ITA,Italy,2000,mathematics,,,—,0,0
+JAM,Jamaica,2000,mathematics,,,—,0,0
+JPN,Japan,2000,mathematics,,,—,0,0
+JOR,Jordan,2000,mathematics,,,—,0,0
+KAZ,Kazakhstan,2000,mathematics,,,—,0,0
+KAZ,Kazakhstan (2015),2000,mathematics,,,—,1,0
+KOR,Korea,2000,mathematics,,,—,0,0
+XKX,Kosovo,2000,mathematics,,,—,0,0
+LVA,Latvia,2000,mathematics,,,—,0,0
+LBN,Lebanon,2000,mathematics,,,—,0,0
+LTU,Lithuania,2000,mathematics,,,—,0,0
+LUX,Luxembourg,2000,mathematics,,,—,0,0
+MAC,Macao (China),2000,mathematics,,,—,0,0
+MYS,Malaysia,2000,mathematics,,,—,0,0
+MYS,Malaysia (2015),2000,mathematics,,,—,1,0
+MLT,Malta,2000,mathematics,,,—,0,0
+MEX,Mexico,2000,mathematics,,,—,0,0
+MDA,Moldova,2000,mathematics,,,—,0,0
+MNG,Mongolia,2000,mathematics,,,—,0,0
+MNE,Montenegro,2000,mathematics,,,—,0,0
+MAR,Morocco,2000,mathematics,,,—,0,0
+NLD,Netherlands,2000,mathematics,,,—,0,0
+NZL,New Zealand,2000,mathematics,,,—,0,0
+MKD,North Macedonia,2000,mathematics,,,—,0,0
+NOR,Norway,2000,mathematics,,,—,0,0
+PSE,Palestinian Authority,2000,mathematics,,,—,0,0
+PAN,Panama,2000,mathematics,,,—,0,0
+PRY,Paraguay,2000,mathematics,,,—,0,0
+PER,Peru,2000,mathematics,,,—,0,0
+PHL,Philippines,2000,mathematics,,,—,0,0
+POL,Poland,2000,mathematics,,,—,0,0
+PRT,Portugal,2000,mathematics,,,—,0,0
+QAT,Qatar,2000,mathematics,,,—,0,0
+ROU,Romania,2000,mathematics,,,—,0,0
+RUS,Russia,2000,mathematics,,,—,0,0
+SAU,Saudi Arabia,2000,mathematics,,,—,0,0
+SRB,Serbia,2000,mathematics,,,—,0,0
+SGP,Singapore,2000,mathematics,,,—,0,0
+SVK,Slovak Republic,2000,mathematics,,,—,0,0
+SVN,Slovenia,2000,mathematics,,,—,0,0
+ESP,Spain,2000,mathematics,,,—,0,0
+SWE,Sweden,2000,mathematics,,,—,0,0
+CHE,Switzerland,2000,mathematics,,,—,0,0
+THA,Thailand,2000,mathematics,,,—,0,0
+TTO,Trinidad and Tobago,2000,mathematics,,,—,0,0
+TUN,Tunisia,2000,mathematics,,,—,0,0
+TUR,Türkiye,2000,mathematics,,,—,0,0
+UKR,Ukraine,2000,mathematics,,,—,0,0
+,Ukraine (18 of 27 Regions),2000,mathematics,,,—,0,1
+ARE,United Arab Emirates,2000,mathematics,,,—,0,0
+GBR,United Kingdom,2000,mathematics,,,—,0,0
+USA,United States,2000,mathematics,,,—,0,0
+URY,Uruguay,2000,mathematics,,,—,0,0
+UZB,Uzbekistan,2000,mathematics,,,—,0,0
+VNM,Viet Nam,2000,mathematics,,,—,0,0
+ALB,Albania,2022,reading,358.434758201377,1.93468739079746,,0,0
+ALB,Albania (2015),2022,reading,,,—,1,0
+DZA,Algeria,2022,reading,,,—,0,0
+ARG,Argentina,2022,reading,400.744043492905,2.56976670516503,,0,0
+ARG,Argentina (2015),2022,reading,,,—,1,0
+AUS,Australia,2022,reading,498.050939783721,2.01359094213263,,0,0
+AUT,Austria,2022,reading,480.405847218299,2.66825392781198,,0,0
+,B-S-J-G (China),2022,reading,,,—,0,1
+,B-S-J-Z (China),2022,reading,,,—,0,1
+,Baku (Azerbaijan),2022,reading,365.213858305738,2.45261286687782,,0,1
+BLR,Belarus,2022,reading,,,—,0,0
+BEL,Belgium,2022,reading,478.852668384217,2.52359628552783,,0,0
+BIH,Bosnia and Herzegovina,2022,reading,,,—,0,0
+BRA,Brazil,2022,reading,410.35697940699,2.08801903456333,,0,0
+BRN,Brunei Darussalam,2022,reading,429.231911760259,1.1592120142343,,0,0
+BGR,Bulgaria,2022,reading,404.303739515862,3.39575211310247,,0,0
+KHM,Cambodia,2022,reading,328.842780366296,2.08134230591136,,0,0
+CAN,Canada,2022,reading,507.132895827966,1.96562925158186,,0,0
+CHL,Chile,2022,reading,447.978957349531,2.6325600939832,,0,0
+,Chinese Taipei,2022,reading,515.167289970959,3.25125845558765,,0,1
+COL,Colombia,2022,reading,408.66502644949003,3.75103973120745,,0,0
+CRI,Costa Rica,2022,reading,415.233080211732,2.65974698163341,,0,0
+HRV,Croatia,2022,reading,475.498946498598,2.44241964691853,,0,0
+CYP,Cyprus,2022,reading,381.075724444537,1.16419906744193,,0,0
+CZE,Czech Republic,2022,reading,488.603668674511,2.24622393895531,,0,0
+DNK,Denmark,2022,reading,488.800990731327,2.57827486243444,,0,0
+DOM,Dominican Republic,2022,reading,351.312286600181,2.44080089443902,,0,0
+SLV,El Salvador,2022,reading,364.90364380566,2.80402100163654,,0,0
+EST,Estonia,2022,reading,511.030331470555,2.36061773081256,,0,0
+FIN,Finland,2022,reading,490.217684924225,2.25542124766458,,0,0
+FRA,France,2022,reading,473.852157904543,3.07453543479449,,0,0
+GEO,Georgia,2022,reading,373.858350840426,2.28792429843934,,0,0
+DEU,Germany,2022,reading,479.794024717816,3.60910370973535,,0,0
+GRC,Greece,2022,reading,438.440625137556,2.83362526687396,,0,0
+GTM,Guatemala,2022,reading,374.121870837096,2.43764436997363,,0,0
+HKG,Hong Kong (China),2022,reading,499.701340798594,2.848478102968,,0,0
+HUN,Hungary,2022,reading,472.974725957346,2.82795059179986,,0,0
+ISL,Iceland,2022,reading,435.922994556826,2.06757484321092,,0,0
+IDN,Indonesia,2022,reading,358.569859616387,2.90660562579043,,0,0
+OECD_AVG,International Average (OECD),2022,reading,475.588873477959,0.452402444804983,,0,0
+IRL,Ireland,2022,reading,516.009975114415,2.33257958710736,,0,0
+ISR,Israel,2022,reading,473.832698363978,3.4873412382252,,0,0
+ITA,Italy,2022,reading,481.598277687937,2.68022814088843,,0,0
+JAM,Jamaica,2022,reading,409.632786517753,4.20855293795118,,0,0
+JPN,Japan,2022,reading,515.854613544371,3.17689977684447,,0,0
+JOR,Jordan,2022,reading,342.165828085766,2.40134381158561,,0,0
+KAZ,Kazakhstan,2022,reading,386.284748216941,1.66338635080849,,0,0
+KAZ,Kazakhstan (2015),2022,reading,,,—,1,0
+KOR,Korea,2022,reading,515.415392097575,3.63230985917969,,0,0
+XKX,Kosovo,2022,reading,342.194420562588,1.05950468541109,,0,0
+LVA,Latvia,2022,reading,474.568650865282,2.45999889284032,,0,0
+LBN,Lebanon,2022,reading,,,—,0,0
+LTU,Lithuania,2022,reading,471.834230076223,2.20971096985157,,0,0
+LUX,Luxembourg,2022,reading,,,—,0,0
+MAC,Macao (China),2022,reading,510.405121874479,1.34600164437467,,0,0
+MYS,Malaysia,2022,reading,388.087808161818,2.74782941776867,,0,0
+MYS,Malaysia (2015),2022,reading,,,—,1,0
+MLT,Malta,2022,reading,445.298838375462,1.90321526097729,,0,0
+MEX,Mexico,2022,reading,415.358962044242,2.92398955747983,,0,0
+MDA,Moldova,2022,reading,410.935398951432,2.51072148067078,,0,0
+MNG,Mongolia,2022,reading,378.419873634499,2.25417732540016,,0,0
+MNE,Montenegro,2022,reading,405.020456143744,1.34998188179404,,0,0
+MAR,Morocco,2022,reading,339.364924933843,3.97381368830059,,0,0
+NLD,Netherlands,2022,reading,459.24290800805,4.28220504761297,,0,0
+NZL,New Zealand,2022,reading,500.853010887401,2.11735139827524,,0,0
+MKD,North Macedonia,2022,reading,358.522122247157,0.814515019926029,,0,0
+NOR,Norway,2022,reading,476.523877973944,2.54204907962525,,0,0
+PSE,Palestinian Authority,2022,reading,349.157050453108,2.0324156581386,,0,0
+PAN,Panama,2022,reading,391.953355235988,3.41490613038284,,0,0
+PRY,Paraguay,2022,reading,373.155654313726,2.44496787557887,,0,0
+PER,Peru,2022,reading,408.247856046883,2.72775710292691,,0,0
+PHL,Philippines,2022,reading,346.547387252531,3.40017762054311,,0,0
+POL,Poland,2022,reading,488.71362897567,2.74014389172536,,0,0
+PRT,Portugal,2022,reading,476.588611159465,2.66320603263498,,0,0
+QAT,Qatar,2022,reading,419.304267551143,1.4478533212329,,0,0
+ROU,Romania,2022,reading,428.496017329943,3.98000875753727,,0,0
+RUS,Russia,2022,reading,,,—,0,0
+SAU,Saudi Arabia,2022,reading,382.551049350324,1.98926900156342,,0,0
+SRB,Serbia,2022,reading,440.354969507413,2.78589502121027,,0,0
+SGP,Singapore,2022,reading,542.553322409613,1.87218817406978,,0,0
+SVK,Slovak Republic,2022,reading,446.86060741273,3.10305884647953,,0,0
+SVN,Slovenia,2022,reading,468.536012818328,1.64436053092778,,0,0
+ESP,Spain,2022,reading,474.307112448912,1.6535599321424,,0,0
+SWE,Sweden,2022,reading,486.975155806143,2.48994344080015,,0,0
+CHE,Switzerland,2022,reading,483.331733841465,2.2583466022079,,0,0
+THA,Thailand,2022,reading,378.66300441888,2.82034335068307,,0,0
+TTO,Trinidad and Tobago,2022,reading,,,—,0,0
+TUN,Tunisia,2022,reading,,,—,0,0
+TUR,Türkiye,2022,reading,456.084040678107,1.8521575183551,,0,0
+UKR,Ukraine,2022,reading,,,—,0,0
+,Ukraine (18 of 27 Regions),2022,reading,427.526952382303,3.93189225319591,,0,1
+ARE,United Arab Emirates,2022,reading,417.349749989836,1.33564115214924,,0,0
+GBR,United Kingdom,2022,reading,494.404626106592,2.37125210729149,,0,0
+USA,United States,2022,reading,503.937573473999,4.32621631200909,,0,0
+URY,Uruguay,2022,reading,430.359724438549,2.40508895062696,,0,0
+UZB,Uzbekistan,2022,reading,335.504899734341,2.0032524379835,,0,0
+VNM,Viet Nam,2022,reading,461.887965807599,3.9364101429792,,0,0
+ALB,Albania,2018,reading,405.429366265036,1.92229083656818,,0,0
+ALB,Albania (2015),2018,reading,,,—,1,0
+DZA,Algeria,2018,reading,,,—,0,0
+ARG,Argentina,2018,reading,401.503108989067,2.97704266390906,,0,0
+ARG,Argentina (2015),2018,reading,,,—,1,0
+AUS,Australia,2018,reading,502.631724296467,1.63434306174574,,0,0
+AUT,Austria,2018,reading,484.392568467887,2.6974721156676,,0,0
+,B-S-J-G (China),2018,reading,,,—,0,1
+,B-S-J-Z (China),2018,reading,555.236243937684,2.74519599145125,,0,1
+,Baku (Azerbaijan),2018,reading,389.388333926109,2.50581392908672,,0,1
+BLR,Belarus,2018,reading,473.788447220801,2.43506076871274,,0,0
+BEL,Belgium,2018,reading,492.864438651366,2.3219733461835,,0,0
+BIH,Bosnia and Herzegovina,2018,reading,402.977821256095,2.92506340435251,,0,0
+BRA,Brazil,2018,reading,412.873316507874,2.11098215180407,,0,0
+BRN,Brunei Darussalam,2018,reading,408.069943872968,0.89776628319362,,0,0
+BGR,Bulgaria,2018,reading,419.844006057547,3.91257712963828,,0,0
+KHM,Cambodia,2018,reading,,,—,0,0
+CAN,Canada,2018,reading,520.085520949744,1.7997161683133,,0,0
+CHL,Chile,2018,reading,452.272554183497,2.64376614217755,,0,0
+,Chinese Taipei,2018,reading,502.601147134397,2.8384187822669,,0,1
+COL,Colombia,2018,reading,412.295084993445,3.25134381827793,,0,0
+CRI,Costa Rica,2018,reading,426.498225009681,3.42030696088363,,0,0
+HRV,Croatia,2018,reading,478.989152347431,2.66851312375716,,0,0
+CYP,Cyprus,2018,reading,424.358247109201,1.3684263207378,,0,0
+CZE,Czech Republic,2018,reading,490.218814836455,2.54785100558422,,0,0
+DNK,Denmark,2018,reading,501.129933709977,1.79545753551076,,0,0
+DOM,Dominican Republic,2018,reading,341.625620659642,2.86374379506382,,0,0
+SLV,El Salvador,2018,reading,,,—,0,0
+EST,Estonia,2018,reading,523.017018368238,1.84224217112886,,0,0
+FIN,Finland,2018,reading,520.078748191683,2.30710197944615,,0,0
+FRA,France,2018,reading,492.606479196793,2.32097890087868,,0,0
+GEO,Georgia,2018,reading,379.75254063835,2.16133265328277,,0,0
+DEU,Germany,2018,reading,498.279256946497,3.02540801401651,,0,0
+GRC,Greece,2018,reading,457.414394765687,3.62099971661157,,0,0
+GTM,Guatemala,2018,reading,,,—,0,0
+HKG,Hong Kong (China),2018,reading,524.283117176088,2.73170953197716,,0,0
+HUN,Hungary,2018,reading,475.986672249044,2.25096209838043,,0,0
+ISL,Iceland,2018,reading,473.974316906601,1.74151056831265,,0,0
+IDN,Indonesia,2018,reading,370.965380789598,2.55909790274831,,0,0
+OECD_AVG,International Average (OECD),2018,reading,485.487406258115,0.414011136035155,,0,0
+IRL,Ireland,2018,reading,518.078459209218,2.2444777642121,,0,0
+ISR,Israel,2018,reading,470.415177988484,3.67098534632596,,0,0
+ITA,Italy,2018,reading,476.284679290674,2.43891027759456,,0,0
+JAM,Jamaica,2018,reading,,,—,0,0
+JPN,Japan,2018,reading,503.856040959644,2.67097354975403,,0,0
+JOR,Jordan,2018,reading,419.063660820261,2.93503571109303,,0,0
+KAZ,Kazakhstan,2018,reading,386.909274608434,1.46052188352501,,0,0
+KAZ,Kazakhstan (2015),2018,reading,,,—,1,0
+KOR,Korea,2018,reading,514.052288243438,2.94054294502259,,0,0
+XKX,Kosovo,2018,reading,353.065432502117,1.14033971804232,,0,0
+LVA,Latvia,2018,reading,478.69867415764,1.61685580583267,,0,0
+LBN,Lebanon,2018,reading,353.355316564387,4.31799062069651,,0,0
+LTU,Lithuania,2018,reading,475.873479690047,1.51827646098415,,0,0
+LUX,Luxembourg,2018,reading,469.985389253798,1.12589086878895,,0,0
+MAC,Macao (China),2018,reading,525.116168790305,1.22714693881123,,0,0
+MYS,Malaysia,2018,reading,414.979514164134,2.86783172461489,,0,0
+MYS,Malaysia (2015),2018,reading,,,—,1,0
+MLT,Malta,2018,reading,448.234760371158,1.72985039158222,,0,0
+MEX,Mexico,2018,reading,420.468892301231,2.74627873120419,,0,0
+MDA,Moldova,2018,reading,423.99296566039,2.44475233339681,,0,0
+MNG,Mongolia,2018,reading,,,—,0,0
+MNE,Montenegro,2018,reading,421.057573414817,1.05494030213676,,0,0
+MAR,Morocco,2018,reading,359.387886131127,3.12614461258434,,0,0
+NLD,Netherlands,2018,reading,484.783725108727,2.65086441996447,,0,0
+NZL,New Zealand,2018,reading,505.727283416393,2.04314311773615,,0,0
+MKD,North Macedonia,2018,reading,392.667769514773,1.10404827582191,,0,0
+NOR,Norway,2018,reading,499.450956252606,2.17184876850053,,0,0
+PSE,Palestinian Authority,2018,reading,,,—,0,0
+PAN,Panama,2018,reading,376.971316680597,2.95403070590289,,0,0
+PRY,Paraguay,2018,reading,,,—,0,0
+PER,Peru,2018,reading,400.513705414092,2.96265577547487,,0,0
+PHL,Philippines,2018,reading,339.691590532852,3.28961926128412,,0,0
+POL,Poland,2018,reading,511.855695389411,2.70245796225837,,0,0
+PRT,Portugal,2018,reading,491.800785148239,2.42893074608497,,0,0
+QAT,Qatar,2018,reading,407.091792265396,0.768750736767269,,0,0
+ROU,Romania,2018,reading,427.703145831144,5.14037670747288,,0,0
+RUS,Russia,2018,reading,478.50193409492,3.07568765535558,,0,0
+SAU,Saudi Arabia,2018,reading,399.151658203785,2.95946449241113,,0,0
+SRB,Serbia,2018,reading,439.466341432205,3.2736102216887,,0,0
+SGP,Singapore,2018,reading,549.464707810135,1.58721423347844,,0,0
+SVK,Slovak Republic,2018,reading,457.983966991548,2.23412916043437,,0,0
+SVN,Slovenia,2018,reading,495.34561516069,1.23229927583677,,0,0
+ESP,Spain,2018,reading,,,—,0,0
+SWE,Sweden,2018,reading,505.785220484632,3.02477156164391,,0,0
+CHE,Switzerland,2018,reading,483.929405173948,3.12432244641972,,0,0
+THA,Thailand,2018,reading,392.888640467105,3.23158322153935,,0,0
+TTO,Trinidad and Tobago,2018,reading,,,—,0,0
+TUN,Tunisia,2018,reading,,,—,0,0
+TUR,Türkiye,2018,reading,465.631665688195,2.17121443708111,,0,0
+UKR,Ukraine,2018,reading,465.950148126983,3.49912509857191,,0,0
+,Ukraine (18 of 27 Regions),2018,reading,,,—,0,1
+ARE,United Arab Emirates,2018,reading,431.78176948128,2.30220421709013,,0,0
+GBR,United Kingdom,2018,reading,503.92810939578,2.58259132656053,,0,0
+USA,United States,2018,reading,505.35277052285,3.56867321578085,,0,0
+URY,Uruguay,2018,reading,427.117618163872,2.76199147302114,,0,0
+UZB,Uzbekistan,2018,reading,,,—,0,0
+VNM,Viet Nam,2018,reading,,,—,0,0
+ALB,Albania,2015,reading,,,—,0,0
+ALB,Albania (2015),2015,reading,405.258760080247,4.13018293310345,,1,0
+DZA,Algeria,2015,reading,349.859252462198,3.00084383537429,,0,0
+ARG,Argentina,2015,reading,,,—,0,0
+ARG,Argentina (2015),2015,reading,425.303119437686,3.2211159290814,,1,0
+AUS,Australia,2015,reading,502.900559808559,1.69089195417412,,0,0
+AUT,Austria,2015,reading,484.865597140278,2.83527769056109,,0,0
+,B-S-J-G (China),2015,reading,493.941212281351,5.13191352851905,,0,1
+,B-S-J-Z (China),2015,reading,,,—,0,1
+,Baku (Azerbaijan),2015,reading,,,—,0,1
+BLR,Belarus,2015,reading,,,—,0,0
+BEL,Belgium,2015,reading,498.524189185728,2.41570577296455,,0,0
+BIH,Bosnia and Herzegovina,2015,reading,,,—,0,0
+BRA,Brazil,2015,reading,407.348592265637,2.75015518246663,,0,0
+BRN,Brunei Darussalam,2015,reading,,,—,0,0
+BGR,Bulgaria,2015,reading,431.717532840855,4.99770800153657,,0,0
+KHM,Cambodia,2015,reading,,,—,0,0
+CAN,Canada,2015,reading,526.667805420688,2.30093955901641,,0,0
+CHL,Chile,2015,reading,458.570876114578,2.58487790390625,,0,0
+,Chinese Taipei,2015,reading,497.099091878095,2.49673720045445,,0,1
+COL,Colombia,2015,reading,424.905167016417,2.9446880670641,,0,0
+CRI,Costa Rica,2015,reading,427.487548206914,2.63497937952456,,0,0
+HRV,Croatia,2015,reading,486.863186279383,2.67681550419441,,0,0
+CYP,Cyprus,2015,reading,442.831433208427,1.65870967982431,,0,0
+CZE,Czech Republic,2015,reading,487.250141265609,2.59970687488695,,0,0
+DNK,Denmark,2015,reading,499.814584102513,2.54454740364931,,0,0
+DOM,Dominican Republic,2015,reading,357.73769635133,3.05348968145621,,0,0
+SLV,El Salvador,2015,reading,,,—,0,0
+EST,Estonia,2015,reading,519.142855000901,2.21768839019032,,0,0
+FIN,Finland,2015,reading,526.42474708612,2.5465765355845,,0,0
+FRA,France,2015,reading,499.306141902095,2.50701974033874,,0,0
+GEO,Georgia,2015,reading,401.28813510148,2.9576712058017,,0,0
+DEU,Germany,2015,reading,509.104138668807,3.01848986480576,,0,0
+GRC,Greece,2015,reading,467.03953791181,4.33869742386642,,0,0
+GTM,Guatemala,2015,reading,,,—,0,0
+HKG,Hong Kong (China),2015,reading,526.675339980811,2.68850877537754,,0,0
+HUN,Hungary,2015,reading,469.523257871731,2.65905464068802,,0,0
+ISL,Iceland,2015,reading,481.525540993272,1.98496380077947,,0,0
+IDN,Indonesia,2015,reading,397.259494291457,2.86584081912289,,0,0
+OECD_AVG,International Average (OECD),2015,reading,488.526608059051,0.445904741527745,,0,0
+IRL,Ireland,2015,reading,520.814841252693,2.46605497105846,,0,0
+ISR,Israel,2015,reading,478.960642660077,3.77659332587244,,0,0
+ITA,Italy,2015,reading,484.75799607622,2.68139711214349,,0,0
+JAM,Jamaica,2015,reading,,,—,0,0
+JPN,Japan,2015,reading,515.958479907217,3.19721084452282,,0,0
+JOR,Jordan,2015,reading,408.102197406134,2.92517351238999,,0,0
+KAZ,Kazakhstan,2015,reading,,,—,0,0
+KAZ,Kazakhstan (2015),2015,reading,427.141020345013,3.42468912686246,,1,0
+KOR,Korea,2015,reading,517.436709705064,3.50472356438923,,0,0
+XKX,Kosovo,2015,reading,347.125902902881,1.56898212571905,,0,0
+LVA,Latvia,2015,reading,487.758098543551,1.80202994363051,,0,0
+LBN,Lebanon,2015,reading,346.548976863112,4.41355695210429,,0,0
+LTU,Lithuania,2015,reading,472.406552219942,2.73592866028561,,0,0
+LUX,Luxembourg,2015,reading,481.439097299908,1.44144487935122,,0,0
+MAC,Macao (China),2015,reading,508.69051853536,1.25069393996056,,0,0
+MYS,Malaysia,2015,reading,,,—,0,0
+MYS,Malaysia (2015),2015,reading,430.578196329977,3.47584589829287,,1,0
+MLT,Malta,2015,reading,446.666142503734,1.77879442935408,,0,0
+MEX,Mexico,2015,reading,423.276479218343,2.58361375565431,,0,0
+MDA,Moldova,2015,reading,416.229262257335,2.51747000976465,,0,0
+MNG,Mongolia,2015,reading,,,—,0,0
+MNE,Montenegro,2015,reading,426.884477610023,1.57885957881981,,0,0
+MAR,Morocco,2015,reading,,,—,0,0
+NLD,Netherlands,2015,reading,502.959051173655,2.41174320173018,,0,0
+NZL,New Zealand,2015,reading,509.27071261803,2.40467892134205,,0,0
+MKD,North Macedonia,2015,reading,351.741548568668,1.40819618878231,,0,0
+NOR,Norway,2015,reading,513.191172837735,2.5093295663517,,0,0
+PSE,Palestinian Authority,2015,reading,,,—,0,0
+PAN,Panama,2015,reading,,,—,0,0
+PRY,Paraguay,2015,reading,,,—,0,0
+PER,Peru,2015,reading,397.541439205898,2.88703278065365,,0,0
+PHL,Philippines,2015,reading,,,—,0,0
+POL,Poland,2015,reading,505.697070414596,2.48475330369898,,0,0
+PRT,Portugal,2015,reading,498.128905627169,2.69356000666508,,0,0
+QAT,Qatar,2015,reading,401.887331031922,1.01913628064994,,0,0
+ROU,Romania,2015,reading,433.616598028163,4.06744564149703,,0,0
+RUS,Russia,2015,reading,494.627832497879,3.08174247484207,,0,0
+SAU,Saudi Arabia,2015,reading,,,—,0,0
+SRB,Serbia,2015,reading,,,—,0,0
+SGP,Singapore,2015,reading,535.10015402686,1.63496656152028,,0,0
+SVK,Slovak Republic,2015,reading,452.51433687694,2.82819783043102,,0,0
+SVN,Slovenia,2015,reading,505.215880573471,1.47290240077253,,0,0
+ESP,Spain,2015,reading,495.576435300579,2.36376253982168,,0,0
+SWE,Sweden,2015,reading,500.155606596667,3.48340038026488,,0,0
+CHE,Switzerland,2015,reading,492.198228583899,3.03101997915657,,0,0
+THA,Thailand,2015,reading,409.130115386446,3.34887586843586,,0,0
+TTO,Trinidad and Tobago,2015,reading,427.273253045884,1.48755562597664,,0,0
+TUN,Tunisia,2015,reading,361.055509004685,3.06496597470303,,0,0
+TUR,Türkiye,2015,reading,428.335092574425,3.96406439355248,,0,0
+UKR,Ukraine,2015,reading,,,—,0,0
+,Ukraine (18 of 27 Regions),2015,reading,,,—,0,1
+ARE,United Arab Emirates,2015,reading,433.54229040648,2.87055143611551,,0,0
+GBR,United Kingdom,2015,reading,497.971931138743,2.76937722403037,,0,0
+USA,United States,2015,reading,496.935097348993,3.40747715234797,,0,0
+URY,Uruguay,2015,reading,436.572131497653,2.54986211132226,,0,0
+UZB,Uzbekistan,2015,reading,,,—,0,0
+VNM,Viet Nam,2015,reading,486.773764009064,3.73078934921129,,0,0
+ALB,Albania,2012,reading,393.964251958639,3.19579870476037,,0,0
+ALB,Albania (2015),2012,reading,,,—,1,0
+DZA,Algeria,2012,reading,,,—,0,0
+ARG,Argentina,2012,reading,395.979122756395,3.70443101774421,,0,0
+ARG,Argentina (2015),2012,reading,,,—,1,0
+AUS,Australia,2012,reading,511.803997635699,1.5767988883048,,0,0
+AUT,Austria,2012,reading,489.609335165838,2.76119119481348,,0,0
+,B-S-J-G (China),2012,reading,,,—,0,1
+,B-S-J-Z (China),2012,reading,,,—,0,1
+,Baku (Azerbaijan),2012,reading,,,—,0,1
+BLR,Belarus,2012,reading,,,—,0,0
+BEL,Belgium,2012,reading,508.617876502673,2.25406265801555,,0,0
+BIH,Bosnia and Herzegovina,2012,reading,,,—,0,0
+BRA,Brazil,2012,reading,406.533157828888,2.03037311694422,,0,0
+BRN,Brunei Darussalam,2012,reading,,,—,0,0
+BGR,Bulgaria,2012,reading,436.125725414379,6.02258216355908,,0,0
+KHM,Cambodia,2012,reading,,,—,0,0
+CAN,Canada,2012,reading,523.124003069067,1.92637815860874,,0,0
+CHL,Chile,2012,reading,441.398163887605,2.90210282422422,,0,0
+,Chinese Taipei,2012,reading,523.118904016303,3.02921394856338,,0,1
+COL,Colombia,2012,reading,403.402534176932,3.44558476806475,,0,0
+CRI,Costa Rica,2012,reading,440.547810736318,3.50373724410181,,0,0
+HRV,Croatia,2012,reading,484.565032209405,3.30637666603959,,0,0
+CYP,Cyprus,2012,reading,448.952978603654,1.18371250440441,,0,0
+CZE,Czech Republic,2012,reading,492.88973841498,2.87068406965534,,0,0
+DNK,Denmark,2012,reading,496.130881482586,2.64781653324185,,0,0
+DOM,Dominican Republic,2012,reading,,,—,0,0
+SLV,El Salvador,2012,reading,,,—,0,0
+EST,Estonia,2012,reading,516.294184414524,2.03162076167466,,0,0
+FIN,Finland,2012,reading,524.021669776685,2.38165239784216,,0,0
+FRA,France,2012,reading,505.481483331388,2.82638886501449,,0,0
+GEO,Georgia,2012,reading,,,—,0,0
+DEU,Germany,2012,reading,507.676529642374,2.81600855328172,,0,0
+GRC,Greece,2012,reading,477.197176601273,3.26745152945289,,0,0
+GTM,Guatemala,2012,reading,,,—,0,0
+HKG,Hong Kong (China),2012,reading,544.600086012685,2.78817380076086,,0,0
+HUN,Hungary,2012,reading,488.461333940555,3.15708982580688,,0,0
+ISL,Iceland,2012,reading,482.522440017489,1.80109841818013,,0,0
+IDN,Indonesia,2012,reading,396.120094523271,4.20669403916992,,0,0
+OECD_AVG,International Average (OECD),2012,reading,491.821206719669,0.479147375876033,,0,0
+IRL,Ireland,2012,reading,523.1732100969,2.55036553754957,,0,0
+ISR,Israel,2012,reading,485.803212570563,5.00679798389696,,0,0
+ITA,Italy,2012,reading,489.754403343757,1.97153390041882,,0,0
+JAM,Jamaica,2012,reading,,,—,0,0
+JPN,Japan,2012,reading,538.051484818413,3.67301532197577,,0,0
+JOR,Jordan,2012,reading,399.034747069584,3.55775190966528,,0,0
+KAZ,Kazakhstan,2012,reading,392.736233260165,2.68998989135877,,0,0
+KAZ,Kazakhstan (2015),2012,reading,,,—,1,0
+KOR,Korea,2012,reading,535.790490108391,3.94138342444057,,0,0
+XKX,Kosovo,2012,reading,,,—,0,0
+LVA,Latvia,2012,reading,488.694414080658,2.38561795992811,,0,0
+LBN,Lebanon,2012,reading,,,—,0,0
+LTU,Lithuania,2012,reading,477.306611927541,2.48118901581802,,0,0
+LUX,Luxembourg,2012,reading,487.807042554257,1.54181156886418,,0,0
+MAC,Macao (China),2012,reading,508.949255450657,0.906235024686662,,0,0
+MYS,Malaysia,2012,reading,398.196059905239,3.33123988798658,,0,0
+MYS,Malaysia (2015),2012,reading,,,—,1,0
+MLT,Malta,2012,reading,,,—,0,0
+MEX,Mexico,2012,reading,423.553761875741,1.51422326440848,,0,0
+MDA,Moldova,2012,reading,,,—,0,0
+MNG,Mongolia,2012,reading,,,—,0,0
+MNE,Montenegro,2012,reading,422.111354172533,1.18374789947703,,0,0
+MAR,Morocco,2012,reading,,,—,0,0
+NLD,Netherlands,2012,reading,511.229965383948,3.46915884374582,,0,0
+NZL,New Zealand,2012,reading,512.186793259588,2.39817422312626,,0,0
+MKD,North Macedonia,2012,reading,,,—,0,0
+NOR,Norway,2012,reading,503.936685776949,3.21520067791238,,0,0
+PSE,Palestinian Authority,2012,reading,,,—,0,0
+PAN,Panama,2012,reading,,,—,0,0
+PRY,Paraguay,2012,reading,,,—,0,0
+PER,Peru,2012,reading,384.151223468652,4.34428391940566,,0,0
+PHL,Philippines,2012,reading,,,—,0,0
+POL,Poland,2012,reading,518.186880680842,3.13638694931508,,0,0
+PRT,Portugal,2012,reading,487.757687346949,3.75111094166748,,0,0
+QAT,Qatar,2012,reading,387.50413025504,0.823680387874962,,0,0
+ROU,Romania,2012,reading,437.599488235172,3.97765275686071,,0,0
+RUS,Russia,2012,reading,475.149374016109,2.97416144742514,,0,0
+SAU,Saudi Arabia,2012,reading,,,—,0,0
+SRB,Serbia,2012,reading,,,—,0,0
+SGP,Singapore,2012,reading,542.215834239239,1.36951488393193,,0,0
+SVK,Slovak Republic,2012,reading,462.767032630339,4.17102742822635,,0,0
+SVN,Slovenia,2012,reading,481.316283515312,1.21820484694456,,0,0
+ESP,Spain,2012,reading,487.939181585192,1.90900814332893,,0,0
+SWE,Sweden,2012,reading,483.335005680295,3.00269420206858,,0,0
+CHE,Switzerland,2012,reading,509.040249712766,2.56535522846652,,0,0
+THA,Thailand,2012,reading,441.219934145045,3.0835035655837,,0,0
+TTO,Trinidad and Tobago,2012,reading,,,—,0,0
+TUN,Tunisia,2012,reading,404.078467410285,4.50858587415099,,0,0
+TUR,Türkiye,2012,reading,475.491466282333,4.21461532062097,,0,0
+UKR,Ukraine,2012,reading,,,—,0,0
+,Ukraine (18 of 27 Regions),2012,reading,,,—,0,1
+ARE,United Arab Emirates,2012,reading,441.703736209317,2.49622624313388,,0,0
+GBR,United Kingdom,2012,reading,499.323115276828,3.49997827052676,,0,0
+USA,United States,2012,reading,497.581718043885,3.74392011065228,,0,0
+URY,Uruguay,2012,reading,411.348919222038,3.15512234420904,,0,0
+UZB,Uzbekistan,2012,reading,,,—,0,0
+VNM,Viet Nam,2012,reading,508.218990525319,4.39681799621619,,0,0
+ALB,Albania,2009,reading,384.816602383837,4.03607956864483,,0,0
+ALB,Albania (2015),2009,reading,,,—,1,0
+DZA,Algeria,2009,reading,,,—,0,0
+ARG,Argentina,2009,reading,398.260879916509,4.63357262146155,,0,0
+ARG,Argentina (2015),2009,reading,,,—,1,0
+AUS,Australia,2009,reading,514.900655282061,2.33742146231919,,0,0
+AUT,Austria,2009,reading,470.2836321014,2.94808163801763,,0,0
+,B-S-J-G (China),2009,reading,,,—,0,1
+,B-S-J-Z (China),2009,reading,,,—,0,1
+,Baku (Azerbaijan),2009,reading,,,—,0,1
+BLR,Belarus,2009,reading,,,—,0,0
+BEL,Belgium,2009,reading,505.945796164121,2.3497604214682,,0,0
+BIH,Bosnia and Herzegovina,2009,reading,,,—,0,0
+BRA,Brazil,2009,reading,411.754927390411,2.72780208171515,,0,0
+BRN,Brunei Darussalam,2009,reading,,,—,0,0
+BGR,Bulgaria,2009,reading,429.081087013673,6.68125665921959,,0,0
+KHM,Cambodia,2009,reading,,,—,0,0
+CAN,Canada,2009,reading,524.241833323209,1.48317742934761,,0,0
+CHL,Chile,2009,reading,449.36960714808,3.12547411990509,,0,0
+,Chinese Taipei,2009,reading,495.240465323958,2.59605702868462,,0,1
+COL,Colombia,2009,reading,413.18149910984,3.74259381258234,,0,0
+CRI,Costa Rica,2009,reading,,,—,0,0
+HRV,Croatia,2009,reading,475.748886149044,2.87065811064682,,0,0
+CYP,Cyprus,2009,reading,,,—,0,0
+CZE,Czech Republic,2009,reading,478.18672044853,2.89212097931432,,0,0
+DNK,Denmark,2009,reading,494.916161678163,2.0739166836593,,0,0
+DOM,Dominican Republic,2009,reading,,,—,0,0
+SLV,El Salvador,2009,reading,,,—,0,0
+EST,Estonia,2009,reading,500.961865446796,2.63547970912481,,0,0
+FIN,Finland,2009,reading,535.877984525269,2.25382828215124,,0,0
+FRA,France,2009,reading,495.616541463166,3.44186758923295,,0,0
+GEO,Georgia,2009,reading,,,—,0,0
+DEU,Germany,2009,reading,497.305058025125,2.65580816291036,,0,0
+GRC,Greece,2009,reading,482.776241797933,4.3221523842819,,0,0
+GTM,Guatemala,2009,reading,,,—,0,0
+HKG,Hong Kong (China),2009,reading,533.151267611458,2.11735927976477,,0,0
+HUN,Hungary,2009,reading,494.178753252436,3.1747481638153,,0,0
+ISL,Iceland,2009,reading,500.28331929788,1.40937574133802,,0,0
+IDN,Indonesia,2009,reading,401.70519572394,3.73522276732081,,0,0
+OECD_AVG,International Average (OECD),2009,reading,490.343792422423,0.46817206699591,,0,0
+IRL,Ireland,2009,reading,495.639108608594,2.97190439970175,,0,0
+ISR,Israel,2009,reading,473.989950561693,3.63373360910478,,0,0
+ITA,Italy,2009,reading,486.051098757996,1.57215413708468,,0,0
+JAM,Jamaica,2009,reading,,,—,0,0
+JPN,Japan,2009,reading,519.857722356738,3.46563141421842,,0,0
+JOR,Jordan,2009,reading,405.009317222847,3.30773431956646,,0,0
+KAZ,Kazakhstan,2009,reading,390.41007637389,3.07243166228167,,0,0
+KAZ,Kazakhstan (2015),2009,reading,,,—,1,0
+KOR,Korea,2009,reading,539.267483862756,3.46056343165205,,0,0
+XKX,Kosovo,2009,reading,,,—,0,0
+LVA,Latvia,2009,reading,483.960145434814,2.95700608355703,,0,0
+LBN,Lebanon,2009,reading,,,—,0,0
+LTU,Lithuania,2009,reading,468.442734468486,2.39107280116032,,0,0
+LUX,Luxembourg,2009,reading,472.173386685468,1.25341627575644,,0,0
+MAC,Macao (China),2009,reading,486.635349272502,0.891836972575306,,0,0
+MYS,Malaysia,2009,reading,,,—,0,0
+MYS,Malaysia (2015),2009,reading,,,—,1,0
+MLT,Malta,2009,reading,,,—,0,0
+MEX,Mexico,2009,reading,425.265299259775,1.95320158283757,,0,0
+MDA,Moldova,2009,reading,,,—,0,0
+MNG,Mongolia,2009,reading,,,—,0,0
+MNE,Montenegro,2009,reading,407.547769702901,1.71648590164999,,0,0
+MAR,Morocco,2009,reading,,,—,0,0
+NLD,Netherlands,2009,reading,508.403722914336,5.14958064994925,,0,0
+NZL,New Zealand,2009,reading,520.880008657556,2.35326269749406,,0,0
+MKD,North Macedonia,2009,reading,,,—,0,0
+NOR,Norway,2009,reading,503.230020395488,2.58080514033821,,0,0
+PSE,Palestinian Authority,2009,reading,,,—,0,0
+PAN,Panama,2009,reading,,,‡,0,0
+PRY,Paraguay,2009,reading,,,—,0,0
+PER,Peru,2009,reading,369.695760732583,3.95140808798151,,0,0
+PHL,Philippines,2009,reading,,,—,0,0
+POL,Poland,2009,reading,500.478482589019,2.6048386924373,,0,0
+PRT,Portugal,2009,reading,489.334923843155,3.06685868503253,,0,0
+QAT,Qatar,2009,reading,371.716030920156,0.764531540321011,,0,0
+ROU,Romania,2009,reading,424.458328736183,4.09456363492281,,0,0
+RUS,Russia,2009,reading,459.39592932798803,3.33609605504572,,0,0
+SAU,Saudi Arabia,2009,reading,,,—,0,0
+SRB,Serbia,2009,reading,,,‡,0,0
+SGP,Singapore,2009,reading,525.896516683798,1.05594909135762,,0,0
+SVK,Slovak Republic,2009,reading,477.44335249992,2.54354881774593,,0,0
+SVN,Slovenia,2009,reading,483.082042159636,1.03202018863329,,0,0
+ESP,Spain,2009,reading,481.042325987875,2.02005697950092,,0,0
+SWE,Sweden,2009,reading,497.449423337328,2.87965224800738,,0,0
+CHE,Switzerland,2009,reading,500.500211745811,2.44357652647105,,0,0
+THA,Thailand,2009,reading,421.374414277479,2.64035604778237,,0,0
+TTO,Trinidad and Tobago,2009,reading,416.452331810188,1.23606203100815,,0,0
+TUN,Tunisia,2009,reading,403.632655580959,2.8798957692895,,0,0
+TUR,Türkiye,2009,reading,464.194375321965,3.52082893482193,,0,0
+UKR,Ukraine,2009,reading,,,—,0,0
+,Ukraine (18 of 27 Regions),2009,reading,,,—,0,1
+ARE,United Arab Emirates,2009,reading,,,—,0,0
+GBR,United Kingdom,2009,reading,494.182010034758,2.28046978480756,,0,0
+USA,United States,2009,reading,499.826821082486,3.65398540861839,,0,0
+URY,Uruguay,2009,reading,425.813358895412,2.60444282304097,,0,0
+UZB,Uzbekistan,2009,reading,,,—,0,0
+VNM,Viet Nam,2009,reading,,,—,0,0
+ALB,Albania,2006,reading,,,—,0,0
+ALB,Albania (2015),2006,reading,,,—,1,0
+DZA,Algeria,2006,reading,,,—,0,0
+ARG,Argentina,2006,reading,373.723771478369,7.1717661084479,,0,0
+ARG,Argentina (2015),2006,reading,,,—,1,0
+AUS,Australia,2006,reading,512.893291590888,2.06203231691078,,0,0
+AUT,Austria,2006,reading,490.193977381611,4.08000574425978,,0,0
+,B-S-J-G (China),2006,reading,,,—,0,1
+,B-S-J-Z (China),2006,reading,,,—,0,1
+,Baku (Azerbaijan),2006,reading,,,—,0,1
+BLR,Belarus,2006,reading,,,—,0,0
+BEL,Belgium,2006,reading,500.900594681255,3.0412549490867,,0,0
+BIH,Bosnia and Herzegovina,2006,reading,,,—,0,0
+BRA,Brazil,2006,reading,392.885112093013,3.74319546137573,,0,0
+BRN,Brunei Darussalam,2006,reading,,,—,0,0
+BGR,Bulgaria,2006,reading,401.934980015629,6.90829277782876,,0,0
+KHM,Cambodia,2006,reading,,,—,0,0
+CAN,Canada,2006,reading,527.011295588426,2.43869080502235,,0,0
+CHL,Chile,2006,reading,442.091345687437,4.99265049769169,,0,0
+,Chinese Taipei,2006,reading,496.235423019746,3.37575803522882,,0,1
+COL,Colombia,2006,reading,385.308038471021,5.08292786252151,,0,0
+CRI,Costa Rica,2006,reading,,,—,0,0
+HRV,Croatia,2006,reading,477.364237968923,2.80562692389199,,0,0
+CYP,Cyprus,2006,reading,,,—,0,0
+CZE,Czech Republic,2006,reading,482.715162001183,4.18145253198649,,0,0
+DNK,Denmark,2006,reading,494.482981064487,3.17819959155653,,0,0
+DOM,Dominican Republic,2006,reading,,,—,0,0
+SLV,El Salvador,2006,reading,,,—,0,0
+EST,Estonia,2006,reading,500.749761792935,2.92694131972191,,0,0
+FIN,Finland,2006,reading,546.868281322559,2.14718974052732,,0,0
+FRA,France,2006,reading,487.70624693394,4.06440884400681,,0,0
+GEO,Georgia,2006,reading,,,—,0,0
+DEU,Germany,2006,reading,494.94441793196,4.41009514202827,,0,0
+GRC,Greece,2006,reading,459.711184693045,4.04399090622767,,0,0
+GTM,Guatemala,2006,reading,,,—,0,0
+HKG,Hong Kong (China),2006,reading,536.065566611509,2.42265217267265,,0,0
+HUN,Hungary,2006,reading,482.374517475303,3.28140015705071,,0,0
+ISL,Iceland,2006,reading,484.445271963618,1.94523138464097,,0,0
+IDN,Indonesia,2006,reading,392.932829906115,5.92206128810692,,0,0
+OECD_AVG,International Average (OECD),2006,reading,485.353605335239,0.557573037745354,,0,0
+IRL,Ireland,2006,reading,517.313238218936,3.53612251298352,,0,0
+ISR,Israel,2006,reading,438.67227483925,4.58136106981133,,0,0
+ITA,Italy,2006,reading,468.523108727316,2.4255914216435,,0,0
+JAM,Jamaica,2006,reading,,,—,0,0
+JPN,Japan,2006,reading,497.957068745132,3.64962127705214,,0,0
+JOR,Jordan,2006,reading,400.581237663118,3.27139166328294,,0,0
+KAZ,Kazakhstan,2006,reading,,,—,0,0
+KAZ,Kazakhstan (2015),2006,reading,,,—,1,0
+KOR,Korea,2006,reading,556.021910257395,3.81304085358255,,0,0
+XKX,Kosovo,2006,reading,,,—,0,0
+LVA,Latvia,2006,reading,479.491835432239,3.73073684976639,,0,0
+LBN,Lebanon,2006,reading,,,—,0,0
+LTU,Lithuania,2006,reading,470.070755673212,2.98324349579952,,0,0
+LUX,Luxembourg,2006,reading,479.366541570181,1.28191233794217,,0,0
+MAC,Macao (China),2006,reading,492.287814673976,1.09907069815547,,0,0
+MYS,Malaysia,2006,reading,,,—,0,0
+MYS,Malaysia (2015),2006,reading,,,—,1,0
+MLT,Malta,2006,reading,,,—,0,0
+MEX,Mexico,2006,reading,410.496454832805,3.05943461482298,,0,0
+MDA,Moldova,2006,reading,,,—,0,0
+MNG,Mongolia,2006,reading,,,—,0,0
+MNE,Montenegro,2006,reading,391.975448215364,1.21532426658648,,0,0
+MAR,Morocco,2006,reading,,,—,0,0
+NLD,Netherlands,2006,reading,506.746970986672,2.92469352403985,,0,0
+NZL,New Zealand,2006,reading,521.032645066486,2.99099996517129,,0,0
+MKD,North Macedonia,2006,reading,,,—,0,0
+NOR,Norway,2006,reading,484.292563040373,3.18201774188032,,0,0
+PSE,Palestinian Authority,2006,reading,,,—,0,0
+PAN,Panama,2006,reading,,,—,0,0
+PRY,Paraguay,2006,reading,,,—,0,0
+PER,Peru,2006,reading,,,—,0,0
+PHL,Philippines,2006,reading,,,—,0,0
+POL,Poland,2006,reading,507.639527251243,2.79475200960106,,0,0
+PRT,Portugal,2006,reading,472.304305043188,3.56056129907379,,0,0
+QAT,Qatar,2006,reading,312.213455760266,1.19627455050011,,0,0
+ROU,Romania,2006,reading,395.93173698246,4.69273917926923,,0,0
+RUS,Russia,2006,reading,439.855743162199,4.3248892488894,,0,0
+SAU,Saudi Arabia,2006,reading,,,—,0,0
+SRB,Serbia,2006,reading,,,‡,0,0
+SGP,Singapore,2006,reading,,,—,0,0
+SVK,Slovak Republic,2006,reading,466.349768837243,3.05556646648138,,0,0
+SVN,Slovenia,2006,reading,494.40903688263,0.986617355804881,,0,0
+ESP,Spain,2006,reading,460.830112071787,2.23355540639702,,0,0
+SWE,Sweden,2006,reading,507.312880170987,3.43565738586111,,0,0
+CHE,Switzerland,2006,reading,499.277783798057,3.06125476654021,,0,0
+THA,Thailand,2006,reading,416.751764872395,2.59278928177363,,0,0
+TTO,Trinidad and Tobago,2006,reading,,,—,0,0
+TUN,Tunisia,2006,reading,380.336830023832,4.02054450135444,,0,0
+TUR,Türkiye,2006,reading,447.141132491269,4.205491702628,,0,0
+UKR,Ukraine,2006,reading,,,—,0,0
+,Ukraine (18 of 27 Regions),2006,reading,,,—,0,1
+ARE,United Arab Emirates,2006,reading,,,—,0,0
+GBR,United Kingdom,2006,reading,495.083509552515,2.25518680010974,,0,0
+USA,United States,2006,reading,,,—,0,0
+URY,Uruguay,2006,reading,412.516732704865,3.43406852211621,,0,0
+UZB,Uzbekistan,2006,reading,,,—,0,0
+VNM,Viet Nam,2006,reading,,,—,0,0
+ALB,Albania,2003,reading,,,—,0,0
+ALB,Albania (2015),2003,reading,,,—,1,0
+DZA,Algeria,2003,reading,,,—,0,0
+ARG,Argentina,2003,reading,,,—,0,0
+ARG,Argentina (2015),2003,reading,,,—,1,0
+AUS,Australia,2003,reading,525.427006799966,2.12643654935759,,0,0
+AUT,Austria,2003,reading,490.693240487858,3.75835286157277,,0,0
+,B-S-J-G (China),2003,reading,,,—,0,1
+,B-S-J-Z (China),2003,reading,,,—,0,1
+,Baku (Azerbaijan),2003,reading,,,—,0,1
+BLR,Belarus,2003,reading,,,—,0,0
+BEL,Belgium,2003,reading,506.987332423245,2.58174938024418,,0,0
+BIH,Bosnia and Herzegovina,2003,reading,,,—,0,0
+BRA,Brazil,2003,reading,402.796284149311,4.57910136601656,,0,0
+BRN,Brunei Darussalam,2003,reading,,,—,0,0
+BGR,Bulgaria,2003,reading,,,—,0,0
+KHM,Cambodia,2003,reading,,,—,0,0
+CAN,Canada,2003,reading,527.913611854906,1.74666765250932,,0,0
+CHL,Chile,2003,reading,,,—,0,0
+,Chinese Taipei,2003,reading,,,—,0,1
+COL,Colombia,2003,reading,,,—,0,0
+CRI,Costa Rica,2003,reading,,,—,0,0
+HRV,Croatia,2003,reading,,,—,0,0
+CYP,Cyprus,2003,reading,,,—,0,0
+CZE,Czech Republic,2003,reading,488.542284443754,3.46320153041298,,0,0
+DNK,Denmark,2003,reading,492.323379532967,2.81750451946083,,0,0
+DOM,Dominican Republic,2003,reading,,,—,0,0
+SLV,El Salvador,2003,reading,,,—,0,0
+EST,Estonia,2003,reading,,,—,0,0
+FIN,Finland,2003,reading,543.462543353077,1.64164335157181,,0,0
+FRA,France,2003,reading,496.188784897345,2.67783971315097,,0,0
+GEO,Georgia,2003,reading,,,—,0,0
+DEU,Germany,2003,reading,491.35799855496,3.38635058834584,,0,0
+GRC,Greece,2003,reading,472.266876727609,4.10057554651456,,0,0
+GTM,Guatemala,2003,reading,,,—,0,0
+HKG,Hong Kong (China),2003,reading,509.535150538836,3.6865954124217,,0,0
+HUN,Hungary,2003,reading,481.869694544302,2.46896921106111,,0,0
+ISL,Iceland,2003,reading,491.74696036974,1.55797254804084,,0,0
+IDN,Indonesia,2003,reading,381.590362001891,3.38415781587194,,0,0
+OECD_AVG,International Average (OECD),2003,reading,494.085966222194,0.554693209740918,,0,0
+IRL,Ireland,2003,reading,515.480076976509,2.62542733912538,,0,0
+ISR,Israel,2003,reading,,,—,0,0
+ITA,Italy,2003,reading,475.66158080913,3.04409872927931,,0,0
+JAM,Jamaica,2003,reading,,,—,0,0
+JPN,Japan,2003,reading,498.105206240302,3.92397466026703,,0,0
+JOR,Jordan,2003,reading,,,—,0,0
+KAZ,Kazakhstan,2003,reading,,,—,0,0
+KAZ,Kazakhstan (2015),2003,reading,,,—,1,0
+KOR,Korea,2003,reading,534.091264700261,3.09247702073281,,0,0
+XKX,Kosovo,2003,reading,,,—,0,0
+LVA,Latvia,2003,reading,490.562533860568,3.66919157298176,,0,0
+LBN,Lebanon,2003,reading,,,—,0,0
+LTU,Lithuania,2003,reading,,,—,0,0
+LUX,Luxembourg,2003,reading,479.422583529557,1.48425159900807,,0,0
+MAC,Macao (China),2003,reading,497.640075823792,2.16040972408171,,0,0
+MYS,Malaysia,2003,reading,,,—,0,0
+MYS,Malaysia (2015),2003,reading,,,—,1,0
+MLT,Malta,2003,reading,,,—,0,0
+MEX,Mexico,2003,reading,399.721927515837,4.09228976770214,,0,0
+MDA,Moldova,2003,reading,,,—,0,0
+MNG,Mongolia,2003,reading,,,—,0,0
+MNE,Montenegro,2003,reading,,,—,0,0
+MAR,Morocco,2003,reading,,,—,0,0
+NLD,Netherlands,2003,reading,513.118970544979,2.85433762179335,,0,0
+NZL,New Zealand,2003,reading,521.551510365608,2.45921584331959,,0,0
+MKD,North Macedonia,2003,reading,,,—,0,0
+NOR,Norway,2003,reading,499.740233872541,2.77593433367215,,0,0
+PSE,Palestinian Authority,2003,reading,,,—,0,0
+PAN,Panama,2003,reading,,,—,0,0
+PRY,Paraguay,2003,reading,,,—,0,0
+PER,Peru,2003,reading,,,—,0,0
+PHL,Philippines,2003,reading,,,—,0,0
+POL,Poland,2003,reading,496.605266039651,2.8750847905227,,0,0
+PRT,Portugal,2003,reading,477.56864560801,3.73232427251397,,0,0
+QAT,Qatar,2003,reading,,,—,0,0
+ROU,Romania,2003,reading,,,—,0,0
+RUS,Russia,2003,reading,442.19683013787,3.93536054201102,,0,0
+SAU,Saudi Arabia,2003,reading,,,—,0,0
+SRB,Serbia,2003,reading,,,—,0,0
+SGP,Singapore,2003,reading,,,—,0,0
+SVK,Slovak Republic,2003,reading,469.159033305465,3.12235311451068,,0,0
+SVN,Slovenia,2003,reading,,,—,0,0
+ESP,Spain,2003,reading,480.537990713701,2.60131058900818,,0,0
+SWE,Sweden,2003,reading,514.2674126658,2.42094580318989,,0,0
+CHE,Switzerland,2003,reading,499.121399151987,3.28127797191027,,0,0
+THA,Thailand,2003,reading,419.914829139676,2.80717908249188,,0,0
+TTO,Trinidad and Tobago,2003,reading,,,—,0,0
+TUN,Tunisia,2003,reading,374.622404445913,2.80784775297768,,0,0
+TUR,Türkiye,2003,reading,440.970988801156,5.78753878708471,,0,0
+UKR,Ukraine,2003,reading,,,—,0,0
+,Ukraine (18 of 27 Regions),2003,reading,,,—,0,1
+ARE,United Arab Emirates,2003,reading,,,—,0,0
+GBR,United Kingdom,2003,reading,507.012749023185,2.46389213693759,,0,0
+USA,United States,2003,reading,495.185865174036,3.22151279610356,,0,0
+URY,Uruguay,2003,reading,434.149758382339,3.43259674087512,,0,0
+UZB,Uzbekistan,2003,reading,,,—,0,0
+VNM,Viet Nam,2003,reading,,,—,0,0
+ALB,Albania,2000,reading,348.849512002526,3.29066841488243,,0,0
+ALB,Albania (2015),2000,reading,,,—,1,0
+DZA,Algeria,2000,reading,,,—,0,0
+ARG,Argentina,2000,reading,418.250700218666,9.86430422294956,,0,0
+ARG,Argentina (2015),2000,reading,,,—,1,0
+AUS,Australia,2000,reading,528.278504645556,3.52254842402195,,0,0
+AUT,Austria,2000,reading,492.056007172679,2.69201209357421,,0,0
+,B-S-J-G (China),2000,reading,,,—,0,1
+,B-S-J-Z (China),2000,reading,,,—,0,1
+,Baku (Azerbaijan),2000,reading,,,—,0,1
+BLR,Belarus,2000,reading,,,—,0,0
+BEL,Belgium,2000,reading,507.125890411763,3.55784819319057,,0,0
+BIH,Bosnia and Herzegovina,2000,reading,,,—,0,0
+BRA,Brazil,2000,reading,396.029083741416,3.09918662566965,,0,0
+BRN,Brunei Darussalam,2000,reading,,,—,0,0
+BGR,Bulgaria,2000,reading,430.403432959136,4.88694714331262,,0,0
+KHM,Cambodia,2000,reading,,,—,0,0
+CAN,Canada,2000,reading,534.312719063578,1.55873097820463,,0,0
+CHL,Chile,2000,reading,409.556781981896,3.5857397234279,,0,0
+,Chinese Taipei,2000,reading,,,—,0,1
+COL,Colombia,2000,reading,,,—,0,0
+CRI,Costa Rica,2000,reading,,,—,0,0
+HRV,Croatia,2000,reading,,,—,0,0
+CYP,Cyprus,2000,reading,,,—,0,0
+CZE,Czech Republic,2000,reading,491.577032406532,2.36981111910786,,0,0
+DNK,Denmark,2000,reading,496.870966381032,2.35282118030392,,0,0
+DOM,Dominican Republic,2000,reading,,,—,0,0
+SLV,El Salvador,2000,reading,,,—,0,0
+EST,Estonia,2000,reading,,,—,0,0
+FIN,Finland,2000,reading,546.469144556151,2.57820920390259,,0,0
+FRA,France,2000,reading,504.742388508183,2.7279408728393,,0,0
+GEO,Georgia,2000,reading,,,—,0,0
+DEU,Germany,2000,reading,483.990823680045,2.46509045557239,,0,0
+GRC,Greece,2000,reading,473.798851327142,4.97014911004036,,0,0
+GTM,Guatemala,2000,reading,,,—,0,0
+HKG,Hong Kong (China),2000,reading,525.455904550595,2.92787957163744,,0,0
+HUN,Hungary,2000,reading,479.966777666878,3.95374854349234,,0,0
+ISL,Iceland,2000,reading,506.930461604785,1.454047816643,,0,0
+IDN,Indonesia,2000,reading,370.61466390191,3.98649498961513,,0,0
+OECD_AVG,International Average (OECD),2000,reading,493.490986990239,0.690088241363877,,0,0
+IRL,Ireland,2000,reading,526.668649162393,3.23731082387282,,0,0
+ISR,Israel,2000,reading,452.172404346715,8.46715329951253,,0,0
+ITA,Italy,2000,reading,487.469645195714,2.9130082720213,,0,0
+JAM,Jamaica,2000,reading,,,—,0,0
+JPN,Japan,2000,reading,522.234928592326,5.20993508980682,,0,0
+JOR,Jordan,2000,reading,,,—,0,0
+KAZ,Kazakhstan,2000,reading,,,—,0,0
+KAZ,Kazakhstan (2015),2000,reading,,,—,1,0
+KOR,Korea,2000,reading,524.754298699788,2.41615529050051,,0,0
+XKX,Kosovo,2000,reading,,,—,0,0
+LVA,Latvia,2000,reading,458.071082015823,5.27044706857162,,0,0
+LBN,Lebanon,2000,reading,,,—,0,0
+LTU,Lithuania,2000,reading,,,—,0,0
+LUX,Luxembourg,2000,reading,441.245822606181,1.59410381034017,,0,0
+MAC,Macao (China),2000,reading,,,—,0,0
+MYS,Malaysia,2000,reading,,,—,0,0
+MYS,Malaysia (2015),2000,reading,,,—,1,0
+MLT,Malta,2000,reading,,,—,0,0
+MEX,Mexico,2000,reading,421.960630139902,3.31458535539589,,0,0
+MDA,Moldova,2000,reading,,,—,0,0
+MNG,Mongolia,2000,reading,,,—,0,0
+MNE,Montenegro,2000,reading,,,—,0,0
+MAR,Morocco,2000,reading,,,—,0,0
+NLD,Netherlands,2000,reading,,,‡,0,0
+NZL,New Zealand,2000,reading,528.799731990735,2.78414260982755,,0,0
+MKD,North Macedonia,2000,reading,372.509137902888,1.93428880593642,,0,0
+NOR,Norway,2000,reading,505.280988572437,2.80187677320322,,0,0
+PSE,Palestinian Authority,2000,reading,,,—,0,0
+PAN,Panama,2000,reading,,,—,0,0
+PRY,Paraguay,2000,reading,,,—,0,0
+PER,Peru,2000,reading,327.084842840238,4.41539753707546,,0,0
+PHL,Philippines,2000,reading,,,—,0,0
+POL,Poland,2000,reading,479.12168786049,4.45562886357019,,0,0
+PRT,Portugal,2000,reading,470.154622154989,4.51770962551515,,0,0
+QAT,Qatar,2000,reading,,,—,0,0
+ROU,Romania,2000,reading,427.931505595312,3.46714898623455,,0,0
+RUS,Russia,2000,reading,461.762032994313,4.15887352980132,,0,0
+SAU,Saudi Arabia,2000,reading,,,—,0,0
+SRB,Serbia,2000,reading,,,—,0,0
+SGP,Singapore,2000,reading,,,—,0,0
+SVK,Slovak Republic,2000,reading,,,—,0,0
+SVN,Slovenia,2000,reading,,,—,0,0
+ESP,Spain,2000,reading,492.552969076338,2.70846255104596,,0,0
+SWE,Sweden,2000,reading,516.331185782007,2.20367068964721,,0,0
+CHE,Switzerland,2000,reading,494.371618875125,4.24674774168679,,0,0
+THA,Thailand,2000,reading,430.683873215768,3.23767047367837,,0,0
+TTO,Trinidad and Tobago,2000,reading,,,—,0,0
+TUN,Tunisia,2000,reading,,,—,0,0
+TUR,Türkiye,2000,reading,,,—,0,0
+UKR,Ukraine,2000,reading,,,—,0,0
+,Ukraine (18 of 27 Regions),2000,reading,,,—,0,1
+ARE,United Arab Emirates,2000,reading,,,—,0,0
+GBR,United Kingdom,2000,reading,523.443303655088,2.56114648022793,,0,0
+USA,United States,2000,reading,504.419691574893,7.04537479077856,,0,0
+URY,Uruguay,2000,reading,,,—,0,0
+UZB,Uzbekistan,2000,reading,,,—,0,0
+VNM,Viet Nam,2000,reading,,,—,0,0
+ALB,Albania,2022,science,375.967750933563,2.21620395602192,,0,0
+ALB,Albania (2015),2022,science,,,—,1,0
+DZA,Algeria,2022,science,,,—,0,0
+ARG,Argentina,2022,science,406.191340624436,2.49288152285189,,0,0
+ARG,Argentina (2015),2022,science,,,—,1,0
+AUS,Australia,2022,science,507.000869417628,1.93307587657669,,0,0
+AUT,Austria,2022,science,491.270958770585,2.65013500264266,,0,0
+,B-S-J-G (China),2022,science,,,—,0,1
+,B-S-J-Z (China),2022,science,,,—,0,1
+,Baku (Azerbaijan),2022,science,380.143687424499,2.20821422235797,,0,1
+BLR,Belarus,2022,science,,,—,0,0
+BEL,Belgium,2022,science,490.578346106814,2.48187266431292,,0,0
+BIH,Bosnia and Herzegovina,2022,science,,,—,0,0
+BRA,Brazil,2022,science,403.001213613512,1.93277086401418,,0,0
+BRN,Brunei Darussalam,2022,science,445.855116490055,1.31682741218761,,0,0
+BGR,Bulgaria,2022,science,420.993219387944,3.17424319695443,,0,0
+KHM,Cambodia,2022,science,347.104162261196,2.09915882527166,,0,0
+CAN,Canada,2022,science,515.016675929483,1.92899340481076,,0,0
+CHL,Chile,2022,science,443.543402462778,2.46859649308823,,0,0
+,Chinese Taipei,2022,science,537.380380988292,3.31313967805772,,0,1
+COL,Colombia,2022,science,411.120673264151,3.28406427913455,,0,0
+CRI,Costa Rica,2022,science,410.986623560298,2.41798631896229,,0,0
+HRV,Croatia,2022,science,482.667449343711,2.39753529015127,,0,0
+CYP,Cyprus,2022,science,410.902517377288,1.45661049488104,,0,0
+CZE,Czech Republic,2022,science,497.742047097685,2.3042698207127,,0,0
+DNK,Denmark,2022,science,493.815711635731,2.49750119602576,,0,0
+DOM,Dominican Republic,2022,science,360.426059734475,2.04453623271282,,0,0
+SLV,El Salvador,2022,science,373.14131460314,2.62041808712079,,0,0
+EST,Estonia,2022,science,525.811778388943,2.06543074229917,,0,0
+FIN,Finland,2022,science,510.958850656829,2.50077976086399,,0,0
+FRA,France,2022,science,487.225278488872,2.72958863178354,,0,0
+GEO,Georgia,2022,science,384.067459102725,2.30827141094193,,0,0
+DEU,Germany,2022,science,492.426729471078,3.48305921161077,,0,0
+GRC,Greece,2022,science,440.786060413427,2.76722944400562,,0,0
+GTM,Guatemala,2022,science,372.962753753076,2.23028047076279,,0,0
+HKG,Hong Kong (China),2022,science,520.418679533154,2.79284683282702,,0,0
+HUN,Hungary,2022,science,485.890158368234,2.7087430952317,,0,0
+ISL,Iceland,2022,science,446.967114226573,1.76141879415803,,0,0
+IDN,Indonesia,2022,science,382.863412879874,2.56129455014794,,0,0
+OECD_AVG,International Average (OECD),2022,science,484.646614468069,0.435313667009965,,0,0
+IRL,Ireland,2022,science,503.845536949715,2.25696150940719,,0,0
+ISR,Israel,2022,science,464.751825302891,3.38481443734232,,0,0
+ITA,Italy,2022,science,477.463365669739,3.17754597960343,,0,0
+JAM,Jamaica,2022,science,402.933961398207,3.87653209019297,,0,0
+JPN,Japan,2022,science,546.634453222391,2.80399622121488,,0,0
+JOR,Jordan,2022,science,374.527087031718,2.35131154148367,,0,0
+KAZ,Kazakhstan,2022,science,423.166045839152,1.71995778763014,,0,0
+KAZ,Kazakhstan (2015),2022,science,,,—,1,0
+KOR,Korea,2022,science,527.822418277776,3.57961681680753,,0,0
+XKX,Kosovo,2022,science,357.024051594748,1.25982711778243,,0,0
+LVA,Latvia,2022,science,493.842767104977,2.29797358269995,,0,0
+LBN,Lebanon,2022,science,,,—,0,0
+LTU,Lithuania,2022,science,484.463405997305,2.33320346470113,,0,0
+LUX,Luxembourg,2022,science,,,—,0,0
+MAC,Macao (China),2022,science,543.096281389052,1.11439591747195,,0,0
+MYS,Malaysia,2022,science,416.306115760844,2.34841903333426,,0,0
+MYS,Malaysia (2015),2022,science,,,—,1,0
+MLT,Malta,2022,science,465.588738609955,1.69730372723033,,0,0
+MEX,Mexico,2022,science,409.886598247444,2.41563739865591,,0,0
+MDA,Moldova,2022,science,416.858975096418,2.38767800097575,,0,0
+MNG,Mongolia,2022,science,412.382536637137,2.36455446011266,,0,0
+MNE,Montenegro,2022,science,403.130242006903,1.20526279288318,,0,0
+MAR,Morocco,2022,science,365.39807584989,3.38342184451445,,0,0
+NLD,Netherlands,2022,science,488.316836054184,4.07317368800816,,0,0
+NZL,New Zealand,2022,science,504.129304817581,2.24204441518029,,0,0
+MKD,North Macedonia,2022,science,379.875105963173,0.929068733582306,,0,0
+NOR,Norway,2022,science,478.226464845544,2.3725453314986,,0,0
+PSE,Palestinian Authority,2022,science,368.815094540604,2.09504455756742,,0,0
+PAN,Panama,2022,science,387.767624287866,3.5448430990339,,0,0
+PRY,Paraguay,2022,science,368.32782471116,2.05519820095796,,0,0
+PER,Peru,2022,science,407.777760861344,2.64445985171772,,0,0
+PHL,Philippines,2022,science,356.167293001599,3.10730872819781,,0,0
+POL,Poland,2022,science,499.164361956791,2.54507545619564,,0,0
+PRT,Portugal,2022,science,484.373464027815,2.55899341124336,,0,0
+QAT,Qatar,2022,science,432.402514772432,1.47973133640065,,0,0
+ROU,Romania,2022,science,427.511107495864,3.86737984295692,,0,0
+RUS,Russia,2022,science,,,—,0,0
+SAU,Saudi Arabia,2022,science,390.387615547686,1.95582111985544,,0,0
+SRB,Serbia,2022,science,447.460664510345,2.8913012317962,,0,0
+SGP,Singapore,2022,science,561.433274920652,1.32732023005324,,0,0
+SVK,Slovak Republic,2022,science,462.269483091709,3.0301783372671,,0,0
+SVN,Slovenia,2022,science,499.964882599176,1.44586215452464,,0,0
+ESP,Spain,2022,science,484.533648398686,1.6010528334844,,0,0
+SWE,Sweden,2022,science,493.549319133752,2.35044921865878,,0,0
+CHE,Switzerland,2022,science,502.523241539098,2.18586609171544,,0,0
+THA,Thailand,2022,science,409.26430873803,2.78343150901349,,0,0
+TTO,Trinidad and Tobago,2022,science,,,—,0,0
+TUN,Tunisia,2022,science,,,—,0,0
+TUR,Türkiye,2022,science,475.937802055769,1.92809162470664,,0,0
+UKR,Ukraine,2022,science,,,—,0,0
+,Ukraine (18 of 27 Regions),2022,science,450.187238031066,3.77820948107852,,0,1
+ARE,United Arab Emirates,2022,science,431.97947107206,1.31026948023652,,0,0
+GBR,United Kingdom,2022,science,499.670213901327,2.37647729417431,,0,0
+USA,United States,2022,science,499.414063865778,4.31855715619654,,0,0
+URY,Uruguay,2022,science,435.384772913567,2.47770874671368,,0,0
+UZB,Uzbekistan,2022,science,354.863565011852,2.0097010577753,,0,0
+VNM,Viet Nam,2022,science,472.380961495777,3.58808301237912,,0,0
+ALB,Albania,2018,science,416.726257673674,1.9854047079742,,0,0
+ALB,Albania (2015),2018,science,,,—,1,0
+DZA,Algeria,2018,science,,,—,0,0
+ARG,Argentina,2018,science,404.071444901331,2.8705261408566,,0,0
+ARG,Argentina (2015),2018,science,,,—,1,0
+AUS,Australia,2018,science,502.964562811366,1.7953983139861,,0,0
+AUT,Austria,2018,science,489.780439226835,2.77739482742271,,0,0
+,B-S-J-G (China),2018,science,,,—,0,1
+,B-S-J-Z (China),2018,science,590.452640531693,2.67157041375438,,0,1
+,Baku (Azerbaijan),2018,science,397.649581116172,2.35658385447226,,0,1
+BLR,Belarus,2018,science,471.263680896404,2.44619526913359,,0,0
+BEL,Belgium,2018,science,498.773127028532,2.22923993895793,,0,0
+BIH,Bosnia and Herzegovina,2018,science,398.497662759779,2.73725242178392,,0,0
+BRA,Brazil,2018,science,403.620941886862,2.05775154426042,,0,0
+BRN,Brunei Darussalam,2018,science,430.98437659902,1.21008651837628,,0,0
+BGR,Bulgaria,2018,science,424.073582933774,3.63146670797532,,0,0
+KHM,Cambodia,2018,science,,,—,0,0
+CAN,Canada,2018,science,517.99766085055,2.15365119223386,,0,0
+CHL,Chile,2018,science,443.582563380227,2.41528006816622,,0,0
+,Chinese Taipei,2018,science,515.748027840003,2.87386402227675,,0,1
+COL,Colombia,2018,science,413.322992570509,3.05240166733364,,0,0
+CRI,Costa Rica,2018,science,415.622462040591,3.26602419568976,,0,0
+HRV,Croatia,2018,science,472.362619539633,2.78952944345863,,0,0
+CYP,Cyprus,2018,science,439.008249677118,1.38761118319951,,0,0
+CZE,Czech Republic,2018,science,496.791310632009,2.54606938567743,,0,0
+DNK,Denmark,2018,science,492.637033384381,1.93760379133856,,0,0
+DOM,Dominican Republic,2018,science,335.629946565763,2.50473912952477,,0,0
+SLV,El Salvador,2018,science,,,—,0,0
+EST,Estonia,2018,science,530.108004575418,1.88456904445624,,0,0
+FIN,Finland,2018,science,521.884563001286,2.5095151843053,,0,0
+FRA,France,2018,science,492.977073947315,2.22366174740699,,0,0
+GEO,Georgia,2018,science,382.663606265958,2.30997448032142,,0,0
+DEU,Germany,2018,science,502.988903303614,2.91150072040048,,0,0
+GRC,Greece,2018,science,451.632741569971,3.13963044163724,,0,0
+GTM,Guatemala,2018,science,,,—,0,0
+HKG,Hong Kong (China),2018,science,516.686129558903,2.54309587568526,,0,0
+HUN,Hungary,2018,science,480.91169390704,2.32997650911338,,0,0
+ISL,Iceland,2018,science,475.024106315381,1.79550248442155,,0,0
+IDN,Indonesia,2018,science,396.070053736032,2.38639075043715,,0,0
+OECD_AVG,International Average (OECD),2018,science,486.740274306387,0.401036990687209,,0,0
+IRL,Ireland,2018,science,496.11356166765,2.21414641970599,,0,0
+ISR,Israel,2018,science,462.196632784253,3.61838776800095,,0,0
+ITA,Italy,2018,science,468.011727289133,2.42956181680845,,0,0
+JAM,Jamaica,2018,science,,,—,0,0
+JPN,Japan,2018,science,529.135433383587,2.59316807688993,,0,0
+JOR,Jordan,2018,science,429.252073764784,2.93199863157953,,0,0
+KAZ,Kazakhstan,2018,science,397.104835180016,1.65782794834669,,0,0
+KAZ,Kazakhstan (2015),2018,science,,,—,1,0
+KOR,Korea,2018,science,519.007254858207,2.8027615889425,,0,0
+XKX,Kosovo,2018,science,364.882407565544,1.1741364719354,,0,0
+LVA,Latvia,2018,science,487.25058821937,1.76279613595018,,0,0
+LBN,Lebanon,2018,science,383.71699368918,3.53990894687545,,0,0
+LTU,Lithuania,2018,science,482.067012707652,1.62923686138286,,0,0
+LUX,Luxembourg,2018,science,476.769405915438,1.22084289144593,,0,0
+MAC,Macao (China),2018,science,543.585733607688,1.45779611795983,,0,0
+MYS,Malaysia,2018,science,437.618073728241,2.70588197117669,,0,0
+MYS,Malaysia (2015),2018,science,,,—,1,0
+MLT,Malta,2018,science,456.590322763569,1.86861624737619,,0,0
+MEX,Mexico,2018,science,419.20471927474,2.58400938689317,,0,0
+MDA,Moldova,2018,science,428.485266696765,2.25973886169641,,0,0
+MNG,Mongolia,2018,science,,,—,0,0
+MNE,Montenegro,2018,science,415.172231371678,1.31057171338047,,0,0
+MAR,Morocco,2018,science,376.596889189139,3.00443940591222,,0,0
+NLD,Netherlands,2018,science,503.383819429651,2.8406215695332,,0,0
+NZL,New Zealand,2018,science,508.490721438946,2.10463355952837,,0,0
+MKD,North Macedonia,2018,science,413.044673659219,1.4208618220434,,0,0
+NOR,Norway,2018,science,490.413149379895,2.28250752825374,,0,0
+PSE,Palestinian Authority,2018,science,,,—,0,0
+PAN,Panama,2018,science,364.623772441666,2.88651615561647,,0,0
+PRY,Paraguay,2018,science,,,—,0,0
+PER,Peru,2018,science,404.215601005799,2.66854196354385,,0,0
+PHL,Philippines,2018,science,356.933324187825,3.1815577471387,,0,0
+POL,Poland,2018,science,511.035561929964,2.60723580028847,,0,0
+PRT,Portugal,2018,science,491.677328499612,2.77316257512419,,0,0
+QAT,Qatar,2018,science,419.127154934749,0.924346040583751,,0,0
+ROU,Romania,2018,science,425.761227215861,4.59792610460448,,0,0
+RUS,Russia,2018,science,477.717680043488,2.86580571501133,,0,0
+SAU,Saudi Arabia,2018,science,386.246144905815,2.83990344524813,,0,0
+SRB,Serbia,2018,science,439.873889636098,3.04872503472579,,0,0
+SGP,Singapore,2018,science,550.936900098574,1.48347375159205,,0,0
+SVK,Slovak Republic,2018,science,464.047578171596,2.27818785729535,,0,0
+SVN,Slovenia,2018,science,507.006545899793,1.25041970977533,,0,0
+ESP,Spain,2018,science,483.252042660834,1.55285293189637,,0,0
+SWE,Sweden,2018,science,499.444690090783,3.06971095956346,,0,0
+CHE,Switzerland,2018,science,495.276287907039,3.00499712111462,,0,0
+THA,Thailand,2018,science,425.813449524845,3.17833824467959,,0,0
+TTO,Trinidad and Tobago,2018,science,,,—,0,0
+TUN,Tunisia,2018,science,,,—,0,0
+TUR,Türkiye,2018,science,468.299618007131,2.01304899399284,,0,0
+UKR,Ukraine,2018,science,468.987742525377,3.29754233020168,,0,0
+,Ukraine (18 of 27 Regions),2018,science,,,—,0,1
+ARE,United Arab Emirates,2018,science,433.636802839959,2.00765941432596,,0,0
+GBR,United Kingdom,2018,science,504.667473644287,2.56441476798346,,0,0
+USA,United States,2018,science,502.380031938141,3.31792004143799,,0,0
+URY,Uruguay,2018,science,425.812676583986,2.47192785360541,,0,0
+UZB,Uzbekistan,2018,science,,,—,0,0
+VNM,Viet Nam,2018,science,,,—,0,0
+ALB,Albania,2015,science,,,—,0,0
+ALB,Albania (2015),2015,science,427.224982731528,3.27779259154411,,1,0
+DZA,Algeria,2015,science,375.745102082318,2.64238067197098,,0,0
+ARG,Argentina,2015,science,,,—,0,0
+ARG,Argentina (2015),2015,science,432.226248045147,2.86532349318373,,1,0
+AUS,Australia,2015,science,509.993854209251,1.5353112859713,,0,0
+AUT,Austria,2015,science,495.037486379706,2.43934450234135,,0,0
+,B-S-J-G (China),2015,science,517.779281114996,4.63671805760899,,0,1
+,B-S-J-Z (China),2015,science,,,—,0,1
+,Baku (Azerbaijan),2015,science,,,—,0,1
+BLR,Belarus,2015,science,,,—,0,0
+BEL,Belgium,2015,science,501.999713681166,2.28958882545894,,0,0
+BIH,Bosnia and Herzegovina,2015,science,,,—,0,0
+BRA,Brazil,2015,science,400.682103068384,2.29683764750281,,0,0
+BRN,Brunei Darussalam,2015,science,,,—,0,0
+BGR,Bulgaria,2015,science,445.771957916846,4.35022270388037,,0,0
+KHM,Cambodia,2015,science,,,—,0,0
+CAN,Canada,2015,science,527.704684182833,2.08026150363159,,0,0
+CHL,Chile,2015,science,446.956066364174,2.379286671058,,0,0
+,Chinese Taipei,2015,science,532.347454418556,2.69155965432467,,0,1
+COL,Colombia,2015,science,415.728760576794,2.36107791949237,,0,0
+CRI,Costa Rica,2015,science,419.608033064258,2.07453396503533,,0,0
+HRV,Croatia,2015,science,475.391176687498,2.45200810201481,,0,0
+CYP,Cyprus,2015,science,432.576765603434,1.37899648268647,,0,0
+CZE,Czech Republic,2015,science,492.830048328694,2.26769730848503,,0,0
+DNK,Denmark,2015,science,501.936886977413,2.37547791845863,,0,0
+DOM,Dominican Republic,2015,science,331.638827213739,2.57819193471967,,0,0
+SLV,El Salvador,2015,science,,,—,0,0
+EST,Estonia,2015,science,534.193742077203,2.09480703051498,,0,0
+FIN,Finland,2015,science,530.661158860946,2.39236858054338,,0,0
+FRA,France,2015,science,494.977600372005,2.06072661853408,,0,0
+GEO,Georgia,2015,science,411.131523912363,2.41692508335449,,0,0
+DEU,Germany,2015,science,509.14064717478,2.69881938744088,,0,0
+GRC,Greece,2015,science,454.828816594835,3.91731707869802,,0,0
+GTM,Guatemala,2015,science,,,—,0,0
+HKG,Hong Kong (China),2015,science,523.277447763458,2.54722797588997,,0,0
+HUN,Hungary,2015,science,476.747512404287,2.42146436844266,,0,0
+ISL,Iceland,2015,science,473.230086197332,1.68092491569058,,0,0
+IDN,Indonesia,2015,science,403.09974538369,2.56579016776002,,0,0
+OECD_AVG,International Average (OECD),2015,science,488.758044505115,0.409362788516952,,0,0
+IRL,Ireland,2015,science,502.575115488821,2.38602704983813,,0,0
+ISR,Israel,2015,science,466.55281218923,3.43755427524336,,0,0
+ITA,Italy,2015,science,480.546762410819,2.51595286433799,,0,0
+JAM,Jamaica,2015,science,,,—,0,0
+JPN,Japan,2015,science,538.394751054492,2.96617880714923,,0,0
+JOR,Jordan,2015,science,408.669113259624,2.6744015259793,,0,0
+KAZ,Kazakhstan,2015,science,,,—,0,0
+KAZ,Kazakhstan (2015),2015,science,456.483575856715,3.67164432425665,,1,0
+KOR,Korea,2015,science,515.809911526951,3.1318420602965,,0,0
+XKX,Kosovo,2015,science,378.442185110296,1.69958789398849,,0,0
+LVA,Latvia,2015,science,490.22501836099,1.56028189324382,,0,0
+LBN,Lebanon,2015,science,386.485372317364,3.39522639687541,,0,0
+LTU,Lithuania,2015,science,475.408946495768,2.65267644686163,,0,0
+LUX,Luxembourg,2015,science,482.806383601509,1.12098682216378,,0,0
+MAC,Macao (China),2015,science,528.549600196604,1.06440486661265,,0,0
+MYS,Malaysia,2015,science,,,—,0,0
+MYS,Malaysia (2015),2015,science,442.94752089009,3.00356578662096,,1,0
+MLT,Malta,2015,science,464.781964680804,1.64197030383064,,0,0
+MEX,Mexico,2015,science,415.709882908356,2.13049065511667,,0,0
+MDA,Moldova,2015,science,427.997805693843,1.97258454202833,,0,0
+MNG,Mongolia,2015,science,,,—,0,0
+MNE,Montenegro,2015,science,411.313648204872,1.02925605125344,,0,0
+MAR,Morocco,2015,science,,,—,0,0
+NLD,Netherlands,2015,science,508.574806071928,2.25739584111877,,0,0
+NZL,New Zealand,2015,science,513.303512225244,2.38424846920887,,0,0
+MKD,North Macedonia,2015,science,383.682387562563,1.24851449579722,,0,0
+NOR,Norway,2015,science,498.481109086114,2.26238564666554,,0,0
+PSE,Palestinian Authority,2015,science,,,—,0,0
+PAN,Panama,2015,science,,,—,0,0
+PRY,Paraguay,2015,science,,,—,0,0
+PER,Peru,2015,science,396.683648469985,2.35867479684741,,0,0
+PHL,Philippines,2015,science,,,—,0,0
+POL,Poland,2015,science,501.43533182058,2.50745182143003,,0,0
+PRT,Portugal,2015,science,501.100062233805,2.43082032840583,,0,0
+QAT,Qatar,2015,science,417.61112992733,1.00459033181192,,0,0
+ROU,Romania,2015,science,434.88486177709,3.2334538165238,,0,0
+RUS,Russia,2015,science,486.631040952501,2.91476761591799,,0,0
+SAU,Saudi Arabia,2015,science,,,—,0,0
+SRB,Serbia,2015,science,,,—,0,0
+SGP,Singapore,2015,science,555.574679598885,1.19601806503581,,0,0
+SVK,Slovak Republic,2015,science,460.774855826437,2.59367755186057,,0,0
+SVN,Slovenia,2015,science,512.863578600409,1.32436740487894,,0,0
+ESP,Spain,2015,science,492.786136115007,2.06547396894713,,0,0
+SWE,Sweden,2015,science,493.42235622744,3.60072079254887,,0,0
+CHE,Switzerland,2015,science,505.505815533037,2.90027214810781,,0,0
+THA,Thailand,2015,science,421.337325952353,2.83298973646195,,0,0
+TTO,Trinidad and Tobago,2015,science,424.59045455802,1.40919805451331,,0,0
+TUN,Tunisia,2015,science,386.403366649708,2.10436772695424,,0,0
+TUR,Türkiye,2015,science,425.489508864937,3.93390096476599,,0,0
+UKR,Ukraine,2015,science,,,—,0,0
+,Ukraine (18 of 27 Regions),2015,science,,,—,0,1
+ARE,United Arab Emirates,2015,science,436.73114798194,2.42264992155731,,0,0
+GBR,United Kingdom,2015,science,509.221502941919,2.56439600134331,,0,0
+USA,United States,2015,science,496.242434164887,3.18120086817254,,0,0
+URY,Uruguay,2015,science,435.362956251627,2.20087569071108,,0,0
+UZB,Uzbekistan,2015,science,,,—,0,0
+VNM,Viet Nam,2015,science,524.644519498469,3.91006788201657,,0,0
+ALB,Albania,2012,science,397.373213588442,2.44350449895336,,0,0
+ALB,Albania (2015),2012,science,,,—,1,0
+DZA,Algeria,2012,science,,,—,0,0
+ARG,Argentina,2012,science,405.632005164596,3.88091054097784,,0,0
+ARG,Argentina (2015),2012,science,,,—,1,0
+AUS,Australia,2012,science,521.494747179522,1.7576247009864,,0,0
+AUT,Austria,2012,science,505.781247861711,2.70031011766735,,0,0
+,B-S-J-G (China),2012,science,,,—,0,1
+,B-S-J-Z (China),2012,science,,,—,0,1
+,Baku (Azerbaijan),2012,science,,,—,0,1
+BLR,Belarus,2012,science,,,—,0,0
+BEL,Belgium,2012,science,504.867654138898,2.18029912656293,,0,0
+BIH,Bosnia and Herzegovina,2012,science,,,—,0,0
+BRA,Brazil,2012,science,401.619684958651,2.0608716984698,,0,0
+BRN,Brunei Darussalam,2012,science,,,—,0,0
+BGR,Bulgaria,2012,science,446.468710132905,4.78352527527428,,0,0
+KHM,Cambodia,2012,science,,,—,0,0
+CAN,Canada,2012,science,525.441293246964,1.9304555313706,,0,0
+CHL,Chile,2012,science,444.933920734436,2.86327598868754,,0,0
+,Chinese Taipei,2012,science,523.314905764246,2.32947845749402,,0,1
+COL,Colombia,2012,science,398.678631633915,3.05280342534479,,0,0
+CRI,Costa Rica,2012,science,429.350967794937,2.93795880602536,,0,0
+HRV,Croatia,2012,science,491.356583913561,3.10051769448694,,0,0
+CYP,Cyprus,2012,science,437.676459943894,1.18331921053261,,0,0
+CZE,Czech Republic,2012,science,508.299080849578,2.96286348738805,,0,0
+DNK,Denmark,2012,science,498.474202800223,2.7420961156656,,0,0
+DOM,Dominican Republic,2012,science,,,—,0,0
+SLV,El Salvador,2012,science,,,—,0,0
+EST,Estonia,2012,science,541.404757538085,1.94832050139662,,0,0
+FIN,Finland,2012,science,545.441941092923,2.19872133686952,,0,0
+FRA,France,2012,science,498.970895241648,2.5786732799032,,0,0
+GEO,Georgia,2012,science,,,—,0,0
+DEU,Germany,2012,science,524.120800352849,2.96327424015392,,0,0
+GRC,Greece,2012,science,466.722030142801,3.12250445388948,,0,0
+GTM,Guatemala,2012,science,,,—,0,0
+HKG,Hong Kong (China),2012,science,554.937435651953,2.60919395360542,,0,0
+HUN,Hungary,2012,science,494.302352112894,2.94981716535404,,0,0
+ISL,Iceland,2012,science,478.154597391297,2.1150867153307,,0,0
+IDN,Indonesia,2012,science,381.911484476433,3.81690696390939,,0,0
+OECD_AVG,International Average (OECD),2012,science,496.440510669172,0.464818199732277,,0,0
+IRL,Ireland,2012,science,522.003960268129,2.45034797329336,,0,0
+ISR,Israel,2012,science,470.072662819587,4.95775209467285,,0,0
+ITA,Italy,2012,science,493.541482893961,1.93552387998299,,0,0
+JAM,Jamaica,2012,science,,,—,0,0
+JPN,Japan,2012,science,546.735600624006,3.60457981741521,,0,0
+JOR,Jordan,2012,science,409.367214687925,3.12209127914684,,0,0
+KAZ,Kazakhstan,2012,science,424.707523321618,2.9722913178744,,0,0
+KAZ,Kazakhstan (2015),2012,science,,,—,1,0
+KOR,Korea,2012,science,537.787622925751,3.65751125041263,,0,0
+XKX,Kosovo,2012,science,,,—,0,0
+LVA,Latvia,2012,science,502.186193644918,2.7520826971116,,0,0
+LBN,Lebanon,2012,science,,,—,0,0
+LTU,Lithuania,2012,science,495.700087663183,2.55449536210031,,0,0
+LUX,Luxembourg,2012,science,491.21517621529,1.30478513353977,,0,0
+MAC,Macao (China),2012,science,520.570876903927,0.848576026492723,,0,0
+MYS,Malaysia,2012,science,419.502648551001,2.99835991383754,,0,0
+MYS,Malaysia (2015),2012,science,,,—,1,0
+MLT,Malta,2012,science,,,—,0,0
+MEX,Mexico,2012,science,414.920147876455,1.30544519945729,,0,0
+MDA,Moldova,2012,science,,,—,0,0
+MNG,Mongolia,2012,science,,,—,0,0
+MNE,Montenegro,2012,science,410.097602389958,1.06501529878982,,0,0
+MAR,Morocco,2012,science,,,—,0,0
+NLD,Netherlands,2012,science,522.055822811447,3.50816259875852,,0,0
+NZL,New Zealand,2012,science,515.636319342748,2.14442363246071,,0,0
+MKD,North Macedonia,2012,science,,,—,0,0
+NOR,Norway,2012,science,494.523935493638,3.08727808566259,,0,0
+PSE,Palestinian Authority,2012,science,,,—,0,0
+PAN,Panama,2012,science,,,—,0,0
+PRY,Paraguay,2012,science,,,—,0,0
+PER,Peru,2012,science,373.113448089587,3.57500767685463,,0,0
+PHL,Philippines,2012,science,,,—,0,0
+POL,Poland,2012,science,525.816446818785,3.12346819981093,,0,0
+PRT,Portugal,2012,science,489.274732961554,3.74672024650983,,0,0
+QAT,Qatar,2012,science,383.642552433473,0.746137335817889,,0,0
+ROU,Romania,2012,science,438.768057018932,3.25043124738068,,0,0
+RUS,Russia,2012,science,486.295491055597,2.85322644339245,,0,0
+SAU,Saudi Arabia,2012,science,,,—,0,0
+SRB,Serbia,2012,science,,,—,0,0
+SGP,Singapore,2012,science,551.493157568047,1.50617951685096,,0,0
+SVK,Slovak Republic,2012,science,471.193177820336,3.60822100112994,,0,0
+SVN,Slovenia,2012,science,514.142556003126,1.2862061024585,,0,0
+ESP,Spain,2012,science,496.445823971494,1.82857489680113,,0,0
+SWE,Sweden,2012,science,484.798966599085,3.00219030763158,,0,0
+CHE,Switzerland,2012,science,515.297524406741,2.71382976849827,,0,0
+THA,Thailand,2012,science,443.999935131877,2.93040464743925,,0,0
+TTO,Trinidad and Tobago,2012,science,,,—,0,0
+TUN,Tunisia,2012,science,398.046450908057,3.45606194607225,,0,0
+TUR,Türkiye,2012,science,463.412909825288,3.89414112070132,,0,0
+UKR,Ukraine,2012,science,,,—,0,0
+,Ukraine (18 of 27 Regions),2012,science,,,—,0,1
+ARE,United Arab Emirates,2012,science,448.370296939891,2.80861640828517,,0,0
+GBR,United Kingdom,2012,science,514.12932195947,3.3817499784604,,0,0
+USA,United States,2012,science,497.409812370845,3.77588572719294,,0,0
+URY,Uruguay,2012,science,415.842936126206,2.7671774703857,,0,0
+UZB,Uzbekistan,2012,science,,,—,0,0
+VNM,Viet Nam,2012,science,528.423261950012,4.31239297281221,,0,0
+ALB,Albania,2009,science,390.69574552442,3.93887926233895,,0,0
+ALB,Albania (2015),2009,science,,,—,1,0
+DZA,Algeria,2009,science,,,—,0,0
+ARG,Argentina,2009,science,400.838520243204,4.57667551469728,,0,0
+ARG,Argentina (2015),2009,science,,,—,1,0
+AUS,Australia,2009,science,527.270533936847,2.53113051075916,,0,0
+AUT,Austria,2009,science,494.327673154439,3.24214950210299,,0,0
+,B-S-J-G (China),2009,science,,,—,0,1
+,B-S-J-Z (China),2009,science,,,—,0,1
+,Baku (Azerbaijan),2009,science,,,—,0,1
+BLR,Belarus,2009,science,,,—,0,0
+BEL,Belgium,2009,science,506.575526139358,2.52220730498028,,0,0
+BIH,Bosnia and Herzegovina,2009,science,,,—,0,0
+BRA,Brazil,2009,science,405.403988680879,2.43301773422783,,0,0
+BRN,Brunei Darussalam,2009,science,,,—,0,0
+BGR,Bulgaria,2009,science,439.294148812207,5.86216246768562,,0,0
+KHM,Cambodia,2009,science,,,—,0,0
+CAN,Canada,2009,science,528.704952999302,1.62133993002536,,0,0
+CHL,Chile,2009,science,447.467360176419,2.92276344194449,,0,0
+,Chinese Taipei,2009,science,520.419792379168,2.63194038000628,,0,1
+COL,Colombia,2009,science,401.750115046621,3.63440933758274,,0,0
+CRI,Costa Rica,2009,science,,,—,0,0
+HRV,Croatia,2009,science,486.363448475428,2.83358734101158,,0,0
+CYP,Cyprus,2009,science,,,—,0,0
+CZE,Czech Republic,2009,science,500.497065941677,2.97422487682289,,0,0
+DNK,Denmark,2009,science,499.336974687075,2.48226640668923,,0,0
+DOM,Dominican Republic,2009,science,,,—,0,0
+SLV,El Salvador,2009,science,,,—,0,0
+EST,Estonia,2009,science,527.831756059179,2.66858152326913,,0,0
+FIN,Finland,2009,science,554.079509782423,2.33580130226521,,0,0
+FRA,France,2009,science,498.226893935058,3.60137182033606,,0,0
+GEO,Georgia,2009,science,,,—,0,0
+DEU,Germany,2009,science,520.405349535201,2.79868346424425,,0,0
+GRC,Greece,2009,science,470.115764233977,4.03883769807157,,0,0
+GTM,Guatemala,2009,science,,,—,0,0
+HKG,Hong Kong (China),2009,science,549.028706594867,2.75156925223698,,0,0
+HUN,Hungary,2009,science,502.642748252152,3.1422821039758,,0,0
+ISL,Iceland,2009,science,495.598498613644,1.41104671799328,,0,0
+IDN,Indonesia,2009,science,382.569451697687,3.78488606448028,,0,0
+OECD_AVG,International Average (OECD),2009,science,497.72256440588,0.478331895915437,,0,0
+IRL,Ireland,2009,science,507.984153789135,3.26706057361499,,0,0
+ISR,Israel,2009,science,454.85096320008,3.112451249218,,0,0
+ITA,Italy,2009,science,488.83136268583,1.77295950989755,,0,0
+JAM,Jamaica,2009,science,,,—,0,0
+JPN,Japan,2009,science,539.430993408373,3.41264366518933,,0,0
+JOR,Jordan,2009,science,415.387783408575,3.54399822697621,,0,0
+KAZ,Kazakhstan,2009,science,400.376138721168,3.13166473871189,,0,0
+KAZ,Kazakhstan (2015),2009,science,,,—,1,0
+KOR,Korea,2009,science,537.986230069057,3.43871334418631,,0,0
+XKX,Kosovo,2009,science,,,—,0,0
+LVA,Latvia,2009,science,493.878923904221,3.06520105161714,,0,0
+LBN,Lebanon,2009,science,,,—,0,0
+LTU,Lithuania,2009,science,491.409790829657,2.9295462087192,,0,0
+LUX,Luxembourg,2009,science,483.9284208448,1.23094405472857,,0,0
+MAC,Macao (China),2009,science,511.069597719773,1.0343027802066,,0,0
+MYS,Malaysia,2009,science,,,—,0,0
+MYS,Malaysia (2015),2009,science,,,—,1,0
+MLT,Malta,2009,science,,,—,0,0
+MEX,Mexico,2009,science,415.908672241096,1.78794711207773,,0,0
+MDA,Moldova,2009,science,,,—,0,0
+MNG,Mongolia,2009,science,,,—,0,0
+MNE,Montenegro,2009,science,401.277470042536,2.03431955441614,,0,0
+MAR,Morocco,2009,science,,,—,0,0
+NLD,Netherlands,2009,science,522.218128302406,5.41885861286261,,0,0
+NZL,New Zealand,2009,science,532.006901225863,2.57875472777418,,0,0
+MKD,North Macedonia,2009,science,,,—,0,0
+NOR,Norway,2009,science,499.875699836175,2.60034157089773,,0,0
+PSE,Palestinian Authority,2009,science,,,—,0,0
+PAN,Panama,2009,science,,,‡,0,0
+PRY,Paraguay,2009,science,,,—,0,0
+PER,Peru,2009,science,369.351771460774,3.48771383732936,,0,0
+PHL,Philippines,2009,science,,,—,0,0
+POL,Poland,2009,science,508.068297201966,2.41325379087592,,0,0
+PRT,Portugal,2009,science,492.949967315629,2.89772310246356,,0,0
+QAT,Qatar,2009,science,379.446948928397,0.891084272277472,,0,0
+ROU,Romania,2009,science,428.178884938269,3.35903304763575,,0,0
+RUS,Russia,2009,science,478.297529954917,3.3033102786626,,0,0
+SAU,Saudi Arabia,2009,science,,,—,0,0
+SRB,Serbia,2009,science,,,‡,0,0
+SGP,Singapore,2009,science,541.695517866282,1.36279603161761,,0,0
+SVK,Slovak Republic,2009,science,490.26592193522,2.98598630386326,,0,0
+SVN,Slovenia,2009,science,511.759473097305,1.14919317134874,,0,0
+ESP,Spain,2009,science,488.254630231258,2.05246361096696,,0,0
+SWE,Sweden,2009,science,495.105897711928,2.72058869374297,,0,0
+CHE,Switzerland,2009,science,516.567510121675,2.81665904648077,,0,0
+THA,Thailand,2009,science,425.296284905111,2.97628545778888,,0,0
+TTO,Trinidad and Tobago,2009,science,410.195617344221,1.23736142780243,,0,0
+TUN,Tunisia,2009,science,400.661484077115,2.68861245284642,,0,0
+TUR,Türkiye,2009,science,453.909718095559,3.59668674058593,,0,0
+UKR,Ukraine,2009,science,,,—,0,0
+,Ukraine (18 of 27 Regions),2009,science,,,—,0,1
+ARE,United Arab Emirates,2009,science,,,—,0,0
+GBR,United Kingdom,2009,science,513.710239932962,2.51835657724444,,0,0
+USA,United States,2009,science,502.002264543982,3.64422554190566,,0,0
+URY,Uruguay,2009,science,427.214249777703,2.57489878203813,,0,0
+UZB,Uzbekistan,2009,science,,,—,0,0
+VNM,Viet Nam,2009,science,,,—,0,0
+ALB,Albania,2006,science,,,—,0,0
+ALB,Albania (2015),2006,science,,,—,1,0
+DZA,Algeria,2006,science,,,—,0,0
+ARG,Argentina,2006,science,391.243901925898,6.08003922126344,,0,0
+ARG,Argentina (2015),2006,science,,,—,1,0
+AUS,Australia,2006,science,526.879589046866,2.2602803811753,,0,0
+AUT,Austria,2006,science,510.837154518225,3.92494143989309,,0,0
+,B-S-J-G (China),2006,science,,,—,0,1
+,B-S-J-Z (China),2006,science,,,—,0,1
+,Baku (Azerbaijan),2006,science,,,—,0,1
+BLR,Belarus,2006,science,,,—,0,0
+BEL,Belgium,2006,science,510.363484146053,2.48469774475086,,0,0
+BIH,Bosnia and Herzegovina,2006,science,,,—,0,0
+BRA,Brazil,2006,science,390.331570710963,2.78633651246304,,0,0
+BRN,Brunei Darussalam,2006,science,,,—,0,0
+BGR,Bulgaria,2006,science,434.079770787898,6.11175664268785,,0,0
+KHM,Cambodia,2006,science,,,—,0,0
+CAN,Canada,2006,science,534.469777403568,2.03175911503456,,0,0
+CHL,Chile,2006,science,438.177445076439,4.31769138263045,,0,0
+,Chinese Taipei,2006,science,532.473546626481,3.56858449791905,,0,1
+COL,Colombia,2006,science,388.038271758836,3.37493811274006,,0,0
+CRI,Costa Rica,2006,science,,,—,0,0
+HRV,Croatia,2006,science,493.204392135972,2.44515159885839,,0,0
+CYP,Cyprus,2006,science,,,—,0,0
+CZE,Czech Republic,2006,science,512.860745917908,3.47842991962647,,0,0
+DNK,Denmark,2006,science,495.894310154394,3.1086929913832,,0,0
+DOM,Dominican Republic,2006,science,,,—,0,0
+SLV,El Salvador,2006,science,,,—,0,0
+EST,Estonia,2006,science,531.391804310835,2.52296482947166,,0,0
+FIN,Finland,2006,science,563.322834538274,2.01848567050418,,0,0
+FRA,France,2006,science,495.219838991881,3.36026477489657,,0,0
+GEO,Georgia,2006,science,,,—,0,0
+DEU,Germany,2006,science,515.649129875639,3.79561723322951,,0,0
+GRC,Greece,2006,science,473.377963976493,3.2309207897578,,0,0
+GTM,Guatemala,2006,science,,,—,0,0
+HKG,Hong Kong (China),2006,science,542.211387715861,2.47331559091266,,0,0
+HUN,Hungary,2006,science,503.931728969483,2.67597224581811,,0,0
+ISL,Iceland,2006,science,490.793774451156,1.63747818915833,,0,0
+IDN,Indonesia,2006,science,393.481018070464,5.72996093739869,,0,0
+OECD_AVG,International Average (OECD),2006,science,494.804917460826,0.484689159201341,,0,0
+IRL,Ireland,2006,science,508.328929943436,3.18606311812707,,0,0
+ISR,Israel,2006,science,453.903708086112,3.70695359658737,,0,0
+ITA,Italy,2006,science,475.397220549359,2.01932201828687,,0,0
+JAM,Jamaica,2006,science,,,—,0,0
+JPN,Japan,2006,science,531.388509051812,3.37433352166039,,0,0
+JOR,Jordan,2006,science,421.971824952518,2.83972993094388,,0,0
+KAZ,Kazakhstan,2006,science,,,—,0,0
+KAZ,Kazakhstan (2015),2006,science,,,—,1,0
+KOR,Korea,2006,science,522.148141334817,3.35759180350997,,0,0
+XKX,Kosovo,2006,science,,,—,0,0
+LVA,Latvia,2006,science,489.543778170624,2.97169171867654,,0,0
+LBN,Lebanon,2006,science,,,—,0,0
+LTU,Lithuania,2006,science,487.956698255006,2.75691744336115,,0,0
+LUX,Luxembourg,2006,science,486.324362966306,1.05426027308591,,0,0
+MAC,Macao (China),2006,science,510.839722893818,1.05712411272266,,0,0
+MYS,Malaysia,2006,science,,,—,0,0
+MYS,Malaysia (2015),2006,science,,,—,1,0
+MLT,Malta,2006,science,,,—,0,0
+MEX,Mexico,2006,science,409.651951634376,2.71453272627307,,0,0
+MDA,Moldova,2006,science,,,—,0,0
+MNG,Mongolia,2006,science,,,—,0,0
+MNE,Montenegro,2006,science,411.788428367035,1.0640873920252,,0,0
+MAR,Morocco,2006,science,,,—,0,0
+NLD,Netherlands,2006,science,524.861506294011,2.74164284292634,,0,0
+NZL,New Zealand,2006,science,530.384360761125,2.69290432556431,,0,0
+MKD,North Macedonia,2006,science,,,—,0,0
+NOR,Norway,2006,science,486.527957477272,3.11137784499712,,0,0
+PSE,Palestinian Authority,2006,science,,,—,0,0
+PAN,Panama,2006,science,,,—,0,0
+PRY,Paraguay,2006,science,,,—,0,0
+PER,Peru,2006,science,,,—,0,0
+PHL,Philippines,2006,science,,,—,0,0
+POL,Poland,2006,science,497.806502274107,2.3424621589976,,0,0
+PRT,Portugal,2006,science,474.305889157761,3.02331358583321,,0,0
+QAT,Qatar,2006,science,349.313145150094,0.855206352996466,,0,0
+ROU,Romania,2006,science,418.38637263597,4.19998287429538,,0,0
+RUS,Russia,2006,science,479.470417318914,3.66588569532719,,0,0
+SAU,Saudi Arabia,2006,science,,,—,0,0
+SRB,Serbia,2006,science,,,‡,0,0
+SGP,Singapore,2006,science,,,—,0,0
+SVK,Slovak Republic,2006,science,488.433398569752,2.58536518933162,,0,0
+SVN,Slovenia,2006,science,518.815609802139,1.11112068713479,,0,0
+ESP,Spain,2006,science,488.424522693567,2.56541438855788,,0,0
+SWE,Sweden,2006,science,503.334005926549,2.37480669405144,,0,0
+CHE,Switzerland,2006,science,511.523909485706,3.16231886508795,,0,0
+THA,Thailand,2006,science,421.011469357545,2.1433656518321,,0,0
+TTO,Trinidad and Tobago,2006,science,,,—,0,0
+TUN,Tunisia,2006,science,385.506713953447,2.95747560237207,,0,0
+TUR,Türkiye,2006,science,423.832745220533,3.83906127778259,,0,0
+UKR,Ukraine,2006,science,,,—,0,0
+,Ukraine (18 of 27 Regions),2006,science,,,—,0,1
+ARE,United Arab Emirates,2006,science,,,—,0,0
+GBR,United Kingdom,2006,science,514.773547941067,2.28901127278886,,0,0
+USA,United States,2006,science,488.906837319065,4.22418863604208,,0,0
+URY,Uruguay,2006,science,428.133885042077,2.74854076905533,,0,0
+UZB,Uzbekistan,2006,science,,,—,0,0
+VNM,Viet Nam,2006,science,,,—,0,0
+ALB,Albania,2003,science,,,—,0,0
+ALB,Albania (2015),2003,science,,,—,1,0
+DZA,Algeria,2003,science,,,—,0,0
+ARG,Argentina,2003,science,,,—,0,0
+ARG,Argentina (2015),2003,science,,,—,1,0
+AUS,Australia,2003,science,,,—,0,0
+AUT,Austria,2003,science,,,—,0,0
+,B-S-J-G (China),2003,science,,,—,0,1
+,B-S-J-Z (China),2003,science,,,—,0,1
+,Baku (Azerbaijan),2003,science,,,—,0,1
+BLR,Belarus,2003,science,,,—,0,0
+BEL,Belgium,2003,science,,,—,0,0
+BIH,Bosnia and Herzegovina,2003,science,,,—,0,0
+BRA,Brazil,2003,science,,,—,0,0
+BRN,Brunei Darussalam,2003,science,,,—,0,0
+BGR,Bulgaria,2003,science,,,—,0,0
+KHM,Cambodia,2003,science,,,—,0,0
+CAN,Canada,2003,science,,,—,0,0
+CHL,Chile,2003,science,,,—,0,0
+,Chinese Taipei,2003,science,,,—,0,1
+COL,Colombia,2003,science,,,—,0,0
+CRI,Costa Rica,2003,science,,,—,0,0
+HRV,Croatia,2003,science,,,—,0,0
+CYP,Cyprus,2003,science,,,—,0,0
+CZE,Czech Republic,2003,science,,,—,0,0
+DNK,Denmark,2003,science,,,—,0,0
+DOM,Dominican Republic,2003,science,,,—,0,0
+SLV,El Salvador,2003,science,,,—,0,0
+EST,Estonia,2003,science,,,—,0,0
+FIN,Finland,2003,science,,,—,0,0
+FRA,France,2003,science,,,—,0,0
+GEO,Georgia,2003,science,,,—,0,0
+DEU,Germany,2003,science,,,—,0,0
+GRC,Greece,2003,science,,,—,0,0
+GTM,Guatemala,2003,science,,,—,0,0
+HKG,Hong Kong (China),2003,science,,,—,0,0
+HUN,Hungary,2003,science,,,—,0,0
+ISL,Iceland,2003,science,,,—,0,0
+IDN,Indonesia,2003,science,,,—,0,0
+OECD_AVG,International Average (OECD),2003,science,,,—,0,0
+IRL,Ireland,2003,science,,,—,0,0
+ISR,Israel,2003,science,,,—,0,0
+ITA,Italy,2003,science,,,—,0,0
+JAM,Jamaica,2003,science,,,—,0,0
+JPN,Japan,2003,science,,,—,0,0
+JOR,Jordan,2003,science,,,—,0,0
+KAZ,Kazakhstan,2003,science,,,—,0,0
+KAZ,Kazakhstan (2015),2003,science,,,—,1,0
+KOR,Korea,2003,science,,,—,0,0
+XKX,Kosovo,2003,science,,,—,0,0
+LVA,Latvia,2003,science,,,—,0,0
+LBN,Lebanon,2003,science,,,—,0,0
+LTU,Lithuania,2003,science,,,—,0,0
+LUX,Luxembourg,2003,science,,,—,0,0
+MAC,Macao (China),2003,science,,,—,0,0
+MYS,Malaysia,2003,science,,,—,0,0
+MYS,Malaysia (2015),2003,science,,,—,1,0
+MLT,Malta,2003,science,,,—,0,0
+MEX,Mexico,2003,science,,,—,0,0
+MDA,Moldova,2003,science,,,—,0,0
+MNG,Mongolia,2003,science,,,—,0,0
+MNE,Montenegro,2003,science,,,—,0,0
+MAR,Morocco,2003,science,,,—,0,0
+NLD,Netherlands,2003,science,,,—,0,0
+NZL,New Zealand,2003,science,,,—,0,0
+MKD,North Macedonia,2003,science,,,—,0,0
+NOR,Norway,2003,science,,,—,0,0
+PSE,Palestinian Authority,2003,science,,,—,0,0
+PAN,Panama,2003,science,,,—,0,0
+PRY,Paraguay,2003,science,,,—,0,0
+PER,Peru,2003,science,,,—,0,0
+PHL,Philippines,2003,science,,,—,0,0
+POL,Poland,2003,science,,,—,0,0
+PRT,Portugal,2003,science,,,—,0,0
+QAT,Qatar,2003,science,,,—,0,0
+ROU,Romania,2003,science,,,—,0,0
+RUS,Russia,2003,science,,,—,0,0
+SAU,Saudi Arabia,2003,science,,,—,0,0
+SRB,Serbia,2003,science,,,—,0,0
+SGP,Singapore,2003,science,,,—,0,0
+SVK,Slovak Republic,2003,science,,,—,0,0
+SVN,Slovenia,2003,science,,,—,0,0
+ESP,Spain,2003,science,,,—,0,0
+SWE,Sweden,2003,science,,,—,0,0
+CHE,Switzerland,2003,science,,,—,0,0
+THA,Thailand,2003,science,,,—,0,0
+TTO,Trinidad and Tobago,2003,science,,,—,0,0
+TUN,Tunisia,2003,science,,,—,0,0
+TUR,Türkiye,2003,science,,,—,0,0
+UKR,Ukraine,2003,science,,,—,0,0
+,Ukraine (18 of 27 Regions),2003,science,,,—,0,1
+ARE,United Arab Emirates,2003,science,,,—,0,0
+GBR,United Kingdom,2003,science,,,—,0,0
+USA,United States,2003,science,,,—,0,0
+URY,Uruguay,2003,science,,,—,0,0
+UZB,Uzbekistan,2003,science,,,—,0,0
+VNM,Viet Nam,2003,science,,,—,0,0
+ALB,Albania,2000,science,,,—,0,0
+ALB,Albania (2015),2000,science,,,—,1,0
+DZA,Algeria,2000,science,,,—,0,0
+ARG,Argentina,2000,science,,,—,0,0
+ARG,Argentina (2015),2000,science,,,—,1,0
+AUS,Australia,2000,science,,,—,0,0
+AUT,Austria,2000,science,,,—,0,0
+,B-S-J-G (China),2000,science,,,—,0,1
+,B-S-J-Z (China),2000,science,,,—,0,1
+,Baku (Azerbaijan),2000,science,,,—,0,1
+BLR,Belarus,2000,science,,,—,0,0
+BEL,Belgium,2000,science,,,—,0,0
+BIH,Bosnia and Herzegovina,2000,science,,,—,0,0
+BRA,Brazil,2000,science,,,—,0,0
+BRN,Brunei Darussalam,2000,science,,,—,0,0
+BGR,Bulgaria,2000,science,,,—,0,0
+KHM,Cambodia,2000,science,,,—,0,0
+CAN,Canada,2000,science,,,—,0,0
+CHL,Chile,2000,science,,,—,0,0
+,Chinese Taipei,2000,science,,,—,0,1
+COL,Colombia,2000,science,,,—,0,0
+CRI,Costa Rica,2000,science,,,—,0,0
+HRV,Croatia,2000,science,,,—,0,0
+CYP,Cyprus,2000,science,,,—,0,0
+CZE,Czech Republic,2000,science,,,—,0,0
+DNK,Denmark,2000,science,,,—,0,0
+DOM,Dominican Republic,2000,science,,,—,0,0
+SLV,El Salvador,2000,science,,,—,0,0
+EST,Estonia,2000,science,,,—,0,0
+FIN,Finland,2000,science,,,—,0,0
+FRA,France,2000,science,,,—,0,0
+GEO,Georgia,2000,science,,,—,0,0
+DEU,Germany,2000,science,,,—,0,0
+GRC,Greece,2000,science,,,—,0,0
+GTM,Guatemala,2000,science,,,—,0,0
+HKG,Hong Kong (China),2000,science,,,—,0,0
+HUN,Hungary,2000,science,,,—,0,0
+ISL,Iceland,2000,science,,,—,0,0
+IDN,Indonesia,2000,science,,,—,0,0
+OECD_AVG,International Average (OECD),2000,science,,,—,0,0
+IRL,Ireland,2000,science,,,—,0,0
+ISR,Israel,2000,science,,,—,0,0
+ITA,Italy,2000,science,,,—,0,0
+JAM,Jamaica,2000,science,,,—,0,0
+JPN,Japan,2000,science,,,—,0,0
+JOR,Jordan,2000,science,,,—,0,0
+KAZ,Kazakhstan,2000,science,,,—,0,0
+KAZ,Kazakhstan (2015),2000,science,,,—,1,0
+KOR,Korea,2000,science,,,—,0,0
+XKX,Kosovo,2000,science,,,—,0,0
+LVA,Latvia,2000,science,,,—,0,0
+LBN,Lebanon,2000,science,,,—,0,0
+LTU,Lithuania,2000,science,,,—,0,0
+LUX,Luxembourg,2000,science,,,—,0,0
+MAC,Macao (China),2000,science,,,—,0,0
+MYS,Malaysia,2000,science,,,—,0,0
+MYS,Malaysia (2015),2000,science,,,—,1,0
+MLT,Malta,2000,science,,,—,0,0
+MEX,Mexico,2000,science,,,—,0,0
+MDA,Moldova,2000,science,,,—,0,0
+MNG,Mongolia,2000,science,,,—,0,0
+MNE,Montenegro,2000,science,,,—,0,0
+MAR,Morocco,2000,science,,,—,0,0
+NLD,Netherlands,2000,science,,,—,0,0
+NZL,New Zealand,2000,science,,,—,0,0
+MKD,North Macedonia,2000,science,,,—,0,0
+NOR,Norway,2000,science,,,—,0,0
+PSE,Palestinian Authority,2000,science,,,—,0,0
+PAN,Panama,2000,science,,,—,0,0
+PRY,Paraguay,2000,science,,,—,0,0
+PER,Peru,2000,science,,,—,0,0
+PHL,Philippines,2000,science,,,—,0,0
+POL,Poland,2000,science,,,—,0,0
+PRT,Portugal,2000,science,,,—,0,0
+QAT,Qatar,2000,science,,,—,0,0
+ROU,Romania,2000,science,,,—,0,0
+RUS,Russia,2000,science,,,—,0,0
+SAU,Saudi Arabia,2000,science,,,—,0,0
+SRB,Serbia,2000,science,,,—,0,0
+SGP,Singapore,2000,science,,,—,0,0
+SVK,Slovak Republic,2000,science,,,—,0,0
+SVN,Slovenia,2000,science,,,—,0,0
+ESP,Spain,2000,science,,,—,0,0
+SWE,Sweden,2000,science,,,—,0,0
+CHE,Switzerland,2000,science,,,—,0,0
+THA,Thailand,2000,science,,,—,0,0
+TTO,Trinidad and Tobago,2000,science,,,—,0,0
+TUN,Tunisia,2000,science,,,—,0,0
+TUR,Türkiye,2000,science,,,—,0,0
+UKR,Ukraine,2000,science,,,—,0,0
+,Ukraine (18 of 27 Regions),2000,science,,,—,0,1
+ARE,United Arab Emirates,2000,science,,,—,0,0
+GBR,United Kingdom,2000,science,,,—,0,0
+USA,United States,2000,science,,,—,0,0
+URY,Uruguay,2000,science,,,—,0,0
+UZB,Uzbekistan,2000,science,,,—,0,0
+VNM,Viet Nam,2000,science,,,—,0,0
