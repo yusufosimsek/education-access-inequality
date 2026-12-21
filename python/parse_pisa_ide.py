@@ -8,14 +8,22 @@ IDE export layout (one sheet per domain):
   row 13+ data: year in B only on the first row of each year block, jurisdiction in C
   bottom  footnotes (‡ / — / † legend, NOTE, SOURCE) -> dropped
 
-Cell markers: "—" not available, "†" not applicable, "‡" reporting standards not met.
-The numeric part is kept (NaN if none) and the marker is written to a flag column; "‡" rows are kept.
+Cell markers: "—" not available, "†" not applicable, "‡" reporting standards not met,
+"#" rounds to zero. The numeric part is kept (NaN if none; 0 for "#") and the marker is written to a
+flag column; "‡" rows are kept.
+
+Domain: proficiency-level reports ("... by PISA Reading Proficiency Levels [BMREAD] ...") take the
+domain from the levels variable, not from the "PISA mathematics scale" dependent variable.
 
 usage:
-  python python/parse_pisa_ide.py <input.xls> <output.csv> [--report A]
-      --report A : one value column per domain ("All students"), written with the columns
-                   iso3, jurisdiction, cycle, domain, mean, se, flag, variant_2015, is_subnational
-      (default)  : generic long format with a `group` column for multi-column reports (B, C)
+  python python/parse_pisa_ide.py <input.xls> [<input2.xls> ...] <output.csv> [--report A|B]
+                                  [--lowperf <lowperf.csv>]
+      --report A : means; columns iso3, jurisdiction, cycle, domain, mean, se, flag,
+                   variant_2015, is_subnational
+      --report B : proficiency levels; columns iso3, jurisdiction, cycle, domain, level, pct, se, flag,
+                   variant_2015, is_subnational
+      --lowperf  : (report B) share below Level 2 per jurisdiction x cycle x domain
+      (default)  : generic long format with a `group` column for multi-column reports
 """
 import argparse
 import re
@@ -28,9 +36,11 @@ import xlrd
 
 TITLE_ROW, GROUP_ROW, LABEL_ROW = 8, 10, 11          # 0-based: Excel rows 9, 11, 12
 YEAR_COL, JUR_COL = 1, 2                             # Excel columns B, C
-MARKERS = ("—", "†", "‡")
+MARKERS = ("—", "†", "‡", "#")
 DROP_JURISDICTIONS = {"Selected countries and jurisdictions"}
 DOMAIN_RE = re.compile(r"PISA\s+(\w+)\s+scale", re.I)
+LEVELS_DOMAIN_RE = re.compile(r"by PISA\s+(\w+)\s+Proficiency Levels", re.I)
+BELOW2_RE = re.compile(r"^(Below Level|Level 1)", re.I)
 
 ROOT = Path(__file__).resolve().parents[1]
 COUNTRY_META = ROOT / "data" / "extract" / "country_meta.csv"
@@ -62,12 +72,14 @@ def split_cell(x):
         val = float(num) if num else np.nan
     except ValueError:
         val = np.nan
+    if "#" in flag and np.isnan(val):
+        val = 0.0                                     # "#" = rounds to zero
     return val, flag
 
 
 def parse_sheet(sh):
     title = str(sh.cell_value(TITLE_ROW, 1))
-    m = DOMAIN_RE.search(title)
+    m = LEVELS_DOMAIN_RE.search(title) or DOMAIN_RE.search(title)
     domain = m.group(1).lower() if m else title
     groups = sh.row_values(GROUP_ROW)
     labels = sh.row_values(LABEL_ROW)
@@ -111,6 +123,35 @@ def parse_workbook(path):
     return pd.concat([parse_sheet(sh) for sh in book.sheets()], ignore_index=True)
 
 
+def low_performers(levels):
+    """Share below Level 2 (sum of "Below Level ..." and "Level 1x") per jurisdiction x cycle x domain.
+
+    - lowest level flagged "‡" while Level 2 has a value -> counted as 0, imputed_zero = 1
+    - no value at Level 2 or any level below it -> pct_below2 empty
+    - SE = sqrt(sum of squared level SEs), se_approx = 1 (no "Below Level 2" column in the export)
+    """
+    keys = ["iso3", "jurisdiction", "cycle", "domain", "variant_2015", "is_subnational"]
+    out, problems = [], []
+    for k, g in levels.groupby(keys, sort=False, dropna=False):
+        below = g[g.level.str.match(BELOW2_RE)]
+        lvl2 = g[g.level == "Level 2"]
+        rec = dict(zip(keys, k))
+        rec.update(pct_below2=np.nan, se=np.nan, imputed_zero=0, se_approx=np.nan, rounding_note="")
+        if lvl2.pct.notna().any() and len(below):
+            pct, se = below.pct.copy(), below.se.copy()
+            lowest = below.index[0]
+            if np.isnan(pct[lowest]) and below.flag[lowest] == "‡":
+                pct[lowest], se[lowest] = 0.0, 0.0
+                rec["imputed_zero"] = 1
+            if pct.notna().all():
+                rec.update(pct_below2=pct.sum(), se=float(np.sqrt((se.fillna(0) ** 2).sum())), se_approx=1,
+                           rounding_note="integer-rounded inputs")
+            else:
+                problems.append((k[1], k[2], k[3], dict(zip(below.level, below.flag))))
+        out.append(rec)
+    return pd.DataFrame(out), problems
+
+
 def add_codes(df):
     meta = pd.read_csv(COUNTRY_META)
     by_name = dict(zip(meta.country_name, meta.country_id))
@@ -136,22 +177,34 @@ def add_codes(df):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("input")
-    ap.add_argument("output")
+    ap.add_argument("paths", nargs="+", help="input workbook(s) followed by the output CSV")
     ap.add_argument("--report", default=None)
+    ap.add_argument("--lowperf", default=None)
     a = ap.parse_args(argv)
-    df, unmatched = add_codes(parse_workbook(a.input))
+    *inputs, output = a.paths
+    df, unmatched = add_codes(pd.concat([parse_workbook(p) for p in inputs], ignore_index=True))
     df["flag"] = np.where(df.value_flag != "", df.value_flag, df.se_flag)
     if a.report == "A":
         df = df.rename(columns={"value": "mean"})
         cols = ["iso3", "jurisdiction", "cycle", "domain", "mean", "se", "flag", "variant_2015", "is_subnational"]
+    elif a.report == "B":
+        df = df.rename(columns={"value": "pct", "group": "level"})
+        cols = ["iso3", "jurisdiction", "cycle", "domain", "level", "pct", "se", "flag", "variant_2015",
+                "is_subnational"]
     else:
         cols = ["iso3", "jurisdiction", "cycle", "domain", "group", "stat", "value", "se", "flag",
                 "variant_2015", "is_subnational"]
-    df = df.sort_values(["domain", "cycle", "jurisdiction"], ascending=[True, False, True])
-    Path(a.output).parent.mkdir(parents=True, exist_ok=True)
-    df[cols].to_csv(a.output, index=False, encoding="utf-8")
-    print(f"wrote {a.output}: {len(df)} rows")
+    df = df.sort_values(["domain", "cycle", "jurisdiction"], ascending=[True, False, True], kind="stable")
+    Path(output).parent.mkdir(parents=True, exist_ok=True)
+    df[cols].to_csv(output, index=False, encoding="utf-8")
+    print(f"wrote {output}: {len(df)} rows")
+    if a.lowperf:
+        lp, problems = low_performers(df[cols])
+        lp.to_csv(a.lowperf, index=False, encoding="utf-8")
+        print(f"wrote {a.lowperf}: {len(lp)} rows, {int(lp.pct_below2.notna().sum())} with pct_below2, "
+              f"{int(lp.imputed_zero.sum())} imputed_zero")
+        for pr in problems:
+            print("  below-2 level missing, left empty:", pr)
     print("unmatched jurisdiction names:", unmatched if unmatched else "none")
     return 0
 
