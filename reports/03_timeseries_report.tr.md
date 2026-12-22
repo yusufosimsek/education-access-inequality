@@ -152,6 +152,8 @@ Tamamlama oranlarında anlamlı sonuç çıkmaması artış olmadığı anlamın
 
 **2023 verisi.** 2022'den 2023'e yükseköğretim okullaşması 127,6'dan 105,9'a düşmüş (önceki yıllık değişimlerin 8,7 standart sapma dışında), lisede okul dışı oranı %6,0'dan %0,8'e, ortaokulda %0,10'dan %0,87'ye değişmiştir. Bu sıçramaların ölçüm ya da nüfus tahmini değişikliğinden kaynaklandığı düşünülmekte, ancak UIS metadata dosyasına erişilemediğinden doğrulanamamaktadır. 2023 çıkarıldığında yalnızca ortaokul okul dışı oranındaki eğilim anlamlı hâle gelmekte (Holm p 0,002), diğer kararlar değişmemektedir.
 
+> **Not (4. aşama):** UIS metadata dosyasında Türkiye'nin 2021–2024 değerleri için yalnızca kaynak notu bulunmakta, yöntem değişikliğine dair bir açıklama yer almamaktadır. Ancak UNESCO'nun Kasım 2026 sürümünde 2023 değerleri revize edilmiştir (yükseköğretim 109,5; lise okul dışı oranı %0,12) ve 2024'te lise okul dışı oranı %6,6'ya dönmektedir. Bu, 2023 sıçramasının tek yıllık bir ölçüm sapması olduğunu düşündürmektedir. Analizlerde önceden belirlenen Şubat 2026 sürümü kullanılmaya devam edilmiştir (D19).
+
 ---
 
 ## 7. Bütünleşik değerlendirme
@@ -194,7 +196,7 @@ Sonuçlar görülmeden ya da görüldükten sonra yapılan değişiklikler [`DEV
 - Ortalamalar ağırlıksızdır, yani tipik ülkeyi betimler; nüfusu büyük ülkelerin ağırlığı yansıtılmamıştır.
 - Gelir grupları tüm yıllar için bugünkü sınıflandırmaya göre alınmıştır.
 - 2015 kırılması kuramsal olarak seçilmiş tek bir noktadır; ilerlemenin başka bir yılda (örneğin 2008) kırılmış olması dışlanmamaktadır.
-- Türkiye'nin 2023 verisindeki sıçramanın kaynağı doğrulanamamıştır.
+- Türkiye'nin 2023 verisindeki sıçramanın kaynağı metadata ile doğrulanamamıştır; UNESCO'nun sonraki sürümü bunun tek yıllık bir sapma olduğunu düşündürmektedir (bkz. Bölüm 6 notu).
 
 ---
 

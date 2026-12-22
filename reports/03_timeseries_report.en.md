@@ -152,6 +152,8 @@ A non-significant result for completion rates does not mean there was no increas
 
 **2023 data.** From 2022 to 2023, tertiary enrolment fell from 127.6 to 105.9 (8.7 standard deviations outside earlier yearly changes), the upper-secondary out-of-school rate moved from 6.0% to 0.8% and the lower-secondary rate from 0.10% to 0.87%. These jumps are thought to stem from a change in measurement or population estimates, but this cannot be verified because the UIS metadata file was not available. Excluding 2023 makes only the lower-secondary out-of-school trend significant (Holm p 0.002); no other decision changes.
 
+> **Note (stage 4):** The UIS metadata file holds only a source note for Türkiye's 2021–2024 values and no note on a change of method. However, UNESCO's November 2026 release revises the 2023 values (tertiary 109.5; upper-secondary out-of-school rate 0.12%), and in 2024 the upper-secondary out-of-school rate returns to 6.6%. This suggests the 2023 jump was a one-year measurement artefact. The analyses keep using the pre-specified February 2026 release (D19).
+
 ---
 
 ## 7. Overall assessment
@@ -194,7 +196,7 @@ Changes made before or after seeing results are recorded in detail in [`DEVIATIO
 - Means are unweighted and describe the typical country; the weight of populous countries is not reflected.
 - Income groups use current classifications for all years.
 - The 2015 break is a single, theoretically chosen point; a break in another year (for example 2008) is not ruled out.
-- The source of the jump in Türkiye's 2023 data could not be verified.
+- The source of the jump in Türkiye's 2023 data could not be verified from the metadata; UNESCO's later release suggests it was a one-year artefact (see the note in Section 6).
 
 ---
 

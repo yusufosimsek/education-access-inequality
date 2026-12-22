@@ -4,15 +4,15 @@
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
 ![Data](https://img.shields.io/badge/data-UNESCO%20UIS%20%7C%20World%20Bank%20%7C%20OECD%20PISA-0072BC)
-![Stage](https://img.shields.io/badge/stage-3%20of%204-yellow)
+![Stage](https://img.shields.io/badge/stages-4%20of%204%20complete-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 *[Türkçe sürüm: README.tr.md](README.tr.md)*
 
 An end-to-end analysis of how access to education, inequality and learning have changed across 217 countries since 2000, with a dedicated module on Türkiye. Built on UNESCO's official SDG 4 data, World Bank indicators and OECD PISA.
 
-> **Status:** Stages 1–3 of 4 complete (descriptive analysis; bivariate exploratory tests; confirmatory time-series tests). Hypothesis tests on inequality and learning are next (see [Roadmap](#roadmap)).
-> Stage 3 results are **confirmed** on a held-out set of countries; the other insights are **descriptive** or **exploratory**.
+> **Status:** All four analysis stages are complete (descriptive analysis; bivariate exploratory tests; confirmatory time-series tests; hypothesis tests). A combined final report is next (see [Roadmap](#roadmap)).
+> Stage 3 and stage 4 results are **confirmatory** (pre-registered rules, held-out countries); the other insights are **descriptive** or **exploratory**.
 
 ---
 
@@ -82,6 +82,14 @@ Full results: [stage 2 report](reports/02_bivariate_report.en.md).
 
 Full results: [stage 3 report](reports/03_timeseries_report.en.md).
 
+### Hypothesis tests (stage 4)
+
+- **Wider access did not lower learning (H1 not supported).** Across 42 held-out countries, rising access to lower secondary education was not linked to lower PISA scores, more low performers or a wider rich–poor gap; some checks show reading improving as access widens.
+- **The wealth gap narrows, but less at upper secondary (H2 partly supported).** Wealth parity in completion rises clearly at primary and slowly at upper secondary, where the absolute gap is still widening and the poorest complete at about a third of the rate of the richest.
+- **Türkiye: rising scores, no evidence of a frozen gap (H3 mixed).** Mathematics rose by about 1.7 points a year (2003–2025, driven partly by 2025); the socioeconomic gap in reading tends to narrow rather than persist.
+
+Full results: [stage 4 report](reports/04_hypotheses_report.en.md).
+
 ## Implications (preliminary)
 
 - **The frontier has moved to upper secondary.** Equity efforts targeting only primary education are addressing a largely closed gap.
@@ -100,7 +108,8 @@ Full results: [stage 3 report](reports/03_timeseries_report.en.md).
 | Descriptive notebooks and figures | Done |
 | Bivariate exploratory tests and report | Done |
 | Time-series inference and report | Done |
-| Hypothesis tests and models (H1–H3) | In progress |
+| Hypothesis tests and models (H1–H3) and report | Done |
+| Combined final report | In progress |
 | Final report, English and Turkish (PDF) | After testing |
 
 ## Data
@@ -135,7 +144,7 @@ Raw data is **not** included in this repository. See [Reproduce](#reproduce) for
 | Relationships | Pearson (Fisher z CI), Spearman, partial correlation, quadratic fit, Cook's distance |
 | Trends over time | Fractional logit GEE (average marginal effects), linear mixed models, piecewise regression, Mann–Kendall, Theil–Sen, sign test, HAC (Newey–West) standard errors |
 | Error control and effect sizes | Holm correction, bootstrap confidence intervals, Cohen's d / dz / f, η², ε², rank-biserial |
-| Planned (stage 4) | Equivalence tests (TOST), RI-CLPM, PISA plausible values with replicate weights |
+| Hypothesis tests | Mixed models with within–between decomposition, mediation with cluster bootstrap, equivalence tests (TOST), RI-CLPM, PISA plausible values with replicate weights (Fay BRR), linking errors |
 
 ## Tools
 
@@ -149,14 +158,14 @@ SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 ├── notebooks/              # 00_export_sql, 00_country_split, 01_descriptive_statistics,
 │                           # 02_normality_homogeneity, 03_exploratory_pivot_gender_group,
 │                           # 04_trends, 05_turkiye,
-│                           # 06a–06d bivariate tests, 07a–07b time series (.ipynb)
+│                           # 06a–06d bivariate tests, 07a–07b time series, 08a–08d hypotheses (.ipynb)
 ├── data/
 │   ├── extract/            # analysis tables exported from SQL Server (CSV)
 │   └── processed/          # country_split.csv, World Bank long-format inputs (raw data not included)
 ├── outputs/                # notebook outputs: descriptives/, assumptions/, exploratory/, trends/, turkiye/
 ├── figures/                # figures used in the README and reports
 ├── docs/                   # analysis_plan.md, plan_update_2026-12-11.md
-├── reports/                # 01_descriptive, 02_bivariate, 03_timeseries reports (.en.md / .tr.md)
+├── reports/                # 01–04 stage reports (.en.md / .tr.md)
 ├── DEVIATIONS.md
 ├── LICENSE
 ├── README.md
@@ -177,7 +186,8 @@ SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 | 1 | Data pipeline and descriptive analysis | ✅ |
 | 2 | Bivariate exploratory analysis (exploration set) | ✅ |
 | 3 | Time-series inference (test set) | ✅ |
-| 4 | Hypothesis tests and models; final report | ⏳ |
+| 4 | Hypothesis tests and models (test set, Türkiye) | ✅ |
+| 5 | Combined final report | ⏳ |
 
 ## Limitations
 
