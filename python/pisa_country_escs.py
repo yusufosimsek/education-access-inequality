@@ -15,12 +15,12 @@ all plausible values (Rubin), 80 replicate weights, Fay k = 0.5, cycle ESCS,
 within-country within-cycle weighted quartiles.
 Below Level 2: mathematics < 420.07, reading < 407.47 (PISA cut scores).
 
-pisa_country_escs.csv, column `source`, describes mean / pct_below2:
-  "ide"       2003-2022, taken from pisa_ide_means.csv / pisa_ide_lowperf.csv
-  "microdata" 2025, computed here (D20)
-gap_q4q1 always comes from the microdata. 2003-2022 rows without an IDE value
-keep mean / pct_below2 empty; the microdata values of every row are in the
-validation file.
+pisa_country_escs.csv, column `source`, describes the mean:
+  "ide"       2003-2022, taken from pisa_ide_means.csv
+  "microdata" 2025 (D20), and country x cycles without an IDE value (D23)
+pct_below2 and gap_q4q1 always come from the microdata (D23); the rounded IDE
+low-performer shares are kept in the validation file only. Rows without
+microdata (Cyprus) keep both empty.
 Country codes are PISA CNT codes; KSV -> XKX. Sub-national codes (Q..) are
 never mapped to a country.
 """
@@ -185,14 +185,14 @@ def combine() -> None:
         print(v[v["status"] == "MISMATCH"].to_string())
         raise SystemExit("validation failed: pisa_country_escs.csv not written")
 
-    new = v["cycle"] == 2025
+    new = (v["cycle"] == 2025) | v["ide_mean"].isna()
     out = v[key].copy()
     out["mean"] = v["mean"].where(new, v["ide_mean"])
     out["mean_se"] = v["mean_se"].where(new, v["ide_mean_se"])
-    out["pct_below2"] = v["pct_below2"].where(new, v["ide_pct_below2"])
-    out["pct_below2_se"] = v["pct_below2_se"].where(new, v["ide_pct_below2_se"])
+    out["pct_below2"], out["pct_below2_se"] = v["pct_below2"], v["pct_below2_se"]
     out["gap_q4q1"], out["gap_se"] = v["gap_q4q1"], v["gap_se"]
-    out["source"] = np.where(new, "microdata", np.where(v["ide_mean"].notna(), "ide", ""))
+    out["escs_missing_pct"] = v["escs_missing_pct"]
+    out["source"] = np.where(new, "microdata", "ide")
     out.to_csv(OUT, index=False, float_format="%.4f")
     print(f"wrote {OUT.relative_to(ROOT)} ({len(out)} rows)")
 
