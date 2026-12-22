@@ -21,7 +21,7 @@ Bu raporda projenin üç hipotezi, kuralları analizlerden önce kaydedilmiş bi
 **Veri.**
 - **PISA:** Ülke ortalamaları ve düşük başarılı öğrenci oranları (2. düzeyin altı) öğrenci dosyalarından, tüm olası değerler ve 80 replikasyon ağırlığıyla hesaplanmıştır. Hesaplanan ortalamaların tamamı PISA Data Explorer ve OECD'nin yayımladığı değerlerle birebir eşleşmiştir (2003–2022: 374 değer; 2025: 37 ülke).
 - **Zengin–yoksul farkı:** Her ülkede ve dönemde öğrenciler ESCS (ekonomik, sosyal ve kültürel statü) endeksine göre dört gruba ayrılmış, en üst ve en alt çeyrek arasındaki puan farkı (Q4 − Q1) hesaplanmıştır.
-- **Kapsam endeksi (Coverage Index 3):** 15 yaşındakilerin PISA'nın temsil ettiği okullu nüfus içindeki payı.
+- **Kapsam endeksi (Coverage Index 3):** PISA örnekleminin temsil ettiği öğrencilerin ülkedeki tüm 15 yaş nüfusuna oranı.
 - **Erişim:** PISA'ya giren kuşağın ortaokul çağındaki okul dışı oranından türetilmiştir (erişim = 100 − okul dışı oranı).
 - **Servet eşitliği (H2):** Tamamlama oranında servet eşitlik endeksi (WPIA); 1 tam eşitlik, 0 yoksulların hiç tamamlamaması anlamına gelir.
 
@@ -54,7 +54,7 @@ Bu raporda projenin üç hipotezi, kuralları analizlerden önce kaydedilmiş bi
 
 **Yorum.** Altı testin hiçbirinde erişim artışı öğrenmede anlamlı bir kötüleşmeyle ilişkili bulunmamıştır. Etkilerin yönü de tutarlı değildir: matematik ortalamasında hafif düşüş, okumada hafif artış yönündedir. Güven aralıkları geniştir (erişimde 10 puanlık artış başına yaklaşık ±10 puan); bu nedenle sonuç "etki yoktur" değil, **"bu veriyle bir düşüş gösterilememektedir"** biçiminde okunmalıdır.
 
-**Duyarlılık analizleri.** Erişim ortaokul tamamlama oranıyla ölçüldüğünde okumada sonuç **ters yönde anlamlı** çıkmaktadır: tamamlamada 10 puanlık artış, okuma ortalamasında 12,7 puanlık artış ve 2. düzeyin altındaki öğrenci oranında 4,2 puanlık düşüşle ilişkilidir. Ana kararı değiştiren başka bir duyarlılık analizi yoktur.
+**Duyarlılık analizleri.** Erişim ortaokul tamamlama oranıyla ölçüldüğünde okumada sonuç **ters yönde anlamlı** çıkmaktadır: tamamlamada 10 puanlık artış, okuma ortalamasında 12,7 puanlık artış ve 2. düzeyin altındaki öğrenci oranında 4,2 puanlık düşüşle ilişkilidir. Erişim ve kapsamın ülke içi ve ülkeler arası olarak ayrılmadığı modelde de okumada 2. düzeyin altındaki oran ters yönde anlamlıdır (−3,8 puan [−7,0; −0,5], Holm p = 0,044). Diğer duyarlılık analizleri ana kararı değiştirmemektedir.
 
 **Kapsam ve kompozisyon.** Kapsamın ülke içi katsayısı beklenenin tersine **pozitiftir**: kapsamdaki 1 puanlık artış, matematik ortalamasında 0,82, okumada 0,77 puanlık artışla ilişkilidir. Yani test edilen öğrenci kitlesinin genişlemesi ortalamaları düşürmemiş; kapsamı genişleyen ülkeler aynı zamanda puanlarını da artırmıştır. Bu nedenle kompozisyon (dolaylı) etkisi de ortalamaları düşüren yönde değildir ve anlamlı değildir (matematik +3,7 [−0,7; 9,5]; okuma +3,5 [−0,6; 7,2]).
 
@@ -168,7 +168,7 @@ Okumada plan kuralı karşılanmaktadır, ancak bu karar kırılgandır ve dikka
 |---|---|
 | **Ülke içi etki** | Bir ülkede değişken kendi ortalamasından saptığında sonucun nasıl değiştiği. Ülkeler arasındaki kalıcı farkları (örneğin zengin–yoksul ülke farkını) modelden ayırır. |
 | **Toplam ve doğrudan etki** | Toplam etki, erişimin sonuç üzerindeki bütün etkisidir. Doğrudan etki, kapsam kontrol edildikten sonra kalan kısımdır. Aradaki fark dolaylı (kompozisyon) etkidir. |
-| **Kapsam endeksi (Coverage Index 3)** | 15 yaşındakilerin PISA'nın temsil ettiği okullu nüfus içindeki payı. |
+| **Kapsam endeksi (Coverage Index 3)** | PISA örnekleminin temsil ettiği öğrencilerin ülkedeki tüm 15 yaş nüfusuna oranı. |
 | **Q4 − Q1 farkı** | ESCS endeksine göre en üst ve en alt çeyrekteki öğrencilerin ortalama puanları arasındaki fark. |
 | **WPIA** | Tamamlama oranında düzeltilmiş servet eşitlik endeksi. 1 tam eşitlik, 0'a yaklaştıkça yoksullar aleyhine eşitsizlik. |
 | **TOST (iki tek yönlü test)** | Bir etkinin önceden belirlenmiş bir sınırın içinde, yani pratikte önemsiz olduğunu göstermeye yarayan eşdeğerlik testi. %90 güven aralığı sınırın içindeyse eşdeğerlik gösterilmiş sayılır. |

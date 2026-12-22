@@ -84,7 +84,7 @@ Tüm sonuçlar: [3. aşama raporu](reports/03_timeseries_report.tr.md).
 
 ### Hipotez testleri (4. aşama)
 
-- **Erişimin genişlemesi öğrenmeyi düşürmedi (H1 desteklenmedi).** Ayrılmış 42 ülkede ortaokula erişimin artması PISA puanlarında düşüş, düşük başarılı öğrenci oranında artış ya da zengin–yoksul farkında büyümeyle ilişkili bulunmadı; bazı kontroller erişim arttıkça okumanın da iyileştiğini gösteriyor.
+- **Erişimin genişlemesinin öğrenmeyi düşürdüğüne dair kanıt yok (H1 desteklenmedi).** Ayrılmış 42 ülkede ortaokula erişimin artması PISA puanlarında düşüş, düşük başarılı öğrenci oranında artış ya da zengin–yoksul farkında büyümeyle ilişkili bulunmadı; bazı kontroller erişim arttıkça okumanın da iyileştiğini gösteriyor.
 - **Servet farkı kapanıyor, ama lisede daha az (H2 kısmen desteklendi).** Tamamlamada servet eşitliği ilkokulda belirgin, lisede yavaş artıyor; lisede mutlak fark hâlâ büyüyor ve en yoksullar liseyi en zenginlerin yaklaşık üçte biri oranında tamamlıyor.
 - **Türkiye: puanlar artıyor, farkın donduğuna dair kanıt yok (H3 karışık).** Matematik 2003–2025 döneminde yılda yaklaşık 1,7 puan arttı (kısmen 2025'e bağlı); okumadaki sosyoekonomik fark sürmekten çok daralma eğiliminde.
 

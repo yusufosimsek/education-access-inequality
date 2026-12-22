@@ -84,7 +84,7 @@ Full results: [stage 3 report](reports/03_timeseries_report.en.md).
 
 ### Hypothesis tests (stage 4)
 
-- **Wider access did not lower learning (H1 not supported).** Across 42 held-out countries, rising access to lower secondary education was not linked to lower PISA scores, more low performers or a wider rich–poor gap; some checks show reading improving as access widens.
+- **No evidence that wider access lowered learning (H1 not supported).** Across 42 held-out countries, rising access to lower secondary education was not linked to lower PISA scores, more low performers or a wider rich–poor gap; some checks show reading improving as access widens.
 - **The wealth gap narrows, but less at upper secondary (H2 partly supported).** Wealth parity in completion rises clearly at primary and slowly at upper secondary, where the absolute gap is still widening and the poorest complete at about a third of the rate of the richest.
 - **Türkiye: rising scores, no evidence of a frozen gap (H3 mixed).** Mathematics rose by about 1.7 points a year (2003–2025, driven partly by 2025); the socioeconomic gap in reading tends to narrow rather than persist.
 

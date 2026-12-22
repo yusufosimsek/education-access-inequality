@@ -21,7 +21,7 @@ This report tests the project's three hypotheses under rules recorded before the
 **Data.**
 - **PISA:** Country means and shares of low performers (below Level 2) were computed from the student files, using all plausible values and 80 replicate weights. All reproduced means match the PISA Data Explorer and OECD's published values exactly (2003–2022: 374 values; 2025: 37 countries).
 - **Rich–poor gap:** In each country and cycle, students were split into four groups by the ESCS (economic, social and cultural status) index, and the score gap between the top and bottom quarter (Q4 − Q1) was computed.
-- **Coverage index (Coverage Index 3):** the share of 15-year-olds in the enrolled population that PISA represents.
+- **Coverage index (Coverage Index 3):** the share of a country's total population of 15-year-olds that the PISA sample represents.
 - **Access:** derived from the lower-secondary out-of-school rate of the cohort that sat PISA (access = 100 − out-of-school rate).
 - **Wealth parity (H2):** the adjusted wealth parity index for completion (WPIA); 1 means full parity, 0 means the poorest do not complete at all.
 
@@ -54,7 +54,7 @@ This report tests the project's three hypotheses under rules recorded before the
 
 **Interpretation.** In none of the six tests is wider access associated with a significant deterioration in learning. The direction of the effects is not consistent either: slightly down for the mathematics mean, slightly up for reading. Confidence intervals are wide (about ±10 points per 10-point rise in access), so the result should be read not as "there is no effect" but as **"a decline cannot be shown with these data"**.
 
-**Sensitivity analyses.** When access is measured by the lower-secondary completion rate, reading turns **significant in the opposite direction**: a 10-point rise in completion goes with a 12.7-point rise in the reading mean and a 4.2-point fall in the share of students below Level 2. No other sensitivity analysis changes the main decision.
+**Sensitivity analyses.** When access is measured by the lower-secondary completion rate, reading turns **significant in the opposite direction**: a 10-point rise in completion goes with a 12.7-point rise in the reading mean and a 4.2-point fall in the share of students below Level 2. In the model that does not split access and coverage into within- and between-country parts, the share of reading low performers is also significant in the opposite direction (−3.8 points [−7.0; −0.5], Holm p = 0.044). The other sensitivity analyses do not change the main decision.
 
 **Coverage and composition.** Contrary to expectation, the within-country coefficient of coverage is **positive**: a 1-point rise in coverage goes with a 0.82-point rise in the mathematics mean and 0.77 in reading. In other words, widening the tested population did not lower the means; countries that expanded coverage also raised their scores. The composition (indirect) effect therefore does not point towards lower means and is not significant (mathematics +3.7 [−0.7; 9.5]; reading +3.5 [−0.6; 7.2]).
 
@@ -168,7 +168,7 @@ In reading, the plan's rule is met, but the decision is fragile and must be read
 |---|---|
 | **Within-country effect** | How the outcome changes when a variable departs from the country's own average. It removes lasting differences between countries (for example, rich versus poor countries) from the estimate. |
 | **Total and direct effect** | The total effect is the whole effect of access on the outcome. The direct effect is what remains once coverage is controlled. The difference is the indirect (composition) effect. |
-| **Coverage index (Coverage Index 3)** | The share of 15-year-olds in the enrolled population that PISA represents. |
+| **Coverage index (Coverage Index 3)** | The share of a country's total population of 15-year-olds that the PISA sample represents. |
 | **Q4 − Q1 gap** | The difference in mean scores between students in the top and bottom quarter of the ESCS index. |
 | **WPIA** | Adjusted wealth parity index for completion. 1 means full parity; values towards 0 mean inequality against the poor. |
 | **TOST (two one-sided tests)** | An equivalence test showing that an effect lies within a pre-set bound, i.e. is practically negligible. Equivalence is shown when the 90% CI lies inside the bound. |
