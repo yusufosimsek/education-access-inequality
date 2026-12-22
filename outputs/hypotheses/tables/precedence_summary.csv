@@ -1,0 +1,2 @@
+check,model,n_countries,estimate,ci_low,ci_high,p_raw,ci_type,decision
+erişim(t) → kapsam(t+1),RI-CLPM,33,-0.0195211004241428,-0.454930052930005,0.415887852081719,0.929977684198754,model (ML),beklenen yol bulunamadı

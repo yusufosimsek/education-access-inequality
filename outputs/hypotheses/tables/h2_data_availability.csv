@@ -1,0 +1,4 @@
+level,n_obs,n_countries,n_countries_2plus_years,wpia_zero,wpia_above_1,first_year,last_year,wpia_mean
+primary,323,58,50,0.0,10.0,2000,2024,0.6791660881593131
+lowsec,322,59,51,1.0,3.0,2000,2024,0.4936016855777744
+upsec,314,58,51,6.0,0.0,2000,2024,0.2886140886846099

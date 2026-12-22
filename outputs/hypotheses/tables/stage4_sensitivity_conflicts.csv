@@ -1,0 +1,13 @@
+family,test,analysis,estimate,ci_low,ci_high,p_raw,p_holm,ci_type,main_decision,decision
+H1-A,mean_read,Erişim = ortaokul tamamlama (cr_2),12.713595092218949,4.317700183334747,21.10949000110315,0.0029984046949199,0.0059968093898398,model,desteklenmiyor (anlamlı değil),desteklenmiyor (ters yönde anlamlı)
+H1-B,low_read,Erişim = ortaokul tamamlama (cr_2),-4.240595993262539,-7.077819862927339,-1.4033721235977383,0.0033959711482666,0.0067919422965333,model,desteklenmiyor (anlamlı değil),desteklenmiyor (ters yönde anlamlı)
+H1-B,low_read,Ayrıştırılmamış M1/M2,-3.795724580882665,-7.042919686374001,-0.5485294753913283,0.0219605731525326,0.0439211463050652,model,desteklenmiyor (anlamlı değil),desteklenmiyor (ters yönde anlamlı)
+H2,H2-B: lise − ilkokul eğim farkı,GSYH'siz,-0.0024847281601453,-0.0049617884179031,-7.66790238757335e-06,0.0492950088403325,0.0492950088403325,model,anlamlı değil,lise ilkokuldan yavaş
+H2,H2-B: lise − ilkokul eğim farkı,2020–2021 hariç,-0.0026627091072991,-0.0052882761930952,-3.7142021502986015e-05,0.0468459640418327,0.0468459640418327,model,anlamlı değil,lise ilkokuldan yavaş
+H2,H2-B: lise − ilkokul eğim farkı,İkincil ölçü: gap_abs,1.0155417927242134,0.7015863538359635,1.3294972316124634,2.3001298528800007e-10,4.6002597057600014e-10,model,anlamlı değil,lise ilkokuldan yavaş
+H3-B,reading,2015 hariç,-1.2046921150711771,-1.858689017862575,-0.5506952122797794,0.0051724426149033,0.0103448852298066,model,destekleniyor,desteklenmiyor (fark daralıyor)
+H3-A,mathematics,2025 hariç,1.5012591785335836,-0.1779187675238112,3.1804371245909784,0.0699282556568509,0.1398565113137019,model,destekleniyor,desteklenmiyor (anlamlı değil)
+H3-B,reading,2025 hariç,-1.4457871691519522,-2.719729514081856,-0.1718448242220489,0.0331161872140102,0.0662323744280204,model,destekleniyor,belirsiz (eşdeğerlik gösterilemedi)
+H3-A,mathematics,Link error'suz: OLS,1.5564573405535524,0.16148175487118,2.951432926235925,0.0341785227353368,0.0683570454706736,model,destekleniyor,desteklenmiyor (anlamlı değil)
+H3-B,reading,Link error'suz: OLS,-1.347316907340553,-2.459401078523107,-0.2352327361579995,0.0251361667840873,0.0502723335681746,model,destekleniyor,belirsiz (eşdeğerlik gösterilemedi)
+H3-B,reading,"Trend ESCS, 2012–2022",-0.6749303059568961,-5.028603785578298,3.6787431736645058,0.5734132776091106,1.0,model,destekleniyor,belirsiz (eşdeğerlik gösterilemedi)

@@ -1,0 +1,13 @@
+outcome,model,statsmodels_converged,max_abs_diff_beta_w
+mean_math,M1,True,9.85607364362151e-07
+mean_math,M2,True,3.3967005003132655e-07
+mean_read,M1,True,3.004194581990305e-08
+mean_read,M2,True,8.862020361988243e-08
+low_math,M1,True,4.255856745464387e-06
+low_math,M2,True,7.88878963500772e-07
+low_read,M1,True,1.0655988187946441e-06
+low_read,M2,True,7.865697085329693e-07
+gap_math,M1,True,5.088722360921394e-07
+gap_math,M2,True,5.327506264196646e-07
+gap_read,M1,True,4.998170484993292e-07
+gap_read,M2,True,6.217622462445505e-07
