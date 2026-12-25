@@ -4,14 +4,14 @@
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
 ![Data](https://img.shields.io/badge/veri-UNESCO%20UIS%20%7C%20Dünya%20Bankası%20%7C%20OECD%20PISA-0072BC)
-![Stage](https://img.shields.io/badge/aşama-4%20%2F%204%20tamam-brightgreen)
+![Stage](https://img.shields.io/badge/durum-tamamlandı-brightgreen)
 ![License](https://img.shields.io/badge/lisans-MIT-green)
 
 *[English version: README.md](README.md)*
 
 2000'den bu yana 217 ülkede eğitime erişimin, eşitsizliğin ve öğrenmenin nasıl değiştiğini inceleyen uçtan uca bir veri analizi. Türkiye için ayrı bir modül içerir. UNESCO'nun resmî SDG 4 verisine, Dünya Bankası göstergelerine ve OECD PISA verisine dayanır.
 
-> **Durum:** Dört analiz aşamasının tamamı bitti (tanımlayıcı analiz; iki değişkenli keşifsel testler; doğrulayıcı zaman serisi testleri; hipotez testleri). Sırada bütünleşik nihai rapor var (bkz. [Yol haritası](#yol-haritası)).
+> **Durum:** Tamamlandı. Bütünleşik bulgular için **[nihai raporu](reports/05_final_report.tr.md)** ([PDF](reports/05_final_report.tr.pdf)) okuyun; teknik ayrıntılar dört aşama raporunda yer alıyor.
 > 3. ve 4. aşamaların bulguları **doğrulayıcıdır** (önceden kaydedilmiş kurallar, ayrılmış ülke kümesi); diğer bulgular **betimsel** ya da **keşifseldir**.
 
 ---
@@ -57,7 +57,7 @@ En zengin ve en yoksul %20'lik hane grupları arasındaki tamamlama farkı:
 Yükseköğretim kayıt oranında yüksek ve düşük gelirli ülkeler arasındaki fark 41 yüzde puandan 65 yüzde puana açıldı.
 
 **5. Daha fazla erişim daha fazla öğrenme getirmedi.**
-Erişim genişlerken ortaokul düzeyinde asgari okuma yeterliliğine ulaşan öğrencilerin oranı yılda ortalama 0,14 puan geriledi.
+Erişim genişlerken ortaokul düzeyinde asgari okuma yeterliliğine ulaşan öğrencilerin oranı yılda ortalama 0,14 puan geriledi. *(4. aşamada bu düşüşün erişimin genişlemesinden kaynaklandığına dair kanıt bulunmadı; aşağıya bakın.)*
 
 **6. Türkiye: erişimde hızlı ilerleme, yetişkin eğitim düzeyinde yavaş ilerleme.**
 - Lise çağında okul dışında kalma oranı: **%52 (2000) → %6 (2022)**. Türkiye ülkeler arasında alt ve orta üçte birden üst üçte bire geçti.
@@ -90,7 +90,7 @@ Tüm sonuçlar: [3. aşama raporu](reports/03_timeseries_report.tr.md).
 
 Tüm sonuçlar: [4. aşama raporu](reports/04_hypotheses_report.tr.md).
 
-## Çıkarımlar (ön değerlendirme)
+## Çıkarımlar
 
 - **Sınır liseye taşındı.** Yalnızca ilkokulu hedefleyen eşitlik politikaları büyük ölçüde kapanmış bir farka odaklanıyor.
 - **Düşük gelirli ülkeler farklı bir yaklaşım gerektiriyor.** Okul dışında kalan çocuklar ulaşılması en zor gruplardan oluşuyor; aynı stratejilerin sürdürülmesi ilerlemeyi yeniden başlatmayabilir.
@@ -109,8 +109,7 @@ Tüm sonuçlar: [4. aşama raporu](reports/04_hypotheses_report.tr.md).
 | İki değişkenli keşifsel testler ve rapor | Tamamlandı |
 | Zaman serisi çıkarımları ve rapor | Tamamlandı |
 | Hipotez testleri, modeller (H1–H3) ve rapor | Tamamlandı |
-| Bütünleşik nihai rapor | Sürüyor |
-| Nihai rapor, Türkçe ve İngilizce (PDF) | Testlerden sonra |
+| Bütünleşik nihai rapor, Türkçe ve İngilizce (Markdown ve PDF) | Tamamlandı |
 
 ## Veri
 
@@ -165,7 +164,7 @@ SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 ├── outputs/                # notebook çıktıları: descriptives/, assumptions/, exploratory/, trends/, turkiye/
 ├── figures/                # README'de ve raporlarda kullanılan grafikler
 ├── docs/                   # analysis_plan.md, plan_update_2026-12-11.md
-├── reports/                # 01–04 aşama raporları (.en.md / .tr.md)
+├── reports/                # 01–04 aşama raporları, 05 nihai rapor (.en.md / .tr.md; nihai rapor ayrıca .pdf)
 ├── DEVIATIONS.md
 ├── LICENSE
 ├── README.md
@@ -187,7 +186,7 @@ SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 | 2 | İki değişkenli keşifsel analiz (keşif seti) | ✅ |
 | 3 | Zaman serisi çıkarımları (test seti) | ✅ |
 | 4 | Hipotez testleri ve modeller (test seti, Türkiye) | ✅ |
-| 5 | Bütünleşik nihai rapor | ⏳ |
+| 5 | Bütünleşik nihai rapor | ✅ |
 
 ## Sınırlılıklar
 
@@ -195,6 +194,16 @@ SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 - SDG 4 göstergeleri bir yaş grubundaki tüm çocukları betimler, test edilen PISA kohortunun kendisini değil.
 - Gelir grupları ve OECD üyeliği tüm yıllar için bugünkü sınıflandırmaya göre alınmıştır.
 - PISA yalnızca okula kayıtlı 15 yaşındakileri test eder; kapsam ülkeden ülkeye ve zaman içinde büyük farklılık gösterir.
+
+## Yapay zekâ kullanımı
+
+Bu projede Anthropic'in Claude modeli (Opus 5.5) ve Claude Code aracı kullanılmıştır.
+
+- **Araştırma tasarımı:** Araştırma soruları, hipotezler, kuramsal çerçeve, analiz planı ve istatistiksel yöntemler Claude ile tartışılarak netleştirilmiştir. Claude öneri ve eleştiri sunmuş, nihai kararlar yazar tarafından verilmiştir.
+- **Veri ve kod:** SQL betikleri ve Python kodları Claude Code tarafından yazılmış ve çalıştırılmıştır. Verilerin edinilmesi ve veri sağlayıcıların kullanım koşullarının kabulü yazar tarafından yapılmıştır.
+- **Yazım:** Raporların Türkçe ve İngilizce metinleri Claude tarafından yazılmış, yazar tarafından incelenip düzeltilerek onaylanmıştır.
+- **Doğrulama:** Tüm kodlar, testler ve raporlar yazar tarafından tek tek kontrol edilmiştir; incelenmeden depoya işlenen bir çıktı yoktur. Hipotezler ve karar kuralları ilgili testler yapılmadan önce kayda geçirilmiş (ön kayıt), sonradan yapılan her değişiklik `DEVIATIONS.md` dosyasında belgelenmiştir. PISA tahminleri Claude Code ile OECD'nin yayımladığı değerlerle karşılaştırılmış, raporlardaki sayılar kaynak tablolarla denetlenmiştir.
+- **Sorumluluk:** Bulguların ve yorumların sorumluluğu yazara aittir.
 
 ## İletişim
 

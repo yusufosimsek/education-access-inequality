@@ -4,14 +4,14 @@
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
 ![Data](https://img.shields.io/badge/data-UNESCO%20UIS%20%7C%20World%20Bank%20%7C%20OECD%20PISA-0072BC)
-![Stage](https://img.shields.io/badge/stages-4%20of%204%20complete-brightgreen)
+![Stage](https://img.shields.io/badge/status-complete-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 *[Türkçe sürüm: README.tr.md](README.tr.md)*
 
 An end-to-end analysis of how access to education, inequality and learning have changed across 217 countries since 2000, with a dedicated module on Türkiye. Built on UNESCO's official SDG 4 data, World Bank indicators and OECD PISA.
 
-> **Status:** All four analysis stages are complete (descriptive analysis; bivariate exploratory tests; confirmatory time-series tests; hypothesis tests). A combined final report is next (see [Roadmap](#roadmap)).
+> **Status:** Complete. **Read the [final report](reports/05_final_report.en.md)** ([PDF](reports/05_final_report.en.pdf)) for the combined findings; the four stage reports hold the technical detail.
 > Stage 3 and stage 4 results are **confirmatory** (pre-registered rules, held-out countries); the other insights are **descriptive** or **exploratory**.
 
 ---
@@ -57,7 +57,7 @@ The pattern is consistent with one process at three stages: the gap closes only 
 At tertiary level, the enrolment gap between high- and low-income countries widened from 41 to 65 percentage points.
 
 **5. More access has not meant more learning.**
-While access expanded, the share of lower-secondary students reaching minimum reading proficiency fell by 0.14 points per year on average.
+While access expanded, the share of lower-secondary students reaching minimum reading proficiency fell by 0.14 points per year on average. *(Stage 4 found no evidence that wider access caused this decline; see below.)*
 
 **6. Türkiye: rapid gains in access, slower gains in adult attainment.**
 - Upper-secondary out-of-school rate: **52% (2000) → 6% (2022)**; Türkiye moved from the bottom/middle third to the top third of countries.
@@ -90,7 +90,7 @@ Full results: [stage 3 report](reports/03_timeseries_report.en.md).
 
 Full results: [stage 4 report](reports/04_hypotheses_report.en.md).
 
-## Implications (preliminary)
+## Implications
 
 - **The frontier has moved to upper secondary.** Equity efforts targeting only primary education are addressing a largely closed gap.
 - **Low-income countries need a different approach.** The remaining out-of-school children are the hardest to reach; continuing the same strategies is unlikely to restart progress.
@@ -109,8 +109,7 @@ Full results: [stage 4 report](reports/04_hypotheses_report.en.md).
 | Bivariate exploratory tests and report | Done |
 | Time-series inference and report | Done |
 | Hypothesis tests and models (H1–H3) and report | Done |
-| Combined final report | In progress |
-| Final report, English and Turkish (PDF) | After testing |
+| Combined final report, English and Turkish (Markdown and PDF) | Done |
 
 ## Data
 
@@ -165,7 +164,7 @@ SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 ├── outputs/                # notebook outputs: descriptives/, assumptions/, exploratory/, trends/, turkiye/
 ├── figures/                # figures used in the README and reports
 ├── docs/                   # analysis_plan.md, plan_update_2026-12-11.md
-├── reports/                # 01–04 stage reports (.en.md / .tr.md)
+├── reports/                # 01–04 stage reports, 05 final report (.en.md / .tr.md, final report also .pdf)
 ├── DEVIATIONS.md
 ├── LICENSE
 ├── README.md
@@ -187,7 +186,7 @@ SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 | 2 | Bivariate exploratory analysis (exploration set) | ✅ |
 | 3 | Time-series inference (test set) | ✅ |
 | 4 | Hypothesis tests and models (test set, Türkiye) | ✅ |
-| 5 | Combined final report | ⏳ |
+| 5 | Combined final report | ✅ |
 
 ## Limitations
 
@@ -195,6 +194,16 @@ SQL Server · Python (pandas, statsmodels, SciPy, pingouin) · Jupyter
 - SDG 4 indicators describe all children of an age group in a given year, not the tested PISA cohort itself.
 - Income groups and OECD membership use current classifications for all years.
 - PISA tests only 15-year-olds in school; coverage differs strongly across countries and over time.
+
+## AI use
+
+This project used Anthropic's Claude model (Opus 5.5) and the Claude Code tool.
+
+- **Research design:** The research questions, hypotheses, theoretical frame, analysis plan and statistical methods were refined in discussion with Claude. Claude offered proposals and criticism; all final decisions were made by the author.
+- **Data and code:** The SQL scripts and Python code were written and run by Claude Code. The author obtained the data and accepted the data providers' terms of use.
+- **Writing:** The Turkish and English text of the reports was written by Claude, then reviewed, corrected and approved by the author.
+- **Verification:** The author checked every piece of code, every test and every report; no output was committed to the repository without review. Hypotheses and decision rules were recorded before the corresponding tests were run (pre-registration), and every later change is documented in `DEVIATIONS.md`. Claude Code compared the PISA estimates with the values published by the OECD and checked the figures in the reports against the source tables.
+- **Responsibility:** The author is responsible for the findings and interpretations.
 
 ## Contact
 
